@@ -1,0 +1,936 @@
+[
+    {
+        "id": 0,
+        "en_name": "Aaron",
+        "source_name": "아론",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "A majestic mountain; inspired by God",
+        "source_mean": "웅장한 산; 신의 영감을 받은"
+    },
+    {
+        "id": 2,
+        "en_name": "Abel",
+        "source_name": "아벨",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Breath, vapor, or son",
+        "source_mean": "숨, 증기, 아들"
+    },
+    {
+        "id": 4,
+        "en_name": "Abraham",
+        "source_name": "아브라함",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "High Father; a lofty father",
+        "source_mean": "높은 아버지; 고귀한 아버지"
+    },
+    {
+        "id": 5,
+        "en_name": "Ace",
+        "source_name": "에이스",
+        "en_origin": "England",
+        "source_origin": "영국",
+        "en_mean": "The highest rank",
+        "source_mean": "최고의 순위"
+    },
+    {
+        "id": 6,
+        "en_name": "Adam",
+        "source_name": "아담",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Earth or soil",
+        "source_mean": "지구 또는 흙"
+    },
+    {
+        "id": 7,
+        "en_name": "Allen",
+        "source_name": "앨런",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Harmony; handsome; good-looking",
+        "source_mean": "조화로운; 잘 생긴; 보기 좋은"
+    },
+    {
+        "id": 8,
+        "en_name": "Allen/Allan",
+        "source_name": "앨런",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Harmony; handsome; good-looking",
+        "source_mean": "조화로운; 잘 생긴; 보기 좋은"
+    },
+    {
+        "id": 9,
+        "en_name": "Antony/Antonio",
+        "source_name": "안토니/안토니오",
+        "en_origin": "Latin",
+        "source_origin": "라틴어",
+        "en_mean": "Praiseworthy, respected",
+        "source_mean": "칭찬받을 만한, 존경받는"
+    },
+    {
+        "id": 10,
+        "en_name": "Arvin",
+        "source_name": "아빈",
+        "en_origin": "Latin",
+        "source_origin": "라틴어",
+        "en_mean": "Be equal to others",
+        "source_mean": "다른 사람들과 평등하게 대하는 자"
+    },
+    {
+        "id": 11,
+        "en_name": "Barney/Barni",
+        "source_name": "바니",
+        "en_origin": "Slavic",
+        "source_origin": "슬라브어",
+        "en_mean": "Defender",
+        "source_mean": "방어자"
+    },
+    {
+        "id": 12,
+        "en_name": "Ben",
+        "source_name": "벤",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Son, mountain",
+        "source_mean": "아들, 산"
+    },
+    {
+        "id": 13,
+        "en_name": "Bill",
+        "source_name": "빌",
+        "en_origin": "Germany",
+        "source_origin": "독일",
+        "en_mean": "A strong fighter or protector",
+        "source_mean": "강력한 전사 또는 보호자"
+    },
+    {
+        "id": 14,
+        "en_name": "Bob",
+        "source_name": "밥",
+        "en_origin": "Germany",
+        "source_origin": "독일",
+        "en_mean": "Bright fame",
+        "source_mean": "빛나는 명성"
+    },
+    {
+        "id": 15,
+        "en_name": "Brian",
+        "source_name": "브라이언",
+        "en_origin": "Irish",
+        "source_origin": "아일랜드",
+        "en_mean": "Possibly high or noble",
+        "source_mean": "고귀하거나 고상한"
+    },
+    {
+        "id": 16,
+        "en_name": "Carl",
+        "source_name": "칼",
+        "en_origin": "Germany",
+        "source_origin": "독일",
+        "en_mean": "A great man; a man",
+        "source_mean": "위대한 사람; 남자"
+    },
+    {
+        "id": 17,
+        "en_name": "Charles",
+        "source_name": "찰스",
+        "en_origin": "Latin",
+        "source_origin": "라틴어",
+        "en_mean": "Strong, male, noble soul, strong.",
+        "source_mean": "강한, 남성적인, 고귀한 영혼, 강건한"
+    },
+    {
+        "id": 18,
+        "en_name": "Christian",
+        "source_name": "크리스틴",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Pure, holy, popular Christian saint",
+        "source_mean": "순수하고, 신성하며, 유명한 기독교 성인"
+    },
+    {
+        "id": 19,
+        "en_name": "Dana",
+        "source_name": "다나",
+        "en_origin": "Britain",
+        "source_origin": "영국",
+        "en_mean": "Pure and shining like sunshine",
+        "source_mean": "햇빛처럼 순수하고 빛나는"
+    },
+    {
+        "id": 20,
+        "en_name": "Denis",
+        "source_name": "데니스",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Dionysus",
+        "source_mean": "그리스의 술의 신"
+    },
+    {
+        "id": 21,
+        "en_name": "Eric",
+        "source_name": "에릭",
+        "en_origin": "Old Norse",
+        "source_origin": "고대 노르웨이어",
+        "en_mean": "Leader, Power",
+        "source_mean": "리더, 영원한 힘"
+    },
+    {
+        "id": 22,
+        "en_name": "Frank/Franklin",
+        "source_name": "프랭크",
+        "en_origin": "Ladin",
+        "source_origin": "라틴어",
+        "en_mean": "The man with freedom",
+        "source_mean": "자유의 사람"
+    },
+    {
+        "id": 23,
+        "en_name": "Gavin",
+        "source_name": "개빈",
+        "en_origin": "Welsh",
+        "source_origin": "웨일스어",
+        "en_mean": "God-send, little white falcon",
+        "source_mean": "전쟁의 독수리, 승리의 독수리"
+    },
+    {
+        "id": 24,
+        "en_name": "Harry/Harriet",
+        "source_name": "해리",
+        "en_origin": "Britain",
+        "source_origin": "영국",
+        "en_mean": "War, Soldier",
+        "source_mean": "전쟁, 군인"
+    },
+    {
+        "id": 25,
+        "en_name": "Jack",
+        "source_name": "잭",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "God Is Gracious or Supplanter",
+        "source_mean": "자비로운 또는 대체자"
+    },
+    {
+        "id": 26,
+        "en_name": "Jeffrey",
+        "source_name": "제프리",
+        "en_origin": "French",
+        "source_origin": "프랑스어",
+        "en_mean": "Divine peace",
+        "source_mean": "신성한 평화"
+    },
+    {
+        "id": 27,
+        "en_name": "Ken",
+        "source_name": "켄",
+        "en_origin": "Scotland",
+        "source_origin": "스코틀랜드",
+        "en_mean": "A handsome leader",
+        "source_mean": "잘생긴 리더"
+    },
+    {
+        "id": 28,
+        "en_name": "Ray",
+        "source_name": "레이",
+        "en_origin": "Teuton",
+        "source_origin": "테우톤",
+        "en_mean": "Smart, short form of Raymond",
+        "source_mean": "똑똑한, 레이몬드의 축약형"
+    },
+    {
+        "id": 29,
+        "en_name": "Sam",
+        "source_name": "샘",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Strong, faithful and work hard",
+        "source_mean": "강하고, 충실하며, 성실한"
+    },
+    {
+        "id": 30,
+        "en_name": "William/Willie",
+        "source_name": "윌리엄/윌리",
+        "en_origin": "German",
+        "source_origin": "독일어",
+        "en_mean": "A strong fighter or defender",
+        "source_mean": "강한 전사 또는 수호자, 독일 이름 Willahelm에서 유래"
+    },
+    {
+        "id": 31,
+        "en_name": "Steven/Stephen",
+        "source_name": "스티븐",
+        "en_origin": "Latin",
+        "source_origin": "라틴어",
+        "en_mean": "Crown, corolla",
+        "source_mean": "왕관, 꽃관"
+    },
+    {
+        "id": 32,
+        "en_name": "Matthew/Matt",
+        "source_name": "매튜",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Gift of Yahweh",
+        "source_mean": "야훼의 선물"
+    },
+    {
+        "id": 33,
+        "en_name": "Tony",
+        "source_name": "토니",
+        "en_origin": "Latin",
+        "source_origin": "라틴어",
+        "en_mean": "It's praiseworthy and respected.",
+        "source_mean": "칭찬할 만하고 존경받는"
+    },
+    {
+        "id": 34,
+        "en_name": "Vincent/Vinny/Vince",
+        "source_name": "빈센트",
+        "en_origin": "Latin",
+        "source_origin": "라틴어",
+        "en_mean": "Conquering, winning",
+        "source_mean": "정복, 승리"
+    },
+    {
+        "id": 35,
+        "en_name": "Michael/Mike",
+        "source_name": "마이클/맥",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Who is like God?",
+        "source_mean": "신과 같은 사람, 낙천적, 근심 없는, 쉽게 친해지는, 똑똑하고, 사업적 감각이 있는"
+    },
+    {
+        "id": 36,
+        "en_name": "Lynn",
+        "source_name": "린",
+        "en_origin": "Britain",
+        "source_origin": "영국",
+        "en_mean": "Pond, Waterfall, Pool, Lake",
+        "source_mean": "호수 근처에 사는 사람"
+    },
+    {
+        "id": 37,
+        "en_name": "Ryan",
+        "source_name": "라이언",
+        "en_origin": "Old Irish",
+        "source_origin": "고대 아일랜드어",
+        "en_mean": "Little king, illustrious",
+        "source_mean": "미래의 왕, 뛰어난"
+    },
+    {
+        "id": 38,
+        "en_name": "Simon",
+        "source_name": "사이먼",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Listen",
+        "source_mean": "잘 듣는"
+    },
+    {
+        "id": 39,
+        "en_name": "Taylor",
+        "source_name": "테일러",
+        "en_origin": "English",
+        "source_origin": "영어권 국가",
+        "en_mean": "Tailor, in use in English-speaking countries",
+        "source_mean": "재봉사, 손재주가 좋은 사람"
+    },
+    {
+        "id": 40,
+        "en_name": "Joanna/Jo",
+        "source_name": "조안나/조",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Mercy",
+        "source_mean": "자비로운"
+    },
+    {
+        "id": 41,
+        "en_name": "Jacob",
+        "source_name": "야곱/야고",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Better than expected",
+        "source_mean": "예상보다 더 나은, 세부 사항을 중시하고, 분석에 능하며, 영성이 있는, 라틴어 Iacobus에서 유래",
+        "en_famous": "Jacob",
+        "character": [0,1,2,5,7,8,9]
+    },
+    {
+        "id": 42,
+        "en_name": "Joshua",
+        "source_name": "여호수아",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Creative",
+        "source_mean": "창의적인",
+        "en_famous": "Joshua Jackson Browning",
+        "character": [0,1,2,5,7,8,9]
+    },
+    {
+        "id": 43,
+        "en_name": "Daniel/Dan",
+        "source_name": "다니엘/단",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Creative",
+        "source_mean": "심판자, 관대하고 다른 사람을 돕고 싶어하는 사람. 책임을 지며, 다른 사람을 위해 봉사하는 사람, 히브리어 이름 Daniyyel에서 유래",
+        "en_famous": "Daniel Wu, Daniel Jacob Radcliffe, Daniel Day-Lewis",
+        "character": [0,1,2,3,4,5,6,7,9]
+    },
+    {
+        "id": 44,
+        "en_name": "Ethan",
+        "source_name": "이선",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Strong, durable, reliable, firm, strong",
+        "source_mean": "튼튼하고, 내구성이 있으며, 신뢰할 수 있고, 견고한, 강한, 히브리어 이름 Eitan에서 유래",
+        "en_famous": "Ethan Hawke, Ethan Embry",
+        "character": [0,1,2,3,4,5,8,9]
+    },
+    {
+        "id": 45,
+        "en_name": "James",
+        "source_name": "제임스",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "Substitute, willing to help others. Responsible and generous",
+        "source_mean": "대체자, 다른 사람을 돕고 싶어하는 사람. 책임감 있고, 관대함, 라틴어 이름 Iacomus에서 유래",
+        "en_famous": "James Franco, James Joseph Parsons",
+        "character": [0,1,2,3,5,7,8,9]
+    },
+    {
+        "id": 46,
+        "en_name": "Noah/Noa",
+        "source_name": "노아",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Survivors, long-lived people",
+        "source_mean": "생존자, 장수하는 사람, 철학적인 기질을 가지고 있으며, 예술을 감상하는 능력이 있는",
+        "en_famous": "Noah, Noa",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 47,
+        "en_name": "Andrew",
+        "source_name": "안드류",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Manly, masculine, brave, valiant, manly",
+        "source_mean": "남성적인, 용감한, 용맹한, 남성적인, 강한",
+        "en_famous": "Andrew Garfield, Andrew Lau",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 48,
+        "en_name": "Benjamin",
+        "source_name": "벤자민",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Manly, masculine, brave, valiant, manly",
+        "source_mean": "남쪽의 아들, 빠른 사고와 분석 능력을 가진, 똑똑한 머리를 가진",
+        "en_famous": "Benjamin Bratt",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 49,
+        "en_name": "Samuel",
+        "source_name": "사무엘/사무엘",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Lucky, blessed people have a strong aura",
+        "source_mean": "행운, 축복받은 사람, 강력한 기운을 가진, 성공을 원하는",
+        "en_famous": "Samuel Hui, Samuel L. Jackson",
+        "character": [0,2,5,6,7,8,9]
+    },
+    {
+        "id": 50,
+        "en_name": "David",
+        "source_name": "데이비드/다윗",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Dear, being loved",
+        "source_mean": "사랑받는 사람, 친애하는 사람",
+        "en_famous": "David, David William Duchovny",
+        "character": [0,2,3,4,5,6,9]
+    },
+    {
+        "id": 51,
+        "en_name": "Anthony",
+        "source_name": "안토니",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Valuable means priceless or extremely valuable",
+        "source_mean": "귀중한, 즉 값어치가 없거나 극히 귀중한, 귀중한",
+        "en_famous": "Anthony Hopkins, Anthony Quinn",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 52,
+        "en_name": "Thomas",
+        "source_name": "토마스",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Twin, Greek god of the sun, one of a pair of twin brothers",
+        "source_mean": "쌍둥이, 그리스 태양의 신, 쌍둥이 형제 중 하나",
+        "en_famous": "Thomas Luke Mably, Jake Thomas",
+        "character": [1,2,3,4,6,7,8,9]
+    },
+    {
+        "id": 53,
+        "en_name": "Tyler",
+        "source_name": "타일러",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "People who build houses, people who make bricks",
+        "source_mean": "집을 짓는 사람들, 벽돌을 만드는 사람들",
+        "en_famous": "Liv Tyler, Jesse Tyler Ferguson",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 54,
+        "en_name": "John",
+        "source_name": "존",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Merciful",
+        "source_mean": "자비로운, 영어형 Iohannes에서 유래",
+        "en_famous": "John Cusack, John Mark, John Turturro",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 55,
+        "en_name": "Nicholas",
+        "source_name": "니콜라스",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "The winner",
+        "source_mean": "승리자, 그리스어 이름 Νικολαος에서 유래, 이는 '사람들의 승리'를 의미",
+        "en_famous": "Nicholas Wu, Nicholas Tse, Nicolas Cage",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 56,
+        "en_name": "Jordan",
+        "source_name": "조던",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Flowing down, elegant and intelligent",
+        "source_mean": "흐르는, 우아하고 지적인, 요르단 강과 이스라엘과 요르단 사이에 흐르는 강에서 유래",
+        "en_famous": "Jordan, Michael Jordan",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 57,
+        "en_name": "Luke",
+        "source_name": "루크",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Bright, practical, systematic, careful",
+        "source_mean": "밝고, 실용적이며, 체계적이고, 신중한",
+        "en_famous": "Luke Macfarlane, Thomas Luke Mably",
+        "character": [0,1,2,3,4,5,6,7,9]
+    },
+    {
+        "id": 58,
+        "en_name": "Brandon",
+        "source_name": "브랜던/브랜돈",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "The gorse mountains",
+        "source_mean": "가시덤불이 자생하는 산, 삶에서 아름답고 깊이 있는 것을 감상하는 사람",
+        "en_famous": "Brandon Routh, Brandon",
+        "character": [0,3,4,5,6,7,9]
+    },
+    {
+        "id": 59,
+        "en_name": "Cameron",
+        "source_name": "카메론",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "The gorse mountains",
+        "source_mean": "굽은 코, 상상력이 풍부하고 예술적 감각이 뛰어난",
+        "en_famous": "Kirk Cameron, James Cameron",
+        "character": [0,2,4,5,6,7,9]
+    },
+    {
+        "id": 60,
+        "en_name": "Aiden",
+        "source_name": "에이든",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Fire, fiery, integrity, integrity",
+        "source_mean": "불꽃, 불타는, 정직, 진실성, 변하지 않는",
+        "en_famous": "Aiden",
+        "character": [1,2,5,6,7,8,9]
+    },
+    {
+        "id": 61,
+        "en_name": "Oliver",
+        "source_name": "올리버/올리프",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Olive tree, peaceful, olive tree",
+        "source_mean": "올리브 나무, 평화로운, 올리브 나무",
+        "en_famous": "Oliver",
+        "character": [0,3,4,5,6,7,9]
+    },
+    {
+        "id": 62,
+        "en_name": "Zachary",
+        "source_name": "자카리/사가리",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "People who are remembered",
+        "source_mean": "기억되는 사람들, 사람들 사이에서 화합을 만드는 사람",
+        "en_famous": "Zachary John Quinto, Zachary George Roerig",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 63,
+        "en_name": "Aidan",
+        "source_name": "에이든",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Fire",
+        "source_mean": "불",
+        "en_famous": "Aidan, Aidan Quinn",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 64,
+        "en_name": "Chase",
+        "source_name": "체이스",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Hunt",
+        "source_mean": "사냥, 중세 영어에서 'chase, hunt'의 의미",
+        "en_famous": "Chevy Chase",
+        "character": [0,1,2,3,6,7,8,9]
+    },
+    {
+        "id": 65,
+        "en_name": "Cole",
+        "source_name": "콜",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Swarthy, charcoal",
+        "source_mean": "어두운, 숯",
+        "en_famous": "Cole",
+        "character": [0,1,2,6,8,9]
+    },
+    {
+        "id": 65,
+        "en_name": "Evan",
+        "source_name": "에반",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Born of high blood",
+        "source_mean": "명문 가문 출신, 영어식 Iefan",
+        "en_famous": "Evan Rachel",
+        "character": [0,1,2,6,8,9]
+    },
+    {
+        "id": 66,
+        "en_name": "Edward",
+        "source_name": "에드워드",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Guardians of wealth, guardians of prosperity, guardians of wealth",
+        "source_mean": "부의 수호자, 번영의 수호자, 부유한 재산의 보호자",
+        "en_famous": "Edward Burns, Edward Asner",
+        "character": [0,1,2,3,4,6,8,9]
+    },
+    {
+        "id": 67,
+        "en_name": "Gary",
+        "source_name": "게리/가리",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "The hounds; A man with a spear, a man with a spear",
+        "source_mean": "사냥개; 창을 든 사람",
+        "en_famous": "Gary Oldman, Gary Cooper",
+        "character": [0,1,2,3,4,6,8,9]
+    },
+    {
+        "id": 68,
+        "en_name": "Henry",
+        "source_name": "헨리",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "The head of the household",
+        "source_mean": "가장의, 가정을 이끄는 사람",
+        "en_famous": "Henry Stamp",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 69,
+        "en_name": "Lucas",
+        "source_name": "루카스",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Light, illuminate, bright",
+        "source_mean": "빛, 비추다, 밝은. Luke의 라틴어형",
+        "en_famous": "Lucas",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 70,
+        "en_name": "Luis",
+        "source_name": "루이스",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Appreciate the beauty and elegance of life",
+        "source_mean": "삶에서 아름다움과 우아함을 감상하는 사람",
+        "en_famous": "Luis",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 71,
+        "en_name": "Adrian",
+        "source_name": "아드리안",
+        "en_origin": "Latin",
+        "source_origin": "라틴어",
+        "en_mean": "Black, also refers to 'one who lives by the sea'.",
+        "source_mean": "검은색, 또한 '바닷가에 사는 사람'을 의미.",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 72,
+        "en_name": "Albert",
+        "source_name": "알버트",
+        "en_origin": "German",
+        "source_origin": "독일어",
+        "en_mean": "Noble, bright.",
+        "source_mean": "고귀하고 밝은",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 73,
+        "en_name": "Austin",
+        "source_name": "오스틴",
+        "en_origin": "English",
+        "source_origin": "영어",
+        "en_mean": "Wise, frank and courteous.",
+        "source_mean": "똑똑하고 솔직하며 예의 바른",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 74,
+        "en_name": "Billy",
+        "source_name": "빌리",
+        "en_origin": "English",
+        "source_origin": "영어",
+        "en_mean": "Firm protector",
+        "source_mean": "확고한 보호자",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 75,
+        "en_name": "Blake",
+        "source_name": "블레이크",
+        "en_origin": "English",
+        "source_origin": "영어",
+        "en_mean": "White, fair.",
+        "source_mean": "하얗고 공정한",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 76,
+        "en_name": "Carter",
+        "source_name": "카터",
+        "en_origin": "English",
+        "source_origin": "영어",
+        "en_mean": "Cart driver.",
+        "source_mean": "마차를 몰던 사람",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 77,
+        "en_name": "Casey",
+        "source_name": "케이시",
+        "en_origin": "Irish, English",
+        "source_origin": "아일랜드어, 영어",
+        "en_mean": "Vigilant, brave, describes someone who is sociable",
+        "source_mean": "경계하는, 용감한, 사교적인 성격을 가진",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 78,
+        "en_name": "Christopher",
+        "source_name": "크리스토퍼",
+        "en_origin": "Greek",
+        "source_origin": "그리스어",
+        "en_mean": "Bearer of Christ, profound and meaningful.",
+        "source_mean": "그리스도의 추종자, 깊고 의미 있는",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 79,
+        "en_name": "Claude",
+        "source_name": "클로드",
+        "en_origin": "Germanic",
+        "source_origin": "게르만어",
+        "en_mean": "Crippled",
+        "source_mean": "절름발이",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 80,
+        "en_name": "Connor",
+        "source_name": "코너",
+        "en_origin": "Irish",
+        "source_origin": "아일랜드어",
+        "en_mean": "Wise, strong-willed or intelligent",
+        "source_mean": "지혜롭고, 의지가 강하거나 똑똑한",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 81,
+        "en_name": "Derek",
+        "source_name": "데릭",
+        "en_origin": "German",
+        "source_origin": "독일어",
+        "en_mean": "Ruler",
+        "source_mean": "통치자",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 82,
+        "en_name": "Dylan",
+        "source_name": "딜런",
+        "en_origin": "",
+        "source_origin": "웨일스어",
+        "en_mean": "son of sea or born from sea",
+        "source_mean": "‘바다의 아들’ 또는 ‘바다에서 태어난’",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 83,
+        "en_name": "Eric",
+        "source_name": "에릭",
+        "en_origin": "",
+        "source_origin": "",
+        "en_mean": "leadership, power",
+        "source_mean": "리더십, 권력",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 84,
+        "en_name": "Kim",
+        "source_name": "킴",
+        "en_origin": "",
+        "source_origin": "",
+        "en_mean": "a person born on the royal fortress grassland",
+        "source_mean": "‘왕궁의 초원에서 태어난 사람’ 의미, 귀족적인 기질과 존귀함",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 85,
+        "en_name": "Ian",
+        "source_name": "이언",
+        "en_origin": "",
+        "source_origin": "스코틀랜드어",
+        "en_mean": "a person born on the royal fortress grassland",
+        "source_mean": "‘하나님의 영광을 반영하는 사람’",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 86,
+        "en_name": "Jonathan",
+        "source_name": "조나단",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "thanks for god",
+        "source_mean": "‘하나님께 감사하는 사람’",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 87,
+        "en_name": "Justin",
+        "source_name": "저스틴",
+        "en_origin": "Hebrew",
+        "source_origin": "히브리어",
+        "en_mean": "It means 'justice, law', implying fairness and law",
+        "source_mean": "‘정의, 법’ 의미, 공정함과 법을 의미",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 88,
+        "en_name": "Marcus",
+        "source_name": "마커스",
+        "en_origin": "",
+        "source_origin": "",
+        "en_mean": "Refers to a person who is aggressive, symbolizing bravery and progress",
+        "source_mean": "‘침략적인 성격을 가진 사람’, 용기와 진취적인 성격을 상징",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 89,
+        "en_name": "Liam",
+        "source_name": "리암",
+        "en_origin": "",
+        "source_origin": "",
+        "en_mean": "'Firm Protector' or 'Firm Protector'",
+        "source_mean": "‘확고한 보호자’ 또는 ‘단호한 보호자’",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 90,
+        "en_name": "Logan",
+        "source_name": "로건",
+        "en_origin": "",
+        "source_origin": "스코틀랜드 게일어",
+        "en_mean": "It means small hollow hill or small depression",
+        "source_mean": "‘작은 공터나 작은 움푹 패인 곳’을 의미. 또한 ‘영리한 전사’ 또는 ‘기술 있는 장인’으로 해석될 수 있음. Logan은 Lucas와 발음이 비슷하고 남성적인 느낌을 준다.",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 91,
+        "en_name": "Lyle",
+        "source_name": "라일",
+        "en_origin": "",
+        "source_origin": "",
+        "en_mean": "lyle, adventure, exploration, and independence",
+        "source_mean": "이 이름은 영어의 ‘lyle’(섬)에서 유래했을 수 있으며, 모험, 탐험, 독립을 상징함",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    },
+    {
+        "id": 92,
+        "en_name": "Lyman",
+        "source_name": "라이먼",
+        "en_origin": "",
+        "source_origin": "",
+        "en_mean": "This name may have originated from the Old English word lyman (a person living by the water), or it can be interpreted as sailor or navigator",
+        "source_mean": "이 이름은 고대 영어의 ‘lyman’(물가에 사는 사람)에서 유래했거나, ‘선원’ 또는 ‘항해자’로 해석될 수 있음",
+        "en_famous": "",
+        "character": [0,1,2,3,4,5,6,7,8,9]
+    }
+]

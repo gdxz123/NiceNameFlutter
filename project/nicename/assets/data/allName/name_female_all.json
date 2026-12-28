@@ -1,0 +1,3386 @@
+[
+  {
+    "eName": "Ada",
+    "cName": "艾达",
+    "fName": "艾達",
+    "eMean": "",
+    "fMean": "增光；快樂的；美麗",
+    "cMean": "增光；快乐的；美丽"
+  },
+  {
+    "eName": "Aaliyah",
+    "cName": "艾莉雅",
+    "fName": "艾莉雅",
+    "eMean": "",
+    "fMean": "崇高的，高尚的",
+    "cMean": "崇高的，高尚的"
+  },
+  {
+    "eName": "Aditi",
+    "cName": "艾迪蒂",
+    "fName": "艾迪蒂",
+    "eMean": "",
+    "fMean": "宇宙的；無邊無際的",
+    "cMean": "宇宙的；无边无际的"
+  },
+  {
+    "eName": "Adela",
+    "cName": "爱得拉",
+    "fName": "愛得拉",
+    "eMean": "",
+    "fMean": "尊貴的；優雅的",
+    "cMean": "尊贵的；优雅的"
+  },
+  {
+    "eName": "Adelaide",
+    "cName": "爱得莱德",
+    "fName": "愛得萊德",
+    "eMean": "",
+    "fMean": "高貴的；高貴階級的",
+    "cMean": "高贵的；高贵阶级的"
+  },
+  {
+    "eName": "Adele",
+    "cName": "爱戴尔",
+    "fName": "愛戴爾",
+    "eMean": "",
+    "fMean": "高貴的,善良的",
+    "cMean": "高贵的,善良的"
+  },
+  {
+    "eName": "Adora",
+    "cName": "艾朵拉",
+    "fName": "艾朵拉",
+    "eMean": "",
+    "fMean": "受鍾愛的人",
+    "cMean": "受锺爱的人"
+  },
+  {
+    "eName": "Afra",
+    "cName": "阿芙拉",
+    "fName": "阿芙拉",
+    "eMean": "",
+    "fMean": "塵土",
+    "cMean": "尘土"
+  },
+  {
+    "eName": "Agatha",
+    "cName": "爱葛莎",
+    "fName": "愛葛莎",
+    "eMean": "",
+    "fMean": "善良而美好的",
+    "cMean": "善良而美好的"
+  },
+  {
+    "eName": "Agnes",
+    "cName": "爱葛妮丝",
+    "fName": "愛葛妮絲",
+    "eMean": "",
+    "fMean": "純潔，高雅，貞節",
+    "cMean": "纯洁，高雅，贞节"
+  },
+  {
+    "eName": "Alani",
+    "cName": "艾莱妮",
+    "fName": "艾萊妮",
+    "eMean": "",
+    "fMean": "橘子樹",
+    "cMean": "橘子树"
+  },
+  {
+    "eName": "Alberta",
+    "cName": "爱尔柏塔",
+    "fName": "愛爾柏塔",
+    "eMean": "",
+    "fMean": "高貴顯赫的",
+    "cMean": "高贵显赫的"
+  },
+  {
+    "eName": "Alice",
+    "cName": "爱丽丝",
+    "fName": "愛麗絲",
+    "eMean": "",
+    "fMean": "尊貴的，真誠的",
+    "cMean": "尊贵的，真诚的"
+  },
+  {
+    "eName": "Alma",
+    "cName": "爱玛",
+    "fName": "愛瑪",
+    "eMean": "",
+    "fMean": "真情的、和善的、舞女",
+    "cMean": "真情的、和善的、舞女"
+  },
+  {
+    "eName": "Althea",
+    "cName": "奥尔瑟雅",
+    "fName": "奧爾瑟雅",
+    "eMean": "",
+    "fMean": "好預，醫治者",
+    "cMean": "好预，医治者"
+  },
+  {
+    "eName": "Alva",
+    "cName": "阿尔娃",
+    "fName": "阿爾娃",
+    "eMean": "",
+    "fMean": "白皙的",
+    "cMean": "白皙的"
+  },
+  {
+    "eName": "Alexandra",
+    "cName": "亚历珊卓",
+    "fName": "亞歷珊卓",
+    "eMean": "",
+    "fMean": "人類的保護者",
+    "cMean": "人类的保护者"
+  },
+  {
+    "eName": "Alisa",
+    "cName": "艾尔莎",
+    "fName": "艾爾莎",
+    "eMean": "",
+    "fMean": "美麗；島名",
+    "cMean": "美丽；岛名"
+  },
+  {
+    "eName": "Alison",
+    "cName": "艾莉森",
+    "fName": "艾莉森",
+    "eMean": "",
+    "fMean": "高貴的；優雅的",
+    "cMean": "高贵的；优雅的"
+  },
+  {
+    "eName": "Alyssa",
+    "cName": "艾莉莎",
+    "fName": "艾莉莎",
+    "eMean": "",
+    "fMean": "高貴的；優雅的",
+    "cMean": "高贵的；优雅的"
+  },
+  {
+    "eName": "Amanda",
+    "cName": "艾曼达",
+    "fName": "艾曼達",
+    "eMean": "",
+    "fMean": "值得愛的",
+    "cMean": "值得爱的"
+  },
+  {
+    "eName": "Amelia",
+    "cName": "阿蜜莉雅",
+    "fName": "阿蜜莉雅",
+    "eMean": "",
+    "fMean": "勤勉的，勞動的",
+    "cMean": "勤勉的，劳动的"
+  },
+  {
+    "eName": "Amity",
+    "cName": "艾米堤",
+    "fName": "艾米堤",
+    "eMean": "",
+    "fMean": "友誼",
+    "cMean": "友谊"
+  },
+  {
+    "eName": "Anila",
+    "cName": "艾尼娜",
+    "fName": "艾尼娜",
+    "eMean": "",
+    "fMean": "微風",
+    "cMean": "微风"
+  },
+  {
+    "eName": "Amy",
+    "cName": "艾咪",
+    "fName": "艾咪",
+    "eMean": "",
+    "fMean": "最心愛的人，可愛的",
+    "cMean": "最心爱的人，可爱的"
+  },
+  {
+    "eName": "Andrea",
+    "cName": "安德莉亚",
+    "fName": "安德莉亞",
+    "eMean": "",
+    "fMean": "有氣概，美麗而優雅",
+    "cMean": "有气概，美丽而优雅"
+  },
+  {
+    "eName": "Angela",
+    "cName": "安琪拉",
+    "fName": "安琪拉",
+    "eMean": "",
+    "fMean": "天使；報信者，安琪兒",
+    "cMean": "天使；报信者，安琪儿"
+  },
+  {
+    "eName": "Ann",
+    "cName": "安妮",
+    "fName": "安妮",
+    "eMean": "",
+    "fMean": "優雅的，仁慈",
+    "cMean": "优雅的，仁慈"
+  },
+  {
+    "eName": "Anna",
+    "cName": "安娜",
+    "fName": "安娜",
+    "eMean": "",
+    "fMean": "優雅",
+    "cMean": "优雅"
+  },
+  {
+    "eName": "Annabelle",
+    "cName": "安娜贝儿",
+    "fName": "安娜貝兒",
+    "eMean": "",
+    "fMean": "美麗的女子；可愛的；和藹可親的",
+    "cMean": "美丽的女子；可爱的；和蔼可亲的"
+  },
+  {
+    "eName": "Antonia",
+    "cName": "安东妮儿",
+    "fName": "安東妮兒",
+    "eMean": "",
+    "fMean": "無辭以贊，受尊崇的人",
+    "cMean": "无辞以赞，受尊崇的人"
+  },
+  {
+    "eName": "Apphia",
+    "cName": "艾菲艾",
+    "fName": "艾菲艾",
+    "eMean": "",
+    "fMean": "增多；上升",
+    "cMean": "增多；上升"
+  },
+  {
+    "eName": "April",
+    "cName": "艾谱莉",
+    "fName": "艾譜莉",
+    "eMean": "",
+    "fMean": "春天，大地初醒之時",
+    "cMean": "春天，大地初醒之时"
+  },
+  {
+    "eName": "Arabela",
+    "cName": "爱勒贝拉",
+    "fName": "愛勒貝拉",
+    "eMean": "",
+    "fMean": "美麗的祭壇，易於請求",
+    "cMean": "美丽的祭坛，易于请求"
+  },
+  {
+    "eName": "Arlene",
+    "cName": "爱琳娜",
+    "fName": "愛琳娜",
+    "eMean": "",
+    "fMean": "誓約、信物",
+    "cMean": "誓约、信物"
+  },
+  {
+    "eName": "Ashley",
+    "cName": "艾希莉",
+    "fName": "艾希莉",
+    "eMean": "",
+    "fMean": "梣樹草原",
+    "cMean": "梣树草原"
+  },
+  {
+    "eName": "Astrid",
+    "cName": "艾丝翠得",
+    "fName": "艾絲翠得",
+    "eMean": "",
+    "fMean": "神聖的力量；星星的",
+    "cMean": "神圣的力量；星星的"
+  },
+  {
+    "eName": "Atalanta",
+    "cName": "亚特兰特",
+    "fName": "亞特蘭特",
+    "eMean": "",
+    "fMean": "跑得快的美麗少女",
+    "cMean": "跑得快的美丽少女"
+  },
+  {
+    "eName": "Athena",
+    "cName": "雅典娜",
+    "fName": "雅典娜",
+    "eMean": "",
+    "fMean": "希臘神話中，智能、及戰爭的女神，雅典的保護神",
+    "cMean": "希腊神话中，智能、及战争的女神，雅典的保护神"
+  },
+  {
+    "eName": "Audrey",
+    "cName": "奥德莉",
+    "fName": "奧德莉",
+    "eMean": "",
+    "fMean": "高貴顯赫的人",
+    "cMean": "高贵显赫的人"
+  },
+  {
+    "eName": "Aurora",
+    "cName": "奥萝拉",
+    "fName": "奧蘿拉",
+    "eMean": "",
+    "fMean": "黎明女神",
+    "cMean": "黎明女神"
+  },
+  {
+    "eName": "Ava",
+    "cName": "艾娃",
+    "fName": "艾娃",
+    "eMean": "",
+    "fMean": "活著；呼吸",
+    "cMean": "活著；呼吸"
+  },
+  {
+    "eName": "Barbara",
+    "cName": "芭芭拉",
+    "fName": "芭芭拉",
+    "eMean": "",
+    "fMean": "外地來的人，異鄉人",
+    "cMean": "外地来的人，异乡人"
+  },
+  {
+    "eName": "Basia",
+    "cName": "贝莎",
+    "fName": "貝莎",
+    "eMean": "",
+    "fMean": "神的女兒",
+    "cMean": "神的女儿"
+  },
+  {
+    "eName": "Bblythe",
+    "cName": "布莱兹",
+    "fName": "布萊茲",
+    "eMean": "",
+    "fMean": "無憂無慮的；快樂的",
+    "cMean": "无忧无虑的；快乐的"
+  },
+  {
+    "eName": "Beatrice",
+    "cName": "碧翠丝",
+    "fName": "碧翠絲",
+    "eMean": "",
+    "fMean": "為人祈福或使人快樂的女孩",
+    "cMean": "为人祈福或使人快乐的女孩"
+  },
+  {
+    "eName": "Belen",
+    "cName": "贝琳",
+    "fName": "貝琳",
+    "eMean": "",
+    "fMean": "伯利恆",
+    "cMean": "伯利恆"
+  },
+  {
+    "eName": "Bella",
+    "cName": "贝拉",
+    "fName": "貝拉",
+    "eMean": "",
+    "fMean": "美麗的",
+    "cMean": "美丽的"
+  },
+  {
+    "eName": "Belle",
+    "cName": "贝拉",
+    "fName": "貝拉",
+    "eMean": "",
+    "fMean": "美麗的；誓約",
+    "cMean": "美丽的；誓约"
+  },
+  {
+    "eName": "Belinda",
+    "cName": "贝琳达",
+    "fName": "貝琳達",
+    "eMean": "",
+    "fMean": "像條蛇有智能又長壽的人",
+    "cMean": "像条蛇有智能又长寿的人"
+  },
+  {
+    "eName": "Bernice",
+    "cName": "柏妮丝",
+    "fName": "柏妮絲",
+    "eMean": "",
+    "fMean": "帶著勝利訊息來的人",
+    "cMean": "带著胜利讯息来的人"
+  },
+  {
+    "eName": "Bertha",
+    "cName": "柏莎",
+    "fName": "柏莎",
+    "eMean": "",
+    "fMean": "聰明、美麗或燦爛的",
+    "cMean": "聪明、美丽或灿烂的"
+  },
+  {
+    "eName": "Beryl",
+    "cName": "百丽儿",
+    "fName": "百麗兒",
+    "eMean": "",
+    "fMean": "綠寶石，幸運",
+    "cMean": "绿宝石，幸运"
+  },
+  {
+    "eName": "Bess",
+    "cName": "贝丝",
+    "fName": "貝絲",
+    "eMean": "",
+    "fMean": "誓約",
+    "cMean": "誓约"
+  },
+  {
+    "eName": "Betsy",
+    "cName": "贝琪",
+    "fName": "貝琪",
+    "eMean": "",
+    "fMean": "誓約",
+    "cMean": "誓约"
+  },
+  {
+    "eName": "Betty",
+    "cName": "贝蒂",
+    "fName": "貝蒂",
+    "eMean": "",
+    "fMean": "誓約",
+    "cMean": "誓约"
+  },
+  {
+    "eName": "Beulah",
+    "cName": "比尤莱",
+    "fName": "比尤萊",
+    "eMean": "",
+    "fMean": "已結婚的",
+    "cMean": "已结婚的"
+  },
+  {
+    "eName": "Beverly",
+    "cName": "贝芙丽",
+    "fName": "貝芙麗",
+    "eMean": "",
+    "fMean": "有海狸的小河",
+    "cMean": "有海狸的小河"
+  },
+  {
+    "eName": "Blanche",
+    "cName": "布兰琪",
+    "fName": "布蘭琪",
+    "eMean": "",
+    "fMean": "純潔無暇的；白晰美麗的",
+    "cMean": "纯洁无暇的；白晰美丽的"
+  },
+  {
+    "eName": "Bonnie",
+    "cName": "邦妮",
+    "fName": "邦妮",
+    "eMean": "",
+    "fMean": "甜美、優雅而善良的人",
+    "cMean": "甜美、优雅而善良的人"
+  },
+  {
+    "eName": "Breenda",
+    "cName": "布蓝达",
+    "fName": "布藍達",
+    "eMean": "",
+    "fMean": "挑撥者；劍；黑髮",
+    "cMean": "挑拨者；剑；黑髮"
+  },
+  {
+    "eName": "Brianna",
+    "cName": "布莱恩",
+    "fName": "布萊恩",
+    "eMean": "",
+    "fMean": "高貴的人",
+    "cMean": "高贵的人"
+  },
+  {
+    "eName": "Bridget",
+    "cName": "布丽姬特",
+    "fName": "布麗姬特",
+    "eMean": "",
+    "fMean": "強壯，力量",
+    "cMean": "强壮，力量"
+  },
+  {
+    "eName": "Brook",
+    "cName": "布鲁克",
+    "fName": "布魯克",
+    "eMean": "",
+    "fMean": "傍溪而居之人",
+    "cMean": "傍溪而居之人"
+  },
+  {
+    "eName": "Calista",
+    "cName": "卡莉丝塔",
+    "fName": "卡莉絲塔",
+    "eMean": "",
+    "fMean": "最美麗的女子",
+    "cMean": "最美丽的女子"
+  },
+  {
+    "eName": "Camille",
+    "cName": "卡蜜拉",
+    "fName": "卡蜜拉",
+    "eMean": "",
+    "fMean": "好品性的高貴女子",
+    "cMean": "好品性的高贵女子"
+  },
+  {
+    "eName": "Candice",
+    "cName": "坎蒂丝",
+    "fName": "坎蒂絲",
+    "eMean": "",
+    "fMean": "熱情，坦誠，純潔的",
+    "cMean": "热情，坦诚，纯洁的"
+  },
+  {
+    "eName": "Candance",
+    "cName": "坎蒂丝",
+    "fName": "坎蒂絲",
+    "eMean": "",
+    "fMean": "熱情，坦誠，純潔的",
+    "cMean": "热情，坦诚，纯洁的"
+  },
+  {
+    "eName": "Carol",
+    "cName": "卡萝",
+    "fName": "卡蘿",
+    "eMean": "",
+    "fMean": "歡唱，悅耳歡快的歌",
+    "cMean": "欢唱，悦耳欢快的歌"
+  },
+  {
+    "eName": "Cara",
+    "cName": "卡拉",
+    "fName": "卡拉",
+    "eMean": "",
+    "fMean": "朋友；親愛的人",
+    "cMean": "朋友；亲爱的人"
+  },
+  {
+    "eName": "Caroline",
+    "cName": "卡洛琳",
+    "fName": "卡洛琳",
+    "eMean": "",
+    "fMean": "驍勇、剛健和強壯的",
+    "cMean": "骁勇、刚健和强壮的"
+  },
+  {
+    "eName": "Carlin",
+    "cName": "卡琳",
+    "fName": "卡琳",
+    "eMean": "",
+    "fMean": "冠軍",
+    "cMean": "冠军"
+  },
+  {
+    "eName": "Caitlin",
+    "cName": "凯特琳",
+    "fName": "凱特琳",
+    "eMean": "",
+    "fMean": "純潔的人",
+    "cMean": "纯洁的人"
+  },
+  {
+    "eName": "Catherine",
+    "cName": "凯萨琳",
+    "fName": "凱薩琳",
+    "eMean": "",
+    "fMean": "純潔的人",
+    "cMean": "纯洁的人"
+  },
+  {
+    "eName": "Cathy",
+    "cName": "凯丝",
+    "fName": "凱絲",
+    "eMean": "",
+    "fMean": "純潔的人",
+    "cMean": "纯洁的人"
+  },
+  {
+    "eName": "Cecilia",
+    "cName": "塞西莉亚",
+    "fName": "塞西莉亞",
+    "eMean": "",
+    "fMean": "視力朦朧的人，失明的",
+    "cMean": "视力朦胧的人，失明的"
+  },
+  {
+    "eName": "Celeste",
+    "cName": "莎莉丝特",
+    "fName": "莎莉絲特",
+    "eMean": "",
+    "fMean": "最幸福的人，天國的",
+    "cMean": "最幸福的人，天国的"
+  },
+  {
+    "eName": "Charlotte",
+    "cName": "夏洛特",
+    "fName": "夏洛特",
+    "eMean": "",
+    "fMean": "身體強健女性化的",
+    "cMean": "身体强健女性化的"
+  },
+  {
+    "eName": "Chaya",
+    "cName": "查雅",
+    "fName": "查雅",
+    "eMean": "",
+    "fMean": "充滿活力的",
+    "cMean": "充满活力的"
+  },
+  {
+    "eName": "Cheryl",
+    "cName": "绮丽儿",
+    "fName": "綺麗兒",
+    "eMean": "",
+    "fMean": "珍愛的人，男子漢",
+    "cMean": "珍爱的人，男子汉"
+  },
+  {
+    "eName": "Cherry",
+    "cName": "绮莉",
+    "fName": "綺莉",
+    "eMean": "",
+    "fMean": "像櫻桃般紅潤的人",
+    "cMean": "像樱桃般红润的人"
+  },
+  {
+    "eName": "Cheryl",
+    "cName": "绮丽儿",
+    "fName": "綺麗兒",
+    "eMean": "",
+    "fMean": "珍愛的人，男子漢",
+    "cMean": "珍爱的人，男子汉"
+  },
+  {
+    "eName": "Chloe",
+    "cName": "克洛怡",
+    "fName": "克洛怡",
+    "eMean": "",
+    "fMean": "青春的，美麗的",
+    "cMean": "青春的，美丽的"
+  },
+  {
+    "eName": "Christine",
+    "cName": "克莉丝汀",
+    "fName": "克莉絲汀",
+    "eMean": "",
+    "fMean": "基督的追隨者，門徒",
+    "cMean": "基督的追随者，门徒"
+  },
+  {
+    "eName": "Clara",
+    "cName": "克莱拉",
+    "fName": "克萊拉",
+    "eMean": "",
+    "fMean": "明亮的；聰明的",
+    "cMean": "明亮的；聪明的"
+  },
+  {
+    "eName": "Claire",
+    "cName": "克莱儿",
+    "fName": "克萊兒",
+    "eMean": "",
+    "fMean": "燦爛的；聰明的",
+    "cMean": "灿烂的；聪明的"
+  },
+  {
+    "eName": "Clara",
+    "cName": "克莱拉",
+    "fName": "克萊拉",
+    "eMean": "",
+    "fMean": "明亮的；聰明的",
+    "cMean": "明亮的；聪明的"
+  },
+  {
+    "eName": "Clementine",
+    "cName": "克莱曼婷",
+    "fName": "克萊曼婷",
+    "eMean": "",
+    "fMean": "溫柔且仁慈的人",
+    "cMean": "温柔且仁慈的人"
+  },
+  {
+    "eName": "Constance",
+    "cName": "康斯坦丝",
+    "fName": "康斯坦絲",
+    "eMean": "",
+    "fMean": "堅定忠實的人",
+    "cMean": "坚定忠实的人"
+  },
+  {
+    "eName": "Cora",
+    "cName": "柯拉",
+    "fName": "柯拉",
+    "eMean": "",
+    "fMean": "處女；少女",
+    "cMean": "处女；少女"
+  },
+  {
+    "eName": "Coral",
+    "cName": "卡洛儿",
+    "fName": "卡洛兒",
+    "eMean": "",
+    "fMean": "珊瑚或贈品，彩石",
+    "cMean": "珊瑚或赠品，彩石"
+  },
+  {
+    "eName": "Cornelia",
+    "cName": "可妮莉雅",
+    "fName": "可妮莉雅",
+    "eMean": "",
+    "fMean": "山茱萸樹，號角",
+    "cMean": "山茱萸树，号角"
+  },
+  {
+    "eName": "Crystal",
+    "cName": "克莉斯多",
+    "fName": "克莉斯多",
+    "eMean": "",
+    "fMean": "晶瑩的冰，透明的靈魂",
+    "cMean": "晶莹的冰，透明的灵魂"
+  },
+  {
+    "eName": "Cynthia",
+    "cName": "辛西亚",
+    "fName": "辛西亞",
+    "eMean": "",
+    "fMean": "月亮女神戴安娜的稱號",
+    "cMean": "月亮女神戴安娜的称号"
+  },
+  {
+    "eName": "Daisy",
+    "cName": "黛西",
+    "fName": "黛西",
+    "eMean": "",
+    "fMean": "雛菊",
+    "cMean": "雏菊"
+  },
+  {
+    "eName": "Dale",
+    "cName": "黛儿",
+    "fName": "黛兒",
+    "eMean": "",
+    "fMean": "居住在丘陵間之山谷中者",
+    "cMean": "居住在丘陵间之山谷中者"
+  },
+  {
+    "eName": "Dana",
+    "cName": "黛娜",
+    "fName": "黛娜",
+    "eMean": "",
+    "fMean": "來自丹麥的人；神的母親；聰明且純潔的",
+    "cMean": "来自丹麦的人；神的母亲；聪明且纯洁的"
+  },
+  {
+    "eName": "Damla",
+    "cName": "达姆拉",
+    "fName": "達姆拉",
+    "eMean": "",
+    "fMean": "水珠",
+    "cMean": "水珠"
+  },
+  {
+    "eName": "Daphne",
+    "cName": "黛芙妮",
+    "fName": "黛芙妮",
+    "eMean": "",
+    "fMean": "月桂樹；桂冠",
+    "cMean": "月桂树；桂冠"
+  },
+  {
+    "eName": "Darlene",
+    "cName": "达莲娜",
+    "fName": "達蓮娜",
+    "eMean": "",
+    "fMean": "溫柔可愛；體貼地愛",
+    "cMean": "温柔可爱；体贴地爱"
+  },
+  {
+    "eName": "Dawn",
+    "cName": "潼恩",
+    "fName": "潼恩",
+    "eMean": "",
+    "fMean": "黎明，喚醒，振作",
+    "cMean": "黎明，唤醒，振作"
+  },
+  {
+    "eName": "Debby",
+    "cName": "黛碧",
+    "fName": "黛碧",
+    "eMean": "",
+    "fMean": "蜜蜂；蜂王",
+    "cMean": "蜜蜂；蜂王"
+  },
+  {
+    "eName": "Deborah",
+    "cName": "黛博拉",
+    "fName": "黛博拉",
+    "eMean": "",
+    "fMean": "蜜蜂；蜂王",
+    "cMean": "蜜蜂；蜂王"
+  },
+  {
+    "eName": "Deirdre",
+    "cName": "迪得莉",
+    "fName": "迪得莉",
+    "eMean": "",
+    "fMean": "憂愁的",
+    "cMean": "忧愁的"
+  },
+  {
+    "eName": "Delia",
+    "cName": "迪丽雅",
+    "fName": "迪麗雅",
+    "eMean": "",
+    "fMean": "牧羊女",
+    "cMean": "牧羊女"
+  },
+  {
+    "eName": "Denise",
+    "cName": "丹尼丝",
+    "fName": "丹尼絲",
+    "eMean": "",
+    "fMean": "代表花",
+    "cMean": "代表花"
+  },
+  {
+    "eName": "Destiny",
+    "cName": "黛丝特妮",
+    "fName": "黛絲特妮",
+    "eMean": "",
+    "fMean": "決定的",
+    "cMean": "决定的"
+  },
+  {
+    "eName": "Diana",
+    "cName": "戴安娜",
+    "fName": "戴安娜",
+    "eMean": "",
+    "fMean": "光亮如白畫；月亮女神",
+    "cMean": "光亮如白画；月亮女神"
+  },
+  {
+    "eName": "Dinah",
+    "cName": "黛娜",
+    "fName": "黛娜",
+    "eMean": "",
+    "fMean": "被評判的人，雅各的女兒",
+    "cMean": "被评判的人，雅各的女儿"
+  },
+  {
+    "eName": "Dolores",
+    "cName": "多洛莉丝",
+    "fName": "多洛莉絲",
+    "eMean": "",
+    "fMean": "悲傷，痛苦或遺憾",
+    "cMean": "悲伤，痛苦或遗憾"
+  },
+  {
+    "eName": "Dominic",
+    "cName": "多明尼卡",
+    "fName": "多明尼卡",
+    "eMean": "",
+    "fMean": "屬於世界的",
+    "cMean": "属于世界的"
+  },
+  {
+    "eName": "Donna",
+    "cName": "唐娜",
+    "fName": "唐娜",
+    "eMean": "",
+    "fMean": "貴婦，淑女，夫人",
+    "cMean": "贵妇，淑女，夫人"
+  },
+  {
+    "eName": "Doreen",
+    "cName": "多琳",
+    "fName": "多琳",
+    "eMean": "",
+    "fMean": "神的贈禮",
+    "cMean": "神的赠礼"
+  },
+  {
+    "eName": "Dora",
+    "cName": "朵拉",
+    "fName": "朵拉",
+    "eMean": "",
+    "fMean": "神的贈禮",
+    "cMean": "神的赠礼"
+  },
+  {
+    "eName": "Doris",
+    "cName": "多莉丝",
+    "fName": "多莉絲",
+    "eMean": "",
+    "fMean": "來自大海的；海洋女神",
+    "cMean": "来自大海的；海洋女神"
+  },
+  {
+    "eName": "Dorothy",
+    "cName": "桃乐斯",
+    "fName": "桃樂斯",
+    "eMean": "",
+    "fMean": "贈禮",
+    "cMean": "赠礼"
+  },
+  {
+    "eName": "Eartha",
+    "cName": "尔莎",
+    "fName": "爾莎",
+    "eMean": "",
+    "fMean": "土地或泥土；比喻像大地般堅忍的人",
+    "cMean": "土地或泥土；比喻像大地般坚忍的人"
+  },
+  {
+    "eName": "Eden",
+    "cName": "伊甸",
+    "fName": "伊甸",
+    "eMean": "",
+    "fMean": "聖經中的樂園，歡樂之地",
+    "cMean": "圣经中的乐园，欢乐之地"
+  },
+  {
+    "eName": "Edith",
+    "cName": "伊蒂丝",
+    "fName": "伊蒂絲",
+    "eMean": "",
+    "fMean": "格鬥；戰爭",
+    "cMean": "格斗；战争"
+  },
+  {
+    "eName": "Edwina",
+    "cName": "艾德文娜",
+    "fName": "艾德文娜",
+    "eMean": "",
+    "fMean": "有價值的朋友；財產的獲得者",
+    "cMean": "有价值的朋友；财产的获得者"
+  },
+  {
+    "eName": "Eileen",
+    "cName": "爱琳",
+    "fName": "愛琳",
+    "eMean": "",
+    "fMean": "光亮的，討人喜歡的",
+    "cMean": "光亮的，讨人喜欢的"
+  },
+  {
+    "eName": "Elaine",
+    "cName": "伊莲恩",
+    "fName": "伊蓮恩",
+    "eMean": "",
+    "fMean": "光亮的；年幼的小鹿",
+    "cMean": "光亮的；年幼的小鹿"
+  },
+  {
+    "eName": "Eleanore",
+    "cName": "爱琳诺",
+    "fName": "愛琳諾",
+    "eMean": "",
+    "fMean": "光亮的；多產的，肥沃的，有收穫的",
+    "cMean": "光亮的；多产的，肥沃的，有收穫的"
+  },
+  {
+    "eName": "Elizabeth",
+    "cName": "伊莉莎白",
+    "fName": "伊莉莎白",
+    "eMean": "",
+    "fMean": "誓約",
+    "cMean": "誓约"
+  },
+  {
+    "eName": "Ella",
+    "cName": "艾拉",
+    "fName": "艾拉",
+    "eMean": "",
+    "fMean": "美麗的童話；憐憫",
+    "cMean": "美丽的童话；怜悯"
+  },
+  {
+    "eName": "Ellen",
+    "cName": "艾伦",
+    "fName": "艾倫",
+    "eMean": "",
+    "fMean": "火把",
+    "cMean": "火把"
+  },
+  {
+    "eName": "Elma",
+    "cName": "艾尔玛",
+    "fName": "艾爾瑪",
+    "eMean": "",
+    "fMean": "富愛心的人，親切的",
+    "cMean": "富爱心的人，亲切的"
+  },
+  {
+    "eName": "Elsa",
+    "cName": "爱尔莎",
+    "fName": "愛爾莎",
+    "eMean": "",
+    "fMean": "誠實的",
+    "cMean": "诚实的"
+  },
+  {
+    "eName": "Elsie",
+    "cName": "艾西",
+    "fName": "艾西",
+    "eMean": "",
+    "fMean": "誓約，誠實的",
+    "cMean": "誓约，诚实的"
+  },
+  {
+    "eName": "Elvira",
+    "cName": "艾薇拉",
+    "fName": "艾薇拉",
+    "eMean": "",
+    "fMean": "小精靈，白種人的",
+    "cMean": "小精灵，白种人的"
+  },
+  {
+    "eName": "Elva",
+    "cName": "艾娃",
+    "fName": "艾娃",
+    "eMean": "",
+    "fMean": "神奇且智能的",
+    "cMean": "神奇且智能的"
+  },
+  {
+    "eName": "Emily",
+    "cName": "艾蜜莉",
+    "fName": "艾蜜莉",
+    "eMean": "",
+    "fMean": "競爭者；對手",
+    "cMean": "竞争者；对手"
+  },
+  {
+    "eName": "Emma",
+    "cName": "艾玛",
+    "fName": "艾瑪",
+    "eMean": "",
+    "fMean": "宇宙的",
+    "cMean": "宇宙的"
+  },
+  {
+    "eName": "Enid",
+    "cName": "伊妮德",
+    "fName": "伊妮德",
+    "eMean": "",
+    "fMean": "純潔得毫無瑕庛",
+    "cMean": "纯洁得毫无瑕庛"
+  },
+  {
+    "eName": "Erin",
+    "cName": "爱琳",
+    "fName": "愛琳",
+    "eMean": "",
+    "fMean": "鑲在海中是的翡翠；和平，安寧之源",
+    "cMean": "镶在海中是的翡翠；和平，安宁之源"
+  },
+  {
+    "eName": "Erica",
+    "cName": "艾丽卡",
+    "fName": "艾麗卡",
+    "eMean": "",
+    "fMean": "有權力的；帝王的；統治者",
+    "cMean": "有权力的；帝王的；统治者"
+  },
+  {
+    "eName": "Esther",
+    "cName": "艾丝特",
+    "fName": "艾絲特",
+    "eMean": "",
+    "fMean": "星星",
+    "cMean": "星星"
+  },
+  {
+    "eName": "Ethel",
+    "cName": "艾瑟儿",
+    "fName": "艾瑟兒",
+    "eMean": "",
+    "fMean": "尊貴的；出身高貴的",
+    "cMean": "尊贵的；出身高贵的"
+  },
+  {
+    "eName": "Eudora",
+    "cName": "尤朵拉",
+    "fName": "尤朵拉",
+    "eMean": "",
+    "fMean": "可愛的贈禮，美好的、愉快的",
+    "cMean": "可爱的赠礼，美好的、愉快的"
+  },
+  {
+    "eName": "Eunice",
+    "cName": "尤妮丝",
+    "fName": "尤妮絲",
+    "eMean": "",
+    "fMean": "快樂的勝利",
+    "cMean": "快乐的胜利"
+  },
+  {
+    "eName": "Evangeline",
+    "cName": "伊文捷琳",
+    "fName": "伊文捷琳",
+    "eMean": "",
+    "fMean": "福音的信差，福音；天使",
+    "cMean": "福音的信差，福音；天使"
+  },
+  {
+    "eName": "Eve",
+    "cName": "伊芙",
+    "fName": "伊芙",
+    "eMean": "",
+    "fMean": "生命；賦予生命者生靈之母",
+    "cMean": "生命；赋予生命者生灵之母"
+  },
+  {
+    "eName": "Evelyn",
+    "cName": "伊芙琳",
+    "fName": "伊芙琳",
+    "eMean": "",
+    "fMean": "生命；易相處的人；令人愉快的人",
+    "cMean": "生命；易相处的人；令人愉快的人"
+  },
+  {
+    "eName": "Faithe",
+    "cName": "费滋",
+    "fName": "費滋",
+    "eMean": "",
+    "fMean": "忠實可信的人",
+    "cMean": "忠实可信的人"
+  },
+  {
+    "eName": "Faith",
+    "cName": "费丝",
+    "fName": "費絲",
+    "eMean": "",
+    "fMean": "信念",
+    "cMean": "信念"
+  },
+  {
+    "eName": "Fanny",
+    "cName": "梵妮",
+    "fName": "梵妮",
+    "eMean": "",
+    "fMean": "自由之人",
+    "cMean": "自由之人"
+  },
+  {
+    "eName": "Fay",
+    "cName": "费怡",
+    "fName": "費怡",
+    "eMean": "",
+    "fMean": "忠貞或忠誠；小仙女",
+    "cMean": "忠贞或忠诚；小仙女"
+  },
+  {
+    "eName": "Flora",
+    "cName": "弗罗拉",
+    "fName": "弗羅拉",
+    "eMean": "",
+    "fMean": "花；花之神",
+    "cMean": "花；花之神"
+  },
+  {
+    "eName": "Florence",
+    "cName": "弗罗伦丝",
+    "fName": "弗羅倫絲",
+    "eMean": "",
+    "fMean": "開花的或美麗的",
+    "cMean": "开花的或美丽的"
+  },
+  {
+    "eName": "Frances",
+    "cName": "法兰西斯",
+    "fName": "法蘭西斯",
+    "eMean": "",
+    "fMean": "自由之人，無拘束的人",
+    "cMean": "自由之人，无拘束的人"
+  },
+  {
+    "eName": "Freda",
+    "cName": "弗莉达",
+    "fName": "弗莉達",
+    "eMean": "",
+    "fMean": "和平；領導者",
+    "cMean": "和平；领导者"
+  },
+  {
+    "eName": "Frederica",
+    "cName": "菲蕾德翠卡",
+    "fName": "菲蕾德翠卡",
+    "eMean": "",
+    "fMean": "和平的領導者",
+    "cMean": "和平的领导者"
+  },
+  {
+    "eName": "Gabrielle",
+    "cName": "嘉比里拉",
+    "fName": "嘉比里拉",
+    "eMean": "",
+    "fMean": "力量",
+    "cMean": "力量"
+  },
+  {
+    "eName": "Gail",
+    "cName": "盖尔",
+    "fName": "蓋爾",
+    "eMean": "",
+    "fMean": "快樂的；唱歌；峽谷",
+    "cMean": "快乐的；唱歌；峡谷"
+  },
+  {
+    "eName": "Gemma",
+    "cName": "姬玛",
+    "fName": "姬瑪",
+    "eMean": "",
+    "fMean": "寶石",
+    "cMean": "宝石"
+  },
+  {
+    "eName": "Genevieve",
+    "cName": "珍妮芙",
+    "fName": "珍妮芙",
+    "eMean": "",
+    "fMean": "金髮碧眼的人；白種人",
+    "cMean": "金髮碧眼的人；白种人"
+  },
+  {
+    "eName": "Georgia",
+    "cName": "乔治亚",
+    "fName": "喬治亞",
+    "eMean": "",
+    "fMean": "農夫",
+    "cMean": "农夫"
+  },
+  {
+    "eName": "Geraldine",
+    "cName": "娇拉汀",
+    "fName": "嬌拉汀",
+    "eMean": "",
+    "fMean": "強而有力的長矛",
+    "cMean": "强而有力的长矛"
+  },
+  {
+    "eName": "Gill",
+    "cName": "姬儿",
+    "fName": "姬兒",
+    "eMean": "",
+    "fMean": "少女",
+    "cMean": "少女"
+  },
+  {
+    "eName": "Gina",
+    "cName": "吉娜、珍娜",
+    "fName": "吉娜、珍娜",
+    "eMean": "",
+    "fMean": "嬌小,美麗黑髮的女人",
+    "cMean": "娇小,美丽黑髮的女人"
+  },
+  {
+    "eName": "Giselle",
+    "cName": "吉榭尔",
+    "fName": "吉榭爾",
+    "eMean": "",
+    "fMean": "一把劍",
+    "cMean": "一把剑"
+  },
+  {
+    "eName": "Gladys",
+    "cName": "葛莱蒂丝",
+    "fName": "葛萊蒂絲",
+    "eMean": "",
+    "fMean": "公主",
+    "cMean": "公主"
+  },
+  {
+    "eName": "Gloria",
+    "cName": "葛罗瑞亚",
+    "fName": "葛羅瑞亞",
+    "eMean": "",
+    "fMean": "榮耀者，光榮者",
+    "cMean": "荣耀者，光荣者"
+  },
+  {
+    "eName": "Grace",
+    "cName": "葛瑞丝",
+    "fName": "葛瑞絲",
+    "eMean": "",
+    "fMean": "優雅的",
+    "cMean": "优雅的"
+  },
+  {
+    "eName": "Griselda",
+    "cName": "葛莉谢尔达",
+    "fName": "葛莉謝爾達",
+    "eMean": "",
+    "fMean": "指對丈夫極順從和忍耐的女人",
+    "cMean": "指对丈夫极顺从和忍耐的女人"
+  },
+  {
+    "eName": "Gustave",
+    "cName": "葛佳丝塔芙",
+    "fName": "葛佳絲塔芙",
+    "eMean": "",
+    "fMean": "戰爭",
+    "cMean": "战争"
+  },
+  {
+    "eName": "Gwendolyn",
+    "cName": "关德琳",
+    "fName": "關德琳",
+    "eMean": "",
+    "fMean": "白色眉毛的",
+    "cMean": "白色眉毛的"
+  },
+  {
+    "eName": "Hannah",
+    "cName": "汉娜",
+    "fName": "漢娜",
+    "eMean": "",
+    "fMean": "優雅的",
+    "cMean": "优雅的"
+  },
+  {
+    "eName": "Harriet",
+    "cName": "哈莉特",
+    "fName": "哈莉特",
+    "eMean": "",
+    "fMean": "家庭主婦",
+    "cMean": "家庭主妇"
+  },
+  {
+    "eName": "Hazel",
+    "cName": "海柔尔",
+    "fName": "海柔爾",
+    "eMean": "",
+    "fMean": "領袖，指揮官",
+    "cMean": "领袖，指挥官"
+  },
+  {
+    "eName": "Heather",
+    "cName": "赫瑟尔",
+    "fName": "赫瑟爾",
+    "eMean": "",
+    "fMean": "開花的石楠",
+    "cMean": "开花的石楠"
+  },
+  {
+    "eName": "Hedda",
+    "cName": "赫达",
+    "fName": "赫達",
+    "eMean": "",
+    "fMean": "鬥爭或戰鬥",
+    "cMean": "斗争或战斗"
+  },
+  {
+    "eName": "Hedwig",
+    "cName": "海德薇格",
+    "fName": "海德薇格",
+    "eMean": "",
+    "fMean": "戰爭",
+    "cMean": "战争"
+  },
+  {
+    "eName": "Hedy",
+    "cName": "赫蒂",
+    "fName": "赫蒂",
+    "eMean": "",
+    "fMean": "甜蜜，又令人欣賞的",
+    "cMean": "甜蜜，又令人欣赏的"
+  },
+  {
+    "eName": "Helen",
+    "cName": "海伦",
+    "fName": "海倫",
+    "eMean": "",
+    "fMean": "火把；光亮的",
+    "cMean": "火把；光亮的"
+  },
+  {
+    "eName": "Heloise",
+    "cName": "海洛伊丝",
+    "fName": "海洛伊絲",
+    "eMean": "",
+    "fMean": "健全的；在戰場上很出名",
+    "cMean": "健全的；在战场上很出名"
+  },
+  {
+    "eName": "Hermosa",
+    "cName": "何蒙莎",
+    "fName": "何蒙莎",
+    "eMean": "",
+    "fMean": "美麗",
+    "cMean": "美丽"
+  },
+  {
+    "eName": "Hilda",
+    "cName": "希尔达",
+    "fName": "希爾達",
+    "eMean": "",
+    "fMean": "戰鬥；女戰士",
+    "cMean": "战斗；女战士"
+  },
+  {
+    "eName": "Hilary",
+    "cName": "希拉瑞莉",
+    "fName": "希拉瑞莉",
+    "eMean": "",
+    "fMean": "快樂的",
+    "cMean": "快乐的"
+  },
+  {
+    "eName": "Honey",
+    "cName": "汉妮",
+    "fName": "漢妮",
+    "eMean": "",
+    "fMean": "親愛的人",
+    "cMean": "亲爱的人"
+  },
+  {
+    "eName": "Hulda",
+    "cName": "胡尔达",
+    "fName": "胡爾達",
+    "eMean": "",
+    "fMean": "優雅，被大眾深深喜愛的",
+    "cMean": "优雅，被大众深深喜爱的"
+  },
+  {
+    "eName": "Ida",
+    "cName": "艾达",
+    "fName": "艾達",
+    "eMean": "",
+    "fMean": "快樂的，勤奮的，富有的",
+    "cMean": "快乐的，勤奋的，富有的"
+  },
+  {
+    "eName": "Ina",
+    "cName": "艾娜",
+    "fName": "艾娜",
+    "eMean": "",
+    "fMean": "母親",
+    "cMean": "母亲"
+  },
+  {
+    "eName": "Ingrid",
+    "cName": "英格丽",
+    "fName": "英格麗",
+    "eMean": "",
+    "fMean": "女兒；可愛的人",
+    "cMean": "女儿；可爱的人"
+  },
+  {
+    "eName": "Irene",
+    "cName": "爱琳",
+    "fName": "愛琳",
+    "eMean": "",
+    "fMean": "和平；和平女神",
+    "cMean": "和平；和平女神"
+  },
+  {
+    "eName": "Iris",
+    "cName": "爱莉丝",
+    "fName": "愛莉絲",
+    "eMean": "",
+    "fMean": "彩虹女神；鳶尾花",
+    "cMean": "彩虹女神；鸢尾花"
+  },
+  {
+    "eName": "Irma",
+    "cName": "艾尔玛",
+    "fName": "艾爾瑪",
+    "eMean": "",
+    "fMean": "地位很高的；高貴的",
+    "cMean": "地位很高的；高贵的"
+  },
+  {
+    "eName": "Isabel",
+    "cName": "伊莎蓓尔",
+    "fName": "伊莎蓓爾",
+    "eMean": "",
+    "fMean": "誓約",
+    "cMean": "誓约"
+  },
+  {
+    "eName": "Ivy",
+    "cName": "艾薇",
+    "fName": "艾薇",
+    "eMean": "",
+    "fMean": "希臘傳說中的神聖食物",
+    "cMean": "希腊传说中的神圣食物"
+  },
+  {
+    "eName": "Jacqueline",
+    "cName": "贾桂琳",
+    "fName": "賈桂琳",
+    "eMean": "",
+    "fMean": "保護",
+    "cMean": "保护"
+  },
+  {
+    "eName": "Jade",
+    "cName": "婕德",
+    "fName": "婕德",
+    "eMean": "",
+    "fMean": "玉石",
+    "cMean": "玉石"
+  },
+  {
+    "eName": "Jamie",
+    "cName": "婕咪",
+    "fName": "婕咪",
+    "eMean": "",
+    "fMean": "取而代之者",
+    "cMean": "取而代之者"
+  },
+  {
+    "eName": "Jane",
+    "cName": "珍",
+    "fName": "珍",
+    "eMean": "",
+    "fMean": "慈悲的；少女",
+    "cMean": "慈悲的；少女"
+  },
+  {
+    "eName": "Janet",
+    "cName": "珍妮特",
+    "fName": "珍妮特",
+    "eMean": "",
+    "fMean": "少女，恩賜",
+    "cMean": "少女，恩赐"
+  },
+  {
+    "eName": "Janice",
+    "cName": "珍尼丝",
+    "fName": "珍尼絲",
+    "eMean": "",
+    "fMean": "少女；仁慈的",
+    "cMean": "少女；仁慈的"
+  },
+  {
+    "eName": "Jean",
+    "cName": "琴",
+    "fName": "琴",
+    "eMean": "",
+    "fMean": "慈悲的",
+    "cMean": "慈悲的"
+  },
+  {
+    "eName": "Jennifer",
+    "cName": "珍尼佛",
+    "fName": "珍尼佛",
+    "eMean": "",
+    "fMean": "白色的波；施魔法，妖豔，迷人的女人",
+    "cMean": "白色的波；施魔法，妖豔，迷人的女人"
+  },
+  {
+    "eName": "Jenny",
+    "cName": "珍妮",
+    "fName": "珍妮",
+    "eMean": "",
+    "fMean": "少女",
+    "cMean": "少女"
+  },
+  {
+    "eName": "Jessie",
+    "cName": "婕西",
+    "fName": "婕西",
+    "eMean": "",
+    "fMean": "恩寵；財富",
+    "cMean": "恩宠；财富"
+  },
+  {
+    "eName": "Jessica",
+    "cName": "杰西嘉",
+    "fName": "傑西嘉",
+    "eMean": "",
+    "fMean": "恩寵；財富",
+    "cMean": "恩宠；财富"
+  },
+  {
+    "eName": "Jill",
+    "cName": "姬儿",
+    "fName": "姬兒",
+    "eMean": "",
+    "fMean": "少女；戀人",
+    "cMean": "少女；恋人"
+  },
+  {
+    "eName": "Jo",
+    "cName": "乔",
+    "fName": "喬",
+    "eMean": "",
+    "fMean": "戀人",
+    "cMean": "恋人"
+  },
+  {
+    "eName": "Joa",
+    "cName": "琼",
+    "fName": "瓊",
+    "eMean": "",
+    "fMean": "仁慈的贈禮",
+    "cMean": "仁慈的赠礼"
+  },
+  {
+    "eName": "Joanna",
+    "cName": "琼安娜",
+    "fName": "瓊安娜",
+    "eMean": "",
+    "fMean": "仁慈的贈禮",
+    "cMean": "仁慈的赠礼"
+  },
+  {
+    "eName": "Joanne",
+    "cName": "希伯来",
+    "fName": "希伯來",
+    "eMean": "",
+    "fMean": "仁慈的贈禮",
+    "cMean": "仁慈的赠礼"
+  },
+  {
+    "eName": "Jocelyn",
+    "cName": "贾思琳",
+    "fName": "賈思琳",
+    "eMean": "",
+    "fMean": "愉快的；快樂的",
+    "cMean": "愉快的；快乐的"
+  },
+  {
+    "eName": "Jodie",
+    "cName": "乔蒂",
+    "fName": "喬蒂",
+    "eMean": "",
+    "fMean": "非常文靜；讚美",
+    "cMean": "非常文静；讚美"
+  },
+  {
+    "eName": "Jolie",
+    "cName": "乔莉",
+    "fName": "喬莉",
+    "eMean": "",
+    "fMean": "美麗的",
+    "cMean": "美丽的"
+  },
+  {
+    "eName": "Josephine",
+    "cName": "约瑟芬",
+    "fName": "約瑟芬",
+    "eMean": "",
+    "fMean": "增強；多產的女子",
+    "cMean": "增强；多产的女子"
+  },
+  {
+    "eName": "Joy",
+    "cName": "乔伊",
+    "fName": "喬伊",
+    "eMean": "",
+    "fMean": "欣喜；快樂",
+    "cMean": "欣喜；快乐"
+  },
+  {
+    "eName": "Joyce",
+    "cName": "乔伊丝",
+    "fName": "喬伊絲",
+    "eMean": "",
+    "fMean": "快樂的；歡樂的",
+    "cMean": "快乐的；欢乐的"
+  },
+  {
+    "eName": "Judith",
+    "cName": "朱蒂斯",
+    "fName": "朱蒂斯",
+    "eMean": "",
+    "fMean": "讚美；文靜之女子",
+    "cMean": "讚美；文静之女子"
+  },
+  {
+    "eName": "Judy",
+    "cName": "朱蒂",
+    "fName": "朱蒂",
+    "eMean": "",
+    "fMean": "讚美",
+    "cMean": "讚美"
+  },
+  {
+    "eName": "Julia",
+    "cName": "朱丽亚",
+    "fName": "朱麗亞",
+    "eMean": "",
+    "fMean": "頭髮柔軟的；年輕",
+    "cMean": "头髮柔软的；年轻"
+  },
+  {
+    "eName": "Julie",
+    "cName": "朱莉",
+    "fName": "朱莉",
+    "eMean": "",
+    "fMean": "有張柔和平靜臉龐的",
+    "cMean": "有张柔和平静脸庞的"
+  },
+  {
+    "eName": "Juliet",
+    "cName": "茱丽叶",
+    "fName": "茱麗葉",
+    "eMean": "",
+    "fMean": "頭髮柔軟的；年輕的",
+    "cMean": "头髮柔软的；年轻的"
+  },
+  {
+    "eName": "June",
+    "cName": "朱恩",
+    "fName": "朱恩",
+    "eMean": "",
+    "fMean": "六月",
+    "cMean": "六月"
+  },
+  {
+    "eName": "Kama",
+    "cName": "卡玛",
+    "fName": "卡瑪",
+    "eMean": "",
+    "fMean": "愛之神",
+    "cMean": "爱之神"
+  },
+  {
+    "eName": "Karen",
+    "cName": "凯伦",
+    "fName": "凱倫",
+    "eMean": "",
+    "fMean": "純潔",
+    "cMean": "纯洁"
+  },
+  {
+    "eName": "Kate",
+    "cName": "凯特",
+    "fName": "凱特",
+    "eMean": "",
+    "fMean": "純潔的",
+    "cMean": "纯洁的"
+  },
+  {
+    "eName": "Katherine",
+    "cName": "凯萨琳",
+    "fName": "凱薩琳",
+    "eMean": "",
+    "fMean": "純潔的",
+    "cMean": "纯洁的"
+  },
+  {
+    "eName": "Kay",
+    "cName": "凯伊",
+    "fName": "凱伊",
+    "eMean": "",
+    "fMean": "欣喜的；亞瑟王之兄弟",
+    "cMean": "欣喜的；亚瑟王之兄弟"
+  },
+  {
+    "eName": "Kelly",
+    "cName": "凯莉",
+    "fName": "凱莉",
+    "eMean": "",
+    "fMean": "女戰士",
+    "cMean": "女战士"
+  },
+  {
+    "eName": "Kimberley",
+    "cName": "金百莉",
+    "fName": "金百莉",
+    "eMean": "",
+    "fMean": "出生皇家草地上的人",
+    "cMean": "出生皇家草地上的人"
+  },
+  {
+    "eName": "Kitty",
+    "cName": "吉蒂",
+    "fName": "吉蒂",
+    "eMean": "",
+    "fMean": "純潔的",
+    "cMean": "纯洁的"
+  },
+  {
+    "eName": "Kristin",
+    "cName": "克莉丝汀",
+    "fName": "克莉絲汀",
+    "eMean": "",
+    "fMean": "基督的追隨者、門徒",
+    "cMean": "基督的追随者、门徒"
+  },
+  {
+    "eName": "Lara",
+    "cName": "罗拉",
+    "fName": "羅拉",
+    "eMean": "",
+    "fMean": "笑著的",
+    "cMean": "笑著的"
+  },
+  {
+    "eName": "Laura",
+    "cName": "罗拉",
+    "fName": "羅拉",
+    "eMean": "",
+    "fMean": "月桂樹；勝利",
+    "cMean": "月桂树；胜利"
+  },
+  {
+    "eName": "Laurel",
+    "cName": "罗瑞尔",
+    "fName": "羅瑞爾",
+    "eMean": "",
+    "fMean": "月桂樹；勝利",
+    "cMean": "月桂树；胜利"
+  },
+  {
+    "eName": "Lauren",
+    "cName": "罗伦",
+    "fName": "羅倫",
+    "eMean": "",
+    "fMean": "月桂樹",
+    "cMean": "月桂树"
+  },
+  {
+    "eName": "Lee",
+    "cName": "李",
+    "fName": "李",
+    "eMean": "",
+    "fMean": "草地的居民；庇護所",
+    "cMean": "草地的居民；庇护所"
+  },
+  {
+    "eName": "Leila",
+    "cName": "莉拉",
+    "fName": "莉拉",
+    "eMean": "",
+    "fMean": "黑髮的美女子；夜晚出生的",
+    "cMean": "黑髮的美女子；夜晚出生的"
+  },
+  {
+    "eName": "Lena",
+    "cName": "莉娜",
+    "fName": "莉娜",
+    "eMean": "",
+    "fMean": "寄宿；寓所",
+    "cMean": "寄宿；寓所"
+  },
+  {
+    "eName": "Leona",
+    "cName": "李奥娜",
+    "fName": "李奧娜",
+    "eMean": "",
+    "fMean": "獅",
+    "cMean": "狮"
+  },
+  {
+    "eName": "Lesley",
+    "cName": "雷思丽",
+    "fName": "雷思麗",
+    "eMean": "",
+    "fMean": "來自老的保壘；冬青園",
+    "cMean": "来自老的保垒；冬青园"
+  },
+  {
+    "eName": "Letitia",
+    "cName": "列蒂西雅",
+    "fName": "列蒂西雅",
+    "eMean": "",
+    "fMean": "快樂的；欣喜的",
+    "cMean": "快乐的；欣喜的"
+  },
+  {
+    "eName": "Lila",
+    "cName": "丽娜",
+    "fName": "麗娜",
+    "eMean": "",
+    "fMean": "丁香花",
+    "cMean": "丁香花"
+  },
+  {
+    "eName": "Lilith",
+    "cName": "李莉斯",
+    "fName": "李莉斯",
+    "eMean": "",
+    "fMean": "屬於晚上的",
+    "cMean": "属于晚上的"
+  },
+  {
+    "eName": "Lillian",
+    "cName": "丽莲",
+    "fName": "麗蓮",
+    "eMean": "",
+    "fMean": "一朵百合花，代表純潔；誓約",
+    "cMean": "一朵百合花，代表纯洁；誓约"
+  },
+  {
+    "eName": "Linda",
+    "cName": "琳达",
+    "fName": "琳達",
+    "eMean": "",
+    "fMean": "美麗的人",
+    "cMean": "美丽的人"
+  },
+  {
+    "eName": "Lindsay",
+    "cName": "琳赛",
+    "fName": "琳賽",
+    "eMean": "",
+    "fMean": "來自海邊的菩提樹",
+    "cMean": "来自海边的菩提树"
+  },
+  {
+    "eName": "Lisa",
+    "cName": "丽莎",
+    "fName": "麗莎",
+    "eMean": "",
+    "fMean": "對神奉獻",
+    "cMean": "对神奉献"
+  },
+  {
+    "eName": "Liz",
+    "cName": "莉斯",
+    "fName": "莉斯",
+    "eMean": "",
+    "fMean": "誓約",
+    "cMean": "誓约"
+  },
+  {
+    "eName": "Lola",
+    "cName": "萝拉",
+    "fName": "蘿拉",
+    "eMean": "",
+    "fMean": "悲傷",
+    "cMean": "悲伤"
+  },
+  {
+    "eName": "Lorraine",
+    "cName": "洛伦",
+    "fName": "洛倫",
+    "eMean": "",
+    "fMean": "來自法國洛林小鎮的人",
+    "cMean": "来自法国洛林小镇的人"
+  },
+  {
+    "eName": "Louise",
+    "cName": "璐易丝",
+    "fName": "璐易絲",
+    "eMean": "",
+    "fMean": "著名的戰士",
+    "cMean": "著名的战士"
+  },
+  {
+    "eName": "Lucy",
+    "cName": "露西",
+    "fName": "露西",
+    "eMean": "",
+    "fMean": "帶來光明和智慧的人",
+    "cMean": "带来光明和智慧的人"
+  },
+  {
+    "eName": "Lyuba",
+    "cName": "卢芭",
+    "fName": "盧芭",
+    "eMean": "",
+    "fMean": "愛",
+    "cMean": "爱"
+  },
+  {
+    "eName": "Lydia",
+    "cName": "莉蒂亚",
+    "fName": "莉蒂亞",
+    "eMean": "",
+    "fMean": "來自裏底亞的人，財富",
+    "cMean": "来自里底亚的人，财富"
+  },
+  {
+    "eName": "Lynn",
+    "cName": "琳",
+    "fName": "琳",
+    "eMean": "",
+    "fMean": "傍湖而居的人",
+    "cMean": "傍湖而居的人"
+  },
+  {
+    "eName": "Mabel",
+    "cName": "玛佩尔",
+    "fName": "瑪佩爾",
+    "eMean": "",
+    "fMean": "和藹親切的人",
+    "cMean": "和蔼亲切的人"
+  },
+  {
+    "eName": "Madge",
+    "cName": "玛琪",
+    "fName": "瑪琪",
+    "eMean": "",
+    "fMean": "珍珠",
+    "cMean": "珍珠"
+  },
+  {
+    "eName": "Madeline",
+    "cName": "玛德琳",
+    "fName": "瑪德琳",
+    "eMean": "",
+    "fMean": "偉大而崇高的",
+    "cMean": "伟大而崇高的"
+  },
+  {
+    "eName": "Maggie",
+    "cName": "玛姬",
+    "fName": "瑪姬",
+    "eMean": "",
+    "fMean": "珍珠",
+    "cMean": "珍珠"
+  },
+  {
+    "eName": "Mamie",
+    "cName": "梅蜜",
+    "fName": "梅蜜",
+    "eMean": "",
+    "fMean": "反抗的苦澀",
+    "cMean": "反抗的苦涩"
+  },
+  {
+    "eName": "Mandy",
+    "cName": "曼蒂",
+    "fName": "曼蒂",
+    "eMean": "",
+    "fMean": "值得愛的",
+    "cMean": "值得爱的"
+  },
+  {
+    "eName": "Marcia",
+    "cName": "玛西亚",
+    "fName": "瑪西亞",
+    "eMean": "",
+    "fMean": "女戰神",
+    "cMean": "女战神"
+  },
+  {
+    "eName": "Margaret",
+    "cName": "玛格丽特",
+    "fName": "瑪格麗特",
+    "eMean": "",
+    "fMean": "珍珠",
+    "cMean": "珍珠"
+  },
+  {
+    "eName": "Marguerite",
+    "cName": "玛格丽特",
+    "fName": "瑪格麗特",
+    "eMean": "",
+    "fMean": "珍珠",
+    "cMean": "珍珠"
+  },
+  {
+    "eName": "Maria",
+    "cName": "玛丽亚",
+    "fName": "瑪麗亞",
+    "eMean": "",
+    "fMean": "悲痛、苦味",
+    "cMean": "悲痛、苦味"
+  },
+  {
+    "eName": "Marina",
+    "cName": "马丽娜",
+    "fName": "馬麗娜",
+    "eMean": "",
+    "fMean": "屬於海洋的",
+    "cMean": "属于海洋的"
+  },
+  {
+    "eName": "Marian",
+    "cName": "玛丽安",
+    "fName": "瑪麗安",
+    "eMean": "",
+    "fMean": "優雅的",
+    "cMean": "优雅的"
+  },
+  {
+    "eName": "Marjorie",
+    "cName": "玛乔丽",
+    "fName": "瑪喬麗",
+    "eMean": "",
+    "fMean": "珍珠",
+    "cMean": "珍珠"
+  },
+  {
+    "eName": "Martina",
+    "cName": "玛蒂娜",
+    "fName": "瑪蒂娜",
+    "eMean": "",
+    "fMean": "戰神",
+    "cMean": "战神"
+  },
+  {
+    "eName": "Martha",
+    "cName": "玛莎",
+    "fName": "瑪莎",
+    "eMean": "",
+    "fMean": "家庭主婦",
+    "cMean": "家庭主妇"
+  },
+  {
+    "eName": "Mary",
+    "cName": "玛丽",
+    "fName": "瑪麗",
+    "eMean": "",
+    "fMean": "海之女",
+    "cMean": "海之女"
+  },
+  {
+    "eName": "Maud",
+    "cName": "穆得",
+    "fName": "穆得",
+    "eMean": "",
+    "fMean": "強大的；力量",
+    "cMean": "强大的；力量"
+  },
+  {
+    "eName": "Maureen",
+    "cName": "穆琳",
+    "fName": "穆琳",
+    "eMean": "",
+    "fMean": "小瑪麗",
+    "cMean": "小玛丽"
+  },
+  {
+    "eName": "Mavis",
+    "cName": "梅薇思",
+    "fName": "梅薇思",
+    "eMean": "",
+    "fMean": "快樂",
+    "cMean": "快乐"
+  },
+  {
+    "eName": "Maxine",
+    "cName": "玛可欣",
+    "fName": "瑪可欣",
+    "eMean": "",
+    "fMean": "女王",
+    "cMean": "女王"
+  },
+  {
+    "eName": "Mag",
+    "cName": "麦格",
+    "fName": "麥格",
+    "eMean": "",
+    "fMean": "珍珠",
+    "cMean": "珍珠"
+  },
+  {
+    "eName": "May",
+    "cName": "梅",
+    "fName": "梅",
+    "eMean": "",
+    "fMean": "少女，五月",
+    "cMean": "少女，五月"
+  },
+  {
+    "eName": "Megan",
+    "cName": "梅根",
+    "fName": "梅根",
+    "eMean": "",
+    "fMean": "強壯能幹的人",
+    "cMean": "强壮能干的人"
+  },
+  {
+    "eName": "Melissa",
+    "cName": "蒙丽莎",
+    "fName": "蒙麗莎",
+    "eMean": "",
+    "fMean": "蜂蜜",
+    "cMean": "蜂蜜"
+  },
+  {
+    "eName": "Meroy",
+    "cName": "玛希",
+    "fName": "瑪希",
+    "eMean": "",
+    "fMean": "慈悲；同情；仁慈",
+    "cMean": "慈悲；同情；仁慈"
+  },
+  {
+    "eName": "Meredith",
+    "cName": "玛莉提丝",
+    "fName": "瑪莉提絲",
+    "eMean": "",
+    "fMean": "大海的保衛者",
+    "cMean": "大海的保卫者"
+  },
+  {
+    "eName": "Merry",
+    "cName": "梅莉",
+    "fName": "梅莉",
+    "eMean": "",
+    "fMean": "充滿樂趣和笑聲",
+    "cMean": "充满乐趣和笑声"
+  },
+  {
+    "eName": "Michelle",
+    "cName": "蜜雪儿",
+    "fName": "蜜雪兒",
+    "eMean": "",
+    "fMean": "紫菀花",
+    "cMean": "紫菀花"
+  },
+  {
+    "eName": "Michaelia",
+    "cName": "蜜雪丽雅",
+    "fName": "蜜雪麗雅",
+    "eMean": "",
+    "fMean": "慷慨的人",
+    "cMean": "慷慨的人"
+  },
+  {
+    "eName": "Mignon",
+    "cName": "蜜妮安",
+    "fName": "蜜妮安",
+    "eMean": "",
+    "fMean": "細緻而優雅",
+    "cMean": "细緻而优雅"
+  },
+  {
+    "eName": "Mildred",
+    "cName": "穆得莉",
+    "fName": "穆得莉",
+    "eMean": "",
+    "fMean": "溫柔的，和善的",
+    "cMean": "温柔的，和善的"
+  },
+  {
+    "eName": "Miranda",
+    "cName": "米兰达",
+    "fName": "米蘭達",
+    "eMean": "",
+    "fMean": "令人敬重的人",
+    "cMean": "令人敬重的人"
+  },
+  {
+    "eName": "Mirabelle",
+    "cName": "蜜拉贝儿",
+    "fName": "蜜拉貝兒",
+    "eMean": "",
+    "fMean": "非常美麗的",
+    "cMean": "非常美丽的"
+  },
+  {
+    "eName": "Miriam",
+    "cName": "蜜莉恩",
+    "fName": "蜜莉恩",
+    "eMean": "",
+    "fMean": "憂傷；苦難之洋",
+    "cMean": "忧伤；苦难之洋"
+  },
+  {
+    "eName": "Modesty",
+    "cName": "摩黛丝提",
+    "fName": "摩黛絲提",
+    "eMean": "",
+    "fMean": "謙虛的人",
+    "cMean": "谦虚的人"
+  },
+  {
+    "eName": "Moira",
+    "cName": "茉伊拉",
+    "fName": "茉伊拉",
+    "eMean": "",
+    "fMean": "命運",
+    "cMean": "命运"
+  },
+  {
+    "eName": "Molly",
+    "cName": "茉莉",
+    "fName": "茉莉",
+    "eMean": "",
+    "fMean": "反抗的苦澀",
+    "cMean": "反抗的苦涩"
+  },
+  {
+    "eName": "Mona",
+    "cName": "梦娜",
+    "fName": "夢娜",
+    "eMean": "",
+    "fMean": "高貴；唯一的",
+    "cMean": "高贵；唯一的"
+  },
+  {
+    "eName": "Monica",
+    "cName": "莫妮卡",
+    "fName": "莫妮卡",
+    "eMean": "",
+    "fMean": "顧問",
+    "cMean": "顾问"
+  },
+  {
+    "eName": "Muriel",
+    "cName": "穆丽儿",
+    "fName": "穆麗兒",
+    "eMean": "",
+    "fMean": "悲痛、苦味",
+    "cMean": "悲痛、苦味"
+  },
+  {
+    "eName": "Murray",
+    "cName": "玛瑞",
+    "fName": "瑪瑞",
+    "eMean": "",
+    "fMean": "海員",
+    "cMean": "海员"
+  },
+  {
+    "eName": "Myra",
+    "cName": "玛拉",
+    "fName": "瑪拉",
+    "eMean": "",
+    "fMean": "非常好的人",
+    "cMean": "非常好的人"
+  },
+  {
+    "eName": "Myrna",
+    "cName": "蜜尔娜",
+    "fName": "蜜爾娜",
+    "eMean": "",
+    "fMean": "彬彬有禮",
+    "cMean": "彬彬有礼"
+  },
+  {
+    "eName": "Nancy",
+    "cName": "南茜",
+    "fName": "南茜",
+    "eMean": "",
+    "fMean": "優雅、溫文；保母",
+    "cMean": "优雅、温文；保母"
+  },
+  {
+    "eName": "Naomi",
+    "cName": "娜娥迷",
+    "fName": "娜娥迷",
+    "eMean": "",
+    "fMean": "文雅美貌",
+    "cMean": "文雅美貌"
+  },
+  {
+    "eName": "Natalie",
+    "cName": "娜特莉",
+    "fName": "娜特莉",
+    "eMean": "",
+    "fMean": "聖誕日出生的",
+    "cMean": "圣诞日出生的"
+  },
+  {
+    "eName": "Natividad",
+    "cName": "娜提雅维达",
+    "fName": "娜提雅維達",
+    "eMean": "",
+    "fMean": "耶誕節出生的",
+    "cMean": "耶诞节出生的"
+  },
+  {
+    "eName": "Nelly",
+    "cName": "内丽",
+    "fName": "內麗",
+    "eMean": "",
+    "fMean": "火把",
+    "cMean": "火把"
+  },
+  {
+    "eName": "Nicole",
+    "cName": "妮可",
+    "fName": "妮可",
+    "eMean": "",
+    "fMean": "勝利者",
+    "cMean": "胜利者"
+  },
+  {
+    "eName": "Nicola",
+    "cName": "妮可拉",
+    "fName": "妮可拉",
+    "eMean": "",
+    "fMean": "勝利",
+    "cMean": "胜利"
+  },
+  {
+    "eName": "Nina",
+    "cName": "妮娜",
+    "fName": "妮娜",
+    "eMean": "",
+    "fMean": "有勢有的；孫女",
+    "cMean": "有势有的；孙女"
+  },
+  {
+    "eName": "Nora",
+    "cName": "诺拉",
+    "fName": "諾拉",
+    "eMean": "",
+    "fMean": "第九個孩子",
+    "cMean": "第九个孩子"
+  },
+  {
+    "eName": "Norma",
+    "cName": "诺玛",
+    "fName": "諾瑪",
+    "eMean": "",
+    "fMean": "可做典範的人",
+    "cMean": "可做典范的人"
+  },
+  {
+    "eName": "Novia",
+    "cName": "诺维雅",
+    "fName": "諾維雅",
+    "eMean": "",
+    "fMean": "新來的人",
+    "cMean": "新来的人"
+  },
+  {
+    "eName": "Nydia",
+    "cName": "妮蒂亚",
+    "fName": "妮蒂亞",
+    "eMean": "",
+    "fMean": "來自隱居之處的人",
+    "cMean": "来自隐居之处的人"
+  },
+  {
+    "eName": "Octavia",
+    "cName": "奥克塔薇尔",
+    "fName": "奧克塔薇爾",
+    "eMean": "",
+    "fMean": "第八個小孩",
+    "cMean": "第八个小孩"
+  },
+  {
+    "eName": "Odelia",
+    "cName": "奥蒂莉亚",
+    "fName": "奧蒂莉亞",
+    "eMean": "",
+    "fMean": "身材嬌小；富有",
+    "cMean": "身材娇小；富有"
+  },
+  {
+    "eName": "Odelette",
+    "cName": "奥蒂列特",
+    "fName": "奧蒂列特",
+    "eMean": "",
+    "fMean": "聲音如音樂般",
+    "cMean": "声音如音乐般"
+  },
+  {
+    "eName": "Olga",
+    "cName": "欧尔佳",
+    "fName": "歐爾佳",
+    "eMean": "",
+    "fMean": "神聖的；和平",
+    "cMean": "神圣的；和平"
+  },
+  {
+    "eName": "Olive",
+    "cName": "奥丽芙",
+    "fName": "奧麗芙",
+    "eMean": "",
+    "fMean": "和平者；橄欖",
+    "cMean": "和平者；橄榄"
+  },
+  {
+    "eName": "Olivia",
+    "cName": "奥丽薇亚",
+    "fName": "奧麗薇亞",
+    "eMean": "",
+    "fMean": "和平者；橄欖樹",
+    "cMean": "和平者；橄榄树"
+  },
+  {
+    "eName": "Ophelia",
+    "cName": "奥菲莉亚",
+    "fName": "奧菲莉亞",
+    "eMean": "",
+    "fMean": "説明者；援助者",
+    "cMean": "説明者；援助者"
+  },
+  {
+    "eName": "Pag",
+    "cName": "佩格",
+    "fName": "佩格",
+    "eMean": "",
+    "fMean": "珍珠",
+    "cMean": "珍珠"
+  },
+  {
+    "eName": "Page",
+    "cName": "蓓姬",
+    "fName": "蓓姬",
+    "eMean": "",
+    "fMean": "孩子",
+    "cMean": "孩子"
+  },
+  {
+    "eName": "Pamela",
+    "cName": "潘蜜拉",
+    "fName": "潘蜜拉",
+    "eMean": "",
+    "fMean": "喜惡作劇的小孩",
+    "cMean": "喜恶作剧的小孩"
+  },
+  {
+    "eName": "Pandora",
+    "cName": "潘朵拉",
+    "fName": "潘朵拉",
+    "eMean": "",
+    "fMean": "世界上第一個女人",
+    "cMean": "世界上第一个女人"
+  },
+  {
+    "eName": "Patricia",
+    "cName": "派翠西亚",
+    "fName": "派翠西亞",
+    "eMean": "",
+    "fMean": "出身高貴的",
+    "cMean": "出身高贵的"
+  },
+  {
+    "eName": "Paula",
+    "cName": "赛拉",
+    "fName": "賽拉",
+    "eMean": "",
+    "fMean": "比喻身材嬌小者",
+    "cMean": "比喻身材娇小者"
+  },
+  {
+    "eName": "Pearl",
+    "cName": "佩儿",
+    "fName": "佩兒",
+    "eMean": "",
+    "fMean": "像珍珠般",
+    "cMean": "像珍珠般"
+  },
+  {
+    "eName": "Penny",
+    "cName": "潘妮",
+    "fName": "潘妮",
+    "eMean": "",
+    "fMean": "沉默的編織者",
+    "cMean": "沉默的编织者"
+  },
+  {
+    "eName": "Penelope",
+    "cName": "潘娜洛普",
+    "fName": "潘娜洛普",
+    "eMean": "",
+    "fMean": "沉默的編織者",
+    "cMean": "沉默的编织者"
+  },
+  {
+    "eName": "Philipppa",
+    "cName": "菲莉帕",
+    "fName": "菲莉帕",
+    "eMean": "",
+    "fMean": "愛馬者",
+    "cMean": "爱马者"
+  },
+  {
+    "eName": "Phoebe",
+    "cName": "菲碧",
+    "fName": "菲碧",
+    "eMean": "",
+    "fMean": "月之女神",
+    "cMean": "月之女神"
+  },
+  {
+    "eName": "Phoenix",
+    "cName": "菲妮克丝",
+    "fName": "菲妮克絲",
+    "eMean": "",
+    "fMean": "年輕的女人",
+    "cMean": "年轻的女人"
+  },
+  {
+    "eName": "Phyllis",
+    "cName": "菲丽丝",
+    "fName": "菲麗絲",
+    "eMean": "",
+    "fMean": "嫩枝，小花瓣",
+    "cMean": "嫩枝，小花瓣"
+  },
+  {
+    "eName": "Polly",
+    "cName": "珀莉",
+    "fName": "珀莉",
+    "eMean": "",
+    "fMean": "反抗的苦澀",
+    "cMean": "反抗的苦涩"
+  },
+  {
+    "eName": "Poppy",
+    "cName": "波比",
+    "fName": "波比",
+    "eMean": "",
+    "fMean": "可愛的花朵；",
+    "cMean": "可爱的花朵；"
+  },
+  {
+    "eName": "Prima",
+    "cName": "普莉玛",
+    "fName": "普莉瑪",
+    "eMean": "",
+    "fMean": "長女",
+    "cMean": "长女"
+  },
+  {
+    "eName": "Priscilla",
+    "cName": "普莉斯拉",
+    "fName": "普莉斯拉",
+    "eMean": "",
+    "fMean": "古代的人",
+    "cMean": "古代的人"
+  },
+  {
+    "eName": "Prudence",
+    "cName": "普鲁登斯",
+    "fName": "普魯登斯",
+    "eMean": "",
+    "fMean": "有遠見之人",
+    "cMean": "有远见之人"
+  },
+  {
+    "eName": "Queena",
+    "cName": "昆娜",
+    "fName": "昆娜",
+    "eMean": "",
+    "fMean": "很高貴的",
+    "cMean": "很高贵的"
+  },
+  {
+    "eName": "Quanna",
+    "cName": "夸娜",
+    "fName": "誇娜",
+    "eMean": "",
+    "fMean": "香味",
+    "cMean": "香味"
+  },
+  {
+    "eName": "Quintina",
+    "cName": "昆蒂娜",
+    "fName": "昆蒂娜",
+    "eMean": "",
+    "fMean": "第五個孩子",
+    "cMean": "第五个孩子"
+  },
+  {
+    "eName": "Rachel",
+    "cName": "瑞琪儿",
+    "fName": "瑞琪兒",
+    "eMean": "",
+    "fMean": "彬彬有禮的",
+    "cMean": "彬彬有礼的"
+  },
+  {
+    "eName": "Rae",
+    "cName": "瑞伊",
+    "fName": "瑞伊",
+    "eMean": "",
+    "fMean": "母羊",
+    "cMean": "母羊"
+  },
+  {
+    "eName": "Rebecca",
+    "cName": "丽蓓卡",
+    "fName": "麗蓓卡",
+    "eMean": "",
+    "fMean": "圈套，迷人的美",
+    "cMean": "圈套，迷人的美"
+  },
+  {
+    "eName": "Regina",
+    "cName": "蕾佳娜",
+    "fName": "蕾佳娜",
+    "eMean": "",
+    "fMean": "皇后；純潔的人",
+    "cMean": "皇后；纯洁的人"
+  },
+  {
+    "eName": "Renee",
+    "cName": "蕾妮",
+    "fName": "蕾妮",
+    "eMean": "",
+    "fMean": "再生的",
+    "cMean": "再生的"
+  },
+  {
+    "eName": "Renata",
+    "cName": "蕾娜塔",
+    "fName": "蕾娜塔",
+    "eMean": "",
+    "fMean": "更新，恢復",
+    "cMean": "更新，恢复"
+  },
+  {
+    "eName": "Rita",
+    "cName": "莉达",
+    "fName": "莉達",
+    "eMean": "",
+    "fMean": "勇敢的；誠實的",
+    "cMean": "勇敢的；诚实的"
+  },
+  {
+    "eName": "Riva",
+    "cName": "莉娃",
+    "fName": "莉娃",
+    "eMean": "",
+    "fMean": "河邊的人",
+    "cMean": "河边的人"
+  },
+  {
+    "eName": "Roberta",
+    "cName": "萝勃塔",
+    "fName": "蘿勃塔",
+    "eMean": "",
+    "fMean": "輝煌的名聲",
+    "cMean": "辉煌的名声"
+  },
+  {
+    "eName": "Rose",
+    "cName": "罗丝",
+    "fName": "羅絲",
+    "eMean": "",
+    "fMean": "玫瑰花，盛開",
+    "cMean": "玫瑰花，盛开"
+  },
+  {
+    "eName": "Rosalind",
+    "cName": "罗莎琳德",
+    "fName": "羅莎琳德",
+    "eMean": "",
+    "fMean": "盛開的玫瑰",
+    "cMean": "盛开的玫瑰"
+  },
+  {
+    "eName": "Rosemary",
+    "cName": "露丝玛丽",
+    "fName": "露絲瑪麗",
+    "eMean": "",
+    "fMean": "大海中的小水珠",
+    "cMean": "大海中的小水珠"
+  },
+  {
+    "eName": "Roxanne",
+    "cName": "洛葛仙妮",
+    "fName": "洛葛仙妮",
+    "eMean": "",
+    "fMean": "有才氣的人",
+    "cMean": "有才气的人"
+  },
+  {
+    "eName": "Ruby",
+    "cName": "露比",
+    "fName": "露比",
+    "eMean": "",
+    "fMean": "紅寶石",
+    "cMean": "红宝石"
+  },
+  {
+    "eName": "Ruth",
+    "cName": "露丝",
+    "fName": "露絲",
+    "eMean": "",
+    "fMean": "友誼；同情",
+    "cMean": "友谊；同情"
+  },
+  {
+    "eName": "Sabina",
+    "cName": "莎碧娜",
+    "fName": "莎碧娜",
+    "eMean": "",
+    "fMean": "出身高貴的人",
+    "cMean": "出身高贵的人"
+  },
+  {
+    "eName": "Sabrina",
+    "cName": "莎柏琳娜",
+    "fName": "莎柏琳娜",
+    "eMean": "",
+    "fMean": "從邊界來的人",
+    "cMean": "从边界来的人"
+  },
+  {
+    "eName": "Sally",
+    "cName": "莎莉",
+    "fName": "莎莉",
+    "eMean": "",
+    "fMean": "公主",
+    "cMean": "公主"
+  },
+  {
+    "eName": "Salome",
+    "cName": "莎洛姆",
+    "fName": "莎洛姆",
+    "eMean": "",
+    "fMean": "和平的，寧靜的",
+    "cMean": "和平的，宁静的"
+  },
+  {
+    "eName": "Samantha",
+    "cName": "莎曼撤",
+    "fName": "莎曼撤",
+    "eMean": "",
+    "fMean": "專心聆聽教誨的人",
+    "cMean": "专心聆听教诲的人"
+  },
+  {
+    "eName": "Sandra",
+    "cName": "珊朵拉",
+    "fName": "珊朵拉",
+    "eMean": "",
+    "fMean": "人類的保衛者",
+    "cMean": "人类的保卫者"
+  },
+  {
+    "eName": "Sandy",
+    "cName": "仙蒂",
+    "fName": "仙蒂",
+    "eMean": "",
+    "fMean": "人類的保衛者",
+    "cMean": "人类的保卫者"
+  },
+  {
+    "eName": "Sara",
+    "cName": "莎拉",
+    "fName": "莎拉",
+    "eMean": "",
+    "fMean": "公主",
+    "cMean": "公主"
+  },
+  {
+    "eName": "Sarah",
+    "cName": "赛拉",
+    "fName": "賽拉",
+    "eMean": "",
+    "fMean": "公主",
+    "cMean": "公主"
+  },
+  {
+    "eName": "Sebastiane",
+    "cName": "莎芭丝提安",
+    "fName": "莎芭絲提安",
+    "eMean": "",
+    "fMean": "受尊重的或受尊崇的",
+    "cMean": "受尊重的或受尊崇的"
+  },
+  {
+    "eName": "Selena",
+    "cName": "萨琳娜",
+    "fName": "薩琳娜",
+    "eMean": "",
+    "fMean": "月亮，月光",
+    "cMean": "月亮，月光"
+  },
+  {
+    "eName": "Sharon",
+    "cName": "雪伦",
+    "fName": "雪倫",
+    "eMean": "",
+    "fMean": "很美的公主；平原",
+    "cMean": "很美的公主；平原"
+  },
+  {
+    "eName": "Sherry",
+    "cName": "雪丽",
+    "fName": "雪麗",
+    "eMean": "",
+    "fMean": "來自草地的",
+    "cMean": "来自草地的"
+  },
+  {
+    "eName": "Sheila",
+    "cName": "希拉",
+    "fName": "希拉",
+    "eMean": "",
+    "fMean": "少女；年輕女人",
+    "cMean": "少女；年轻女人"
+  },
+  {
+    "eName": "Shirley",
+    "cName": "雪丽",
+    "fName": "雪麗",
+    "eMean": "",
+    "fMean": "來自草地的",
+    "cMean": "来自草地的"
+  },
+  {
+    "eName": "Sibyl",
+    "cName": "希贝儿",
+    "fName": "希貝兒",
+    "eMean": "",
+    "fMean": "女預言家",
+    "cMean": "女预言家"
+  },
+  {
+    "eName": "Sigrid",
+    "cName": "西格莉德",
+    "fName": "西格莉德",
+    "eMean": "",
+    "fMean": "最被喜愛的人",
+    "cMean": "最被喜爱的人"
+  },
+  {
+    "eName": "Simona",
+    "cName": "席梦娜",
+    "fName": "席夢娜",
+    "eMean": "",
+    "fMean": "被聽到",
+    "cMean": "被听到"
+  },
+  {
+    "eName": "Sophia",
+    "cName": "苏菲亚",
+    "fName": "蘇菲亞",
+    "eMean": "",
+    "fMean": "智能的人",
+    "cMean": "智能的人"
+  },
+  {
+    "eName": "Spring",
+    "cName": "丝柏凌",
+    "fName": "絲柏淩",
+    "eMean": "",
+    "fMean": "春天",
+    "cMean": "春天"
+  },
+  {
+    "eName": "Stacey",
+    "cName": "史黛丝",
+    "fName": "史黛絲",
+    "eMean": "",
+    "fMean": "再度振作起來",
+    "cMean": "再度振作起来"
+  },
+  {
+    "eName": "Setlla",
+    "cName": "丝特勒",
+    "fName": "絲特勒",
+    "eMean": "",
+    "fMean": "星星",
+    "cMean": "星星"
+  },
+  {
+    "eName": "Stephanie",
+    "cName": "丝特芬妮",
+    "fName": "絲特芬妮",
+    "eMean": "",
+    "fMean": "榮譽的標誌",
+    "cMean": "荣誉的标志"
+  },
+  {
+    "eName": "Susan",
+    "cName": "苏珊",
+    "fName": "蘇珊",
+    "eMean": "",
+    "fMean": "一朵小百合",
+    "cMean": "一朵小百合"
+  },
+  {
+    "eName": "Susie",
+    "cName": "苏西",
+    "fName": "蘇西",
+    "eMean": "",
+    "fMean": "百合花",
+    "cMean": "百合花"
+  },
+  {
+    "eName": "Susanna",
+    "cName": "苏珊娜",
+    "fName": "蘇珊娜",
+    "eMean": "",
+    "fMean": "百合花",
+    "cMean": "百合花"
+  },
+  {
+    "eName": "Suzanne",
+    "cName": "苏珊",
+    "fName": "蘇珊",
+    "eMean": "",
+    "fMean": "一朵小百合",
+    "cMean": "一朵小百合"
+  },
+  {
+    "eName": "Sylvia",
+    "cName": "西维亚",
+    "fName": "西維亞",
+    "eMean": "",
+    "fMean": "森林少女",
+    "cMean": "森林少女"
+  },
+  {
+    "eName": "Tara",
+    "cName": "塔拉",
+    "fName": "塔拉",
+    "eMean": "",
+    "fMean": "小山丘",
+    "cMean": "小山丘"
+  },
+  {
+    "eName": "Tabitha",
+    "cName": "泰贝莎",
+    "fName": "泰貝莎",
+    "eMean": "",
+    "fMean": "小雌鹿",
+    "cMean": "小雌鹿"
+  },
+  {
+    "eName": "Tammy",
+    "cName": "泰蜜",
+    "fName": "泰蜜",
+    "eMean": "",
+    "fMean": "太陽神",
+    "cMean": "太阳神"
+  },
+  {
+    "eName": "Teresa",
+    "cName": "特丽莎",
+    "fName": "特麗莎",
+    "eMean": "",
+    "fMean": "豐收",
+    "cMean": "丰收"
+  },
+  {
+    "eName": "Tess",
+    "cName": "泰丝",
+    "fName": "泰絲",
+    "eMean": "",
+    "fMean": "豐收",
+    "cMean": "丰收"
+  },
+  {
+    "eName": "Thera",
+    "cName": "席拉",
+    "fName": "席拉",
+    "eMean": "",
+    "fMean": "指野女孩",
+    "cMean": "指野女孩"
+  },
+  {
+    "eName": "Theresa",
+    "cName": "泰丽莎",
+    "fName": "泰麗莎",
+    "eMean": "",
+    "fMean": "收穫",
+    "cMean": "收穫"
+  },
+  {
+    "eName": "Tiffany",
+    "cName": "蒂芙妮",
+    "fName": "蒂芙妮",
+    "eMean": "",
+    "fMean": "薄紗；神聖",
+    "cMean": "薄纱；神圣"
+  },
+  {
+    "eName": "Tina",
+    "cName": "蒂娜",
+    "fName": "蒂娜",
+    "eMean": "",
+    "fMean": "嬌小玲瓏的人",
+    "cMean": "娇小玲珑的人"
+  },
+  {
+    "eName": "Tobey",
+    "cName": "托比",
+    "fName": "托比",
+    "eMean": "",
+    "fMean": "鴿子，美好的",
+    "cMean": "鸽子，美好的"
+  },
+  {
+    "eName": "Tracy",
+    "cName": "翠西",
+    "fName": "翠西",
+    "eMean": "",
+    "fMean": "市場小徑",
+    "cMean": "市场小径"
+  },
+  {
+    "eName": "Trista",
+    "cName": "翠丝特",
+    "fName": "翠絲特",
+    "eMean": "",
+    "fMean": "以微笑的女孩",
+    "cMean": "以微笑的女孩"
+  },
+  {
+    "eName": "Truda",
+    "cName": "杜达",
+    "fName": "杜達",
+    "eMean": "",
+    "fMean": "受喜愛的女孩",
+    "cMean": "受喜爱的女孩"
+  },
+  {
+    "eName": "Ula",
+    "cName": "优拉",
+    "fName": "優拉",
+    "eMean": "",
+    "fMean": "擁有祖產的人",
+    "cMean": "拥有祖产的人"
+  },
+  {
+    "eName": "Una",
+    "cName": "优娜",
+    "fName": "優娜",
+    "eMean": "",
+    "fMean": "唯一無二的",
+    "cMean": "唯一无二的"
+  },
+  {
+    "eName": "Ursula",
+    "cName": "优舒拉",
+    "fName": "優舒拉",
+    "eMean": "",
+    "fMean": "無畏之人",
+    "cMean": "无畏之人"
+  },
+  {
+    "eName": "Valerie",
+    "cName": "瓦勒莉",
+    "fName": "瓦勒莉",
+    "eMean": "",
+    "fMean": "勇敢的人",
+    "cMean": "勇敢的人"
+  },
+  {
+    "eName": "Vanessa",
+    "cName": "瓦妮莎",
+    "fName": "瓦妮莎",
+    "eMean": "",
+    "fMean": "蝴蝶",
+    "cMean": "蝴蝶"
+  },
+  {
+    "eName": "Venus",
+    "cName": "维纳斯",
+    "fName": "維納斯",
+    "eMean": "",
+    "fMean": "愛與美的女神",
+    "cMean": "爱与美的女神"
+  },
+  {
+    "eName": "Vera",
+    "cName": "维拉",
+    "fName": "維拉",
+    "eMean": "",
+    "fMean": "誠實，忠誠",
+    "cMean": "诚实，忠诚"
+  },
+  {
+    "eName": "Verna",
+    "cName": "维娜",
+    "fName": "維娜",
+    "eMean": "",
+    "fMean": "春天的美女",
+    "cMean": "春天的美女"
+  },
+  {
+    "eName": "Vicky",
+    "cName": "维琪",
+    "fName": "維琪",
+    "eMean": "",
+    "fMean": "勝利",
+    "cMean": "胜利"
+  },
+  {
+    "eName": "Victoria",
+    "cName": "维多利亚",
+    "fName": "維多利亞",
+    "eMean": "",
+    "fMean": "勝利",
+    "cMean": "胜利"
+  },
+  {
+    "eName": "Viola",
+    "cName": "维尔拉",
+    "fName": "維爾拉",
+    "eMean": "",
+    "fMean": "一朵紫蘿蘭",
+    "cMean": "一朵紫萝兰"
+  },
+  {
+    "eName": "Violet",
+    "cName": "维尔莉特",
+    "fName": "維爾莉特",
+    "eMean": "",
+    "fMean": "紫羅蘭；謙虛",
+    "cMean": "紫罗兰；谦虚"
+  },
+  {
+    "eName": "Virginia",
+    "cName": "维吉妮亚",
+    "fName": "維吉妮亞",
+    "eMean": "",
+    "fMean": "春天",
+    "cMean": "春天"
+  },
+  {
+    "eName": "Vivien",
+    "cName": "维文",
+    "fName": "維文",
+    "eMean": "",
+    "fMean": "活躍的",
+    "cMean": "活跃的"
+  },
+  {
+    "eName": "Wallis",
+    "cName": "华莉丝",
+    "fName": "華莉絲",
+    "eMean": "",
+    "fMean": "異鄉人",
+    "cMean": "异乡人"
+  },
+  {
+    "eName": "Wanda",
+    "cName": "旺妲",
+    "fName": "旺妲",
+    "eMean": "",
+    "fMean": "樹幹；流浪者",
+    "cMean": "树干；流浪者"
+  },
+  {
+    "eName": "Wendy",
+    "cName": "温蒂",
+    "fName": "溫蒂",
+    "eMean": "",
+    "fMean": "有冒險精神的女孩；白眉毛的；另一種",
+    "cMean": "有冒险精神的女孩；白眉毛的；另一种"
+  },
+  {
+    "eName": "Winni",
+    "cName": "温妮",
+    "fName": "溫妮",
+    "eMean": "",
+    "fMean": "白色的波浪；和善的朋友",
+    "cMean": "白色的波浪；和善的朋友"
+  },
+  {
+    "eName": "Winifred",
+    "cName": "温妮费德",
+    "fName": "溫妮費德",
+    "eMean": "",
+    "fMean": "白色的波浪；和善的朋友",
+    "cMean": "白色的波浪；和善的朋友"
+  },
+  {
+    "eName": "Xanthe",
+    "cName": "桑席",
+    "fName": "桑席",
+    "eMean": "",
+    "fMean": "金黃色頭髮的",
+    "cMean": "金黄色头髮的"
+  },
+  {
+    "eName": "Xaviera",
+    "cName": "赛薇亚拉",
+    "fName": "賽薇亞拉",
+    "eMean": "",
+    "fMean": "擁有新居，並善於保護新居的人",
+    "cMean": "拥有新居，并善于保护新居的人"
+  },
+  {
+    "eName": "Xenia",
+    "cName": "芝妮雅",
+    "fName": "芝妮雅",
+    "eMean": "",
+    "fMean": "好客",
+    "cMean": "好客"
+  },
+  {
+    "eName": "Xylia",
+    "cName": "莱丽雅",
+    "fName": "萊麗雅",
+    "eMean": "",
+    "fMean": "來自森林",
+    "cMean": "来自森林"
+  },
+  {
+    "eName": "Yedda",
+    "cName": "耶达",
+    "fName": "耶達",
+    "eMean": "",
+    "fMean": "天生有歌唱的才華",
+    "cMean": "天生有歌唱的才华"
+  },
+  {
+    "eName": "Yetta",
+    "cName": "依耶塔",
+    "fName": "依耶塔",
+    "eMean": "",
+    "fMean": "慷慨之捐贈者",
+    "cMean": "慷慨之捐赠者"
+  },
+  {
+    "eName": "Yuri",
+    "cName": "尤拉",
+    "fName": "尤拉",
+    "eMean": "",
+    "fMean": "百合",
+    "cMean": "百合"
+  },
+  {
+    "eName": "Yvette",
+    "cName": "依耶芙特",
+    "fName": "依耶芙特",
+    "eMean": "",
+    "fMean": "射手或弓箭手",
+    "cMean": "射手或弓箭手"
+  },
+  {
+    "eName": "Yvonne",
+    "cName": "伊芳",
+    "fName": "伊芳",
+    "eMean": "",
+    "fMean": "射手",
+    "cMean": "射手"
+  },
+  {
+    "eName": "Zara",
+    "cName": "莎拉",
+    "fName": "莎拉",
+    "eMean": "",
+    "fMean": "黎明",
+    "cMean": "黎明"
+  },
+  {
+    "eName": "Zenobia",
+    "cName": "丽诺比丽",
+    "fName": "麗諾比麗",
+    "eMean": "",
+    "fMean": "父親的光榮；狩獵女神",
+    "cMean": "父亲的光荣；狩猎女神"
+  },
+  {
+    "eName": "Zoe",
+    "cName": "若伊",
+    "fName": "若伊",
+    "eMean": "",
+    "fMean": "生命",
+    "cMean": "生命"
+  },
+  {
+    "eName": "Zona",
+    "cName": "若娜",
+    "fName": "若娜",
+    "eMean": "",
+    "fMean": "黎明",
+    "cMean": "黎明"
+  },
+  {
+    "eName": "Zanna",
+    "cName": "赞娜",
+    "fName": "贊娜",
+    "eMean": "",
+    "fMean": "百合花",
+    "cMean": "百合花"
+  },
+  {
+    "eName": "Zora",
+    "cName": "若拉",
+    "fName": "若拉",
+    "eMean": "",
+    "fMean": "黎明",
+    "cMean": "黎明"
+  }
+]

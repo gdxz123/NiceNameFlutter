@@ -1,0 +1,4826 @@
+[
+  {
+    "eName": "Aaron",
+    "cName": "艾伦",
+    "fName": "艾倫",
+    "eMean": "",
+    "fMean": "巍然的高山；受神啟示的",
+    "cMean": "巍然的高山；受神启示的"
+  },
+  {
+    "eName": "Abbott",
+    "cName": "艾布特",
+    "fName": "艾布特",
+    "eMean": "",
+    "fMean": "父性的；偉大的精神",
+    "cMean": "父性的；伟大的精神"
+  },
+  {
+    "eName": "Abel",
+    "cName": "亚伯",
+    "fName": "亞伯",
+    "eMean": "",
+    "fMean": "生命；呼吸",
+    "cMean": "生命；呼吸"
+  },
+  {
+    "eName": "Abner",
+    "cName": "艾布纳",
+    "fName": "艾布納",
+    "eMean": "",
+    "fMean": "睿智；有智能",
+    "cMean": "睿智；有智能"
+  },
+  {
+    "eName": "Abraham",
+    "cName": "亚伯拉罕",
+    "fName": "亞伯拉罕",
+    "eMean": "",
+    "fMean": "崇高的父親；眾人之父",
+    "cMean": "崇高的父亲；众人之父"
+  },
+  {
+    "eName": "Absalom",
+    "cName": "阿布",
+    "fName": "阿布",
+    "eMean": "",
+    "fMean": "和平之父",
+    "cMean": "和平之父"
+  },
+  {
+    "eName": "Ace",
+    "cName": "艾斯",
+    "fName": "艾斯",
+    "eMean": "",
+    "fMean": "最高的等級",
+    "cMean": "最高的等级"
+  },
+  {
+    "eName": "Adair",
+    "cName": "亚岱尔",
+    "fName": "亞岱爾",
+    "eMean": "",
+    "fMean": "猶如像樹般堅強",
+    "cMean": "犹如像树般坚强"
+  },
+  {
+    "eName": "Adam",
+    "cName": "亚当",
+    "fName": "亞當",
+    "eMean": "",
+    "fMean": "天下第一個男人，男性",
+    "cMean": "天下第一个男人，男性"
+  },
+  {
+    "eName": "Addison",
+    "cName": "艾狄生",
+    "fName": "艾狄生",
+    "eMean": "",
+    "fMean": "亞當的後代",
+    "cMean": "亚当的后代"
+  },
+  {
+    "eName": "Adolf",
+    "cName": "阿道夫",
+    "fName": "阿道夫",
+    "eMean": "",
+    "fMean": "高貴的狼",
+    "cMean": "高贵的狼"
+  },
+  {
+    "eName": "Adolph",
+    "cName": "阿道夫",
+    "fName": "阿道夫",
+    "eMean": "",
+    "fMean": "高貴的狼",
+    "cMean": "高贵的狼"
+  },
+  {
+    "eName": "Adonis",
+    "cName": "亚度尼斯",
+    "fName": "亞度尼斯",
+    "eMean": "",
+    "fMean": "美男子",
+    "cMean": "美男子"
+  },
+  {
+    "eName": "Adrian",
+    "cName": "亚德里恩",
+    "fName": "亞德里恩",
+    "eMean": "",
+    "fMean": "傍亞德里亞海而居之人",
+    "cMean": "傍亚德里亚海而居之人"
+  },
+  {
+    "eName": "Ahern",
+    "cName": "亚恒",
+    "fName": "亞恒",
+    "eMean": "",
+    "fMean": "馬的主人",
+    "cMean": "马的主人"
+  },
+  {
+    "eName": "Alan",
+    "cName": "艾伦",
+    "fName": "艾倫",
+    "eMean": "",
+    "fMean": "英俊的，好看的；和睦，和平；高興的",
+    "cMean": "英俊的，好看的；和睦，和平；高兴的"
+  },
+  {
+    "eName": "Albert",
+    "cName": "亚伯特",
+    "fName": "亞伯特",
+    "eMean": "",
+    "fMean": "高貴的聰明；人類的守護者",
+    "cMean": "高贵的聪明；人类的守护者"
+  },
+  {
+    "eName": "Aldrich",
+    "cName": "奥德里奇",
+    "fName": "奧德里奇",
+    "eMean": "",
+    "fMean": "英明的統治者",
+    "cMean": "英明的统治者"
+  },
+  {
+    "eName": "Alexis",
+    "cName": "亚历克西斯",
+    "fName": "亞歷克西斯",
+    "eMean": "",
+    "fMean": "防衛者",
+    "cMean": "防卫者"
+  },
+  {
+    "eName": "Alexander",
+    "cName": "亚历山大",
+    "fName": "亞歷山大",
+    "eMean": "",
+    "fMean": "人類的保護者；人的幫手",
+    "cMean": "人类的保护者；人的帮手"
+  },
+  {
+    "eName": "Alison",
+    "cName": "艾莉森",
+    "fName": "艾莉森",
+    "eMean": "",
+    "fMean": "崇高者之子",
+    "cMean": "崇高者之子"
+  },
+  {
+    "eName": "Alfred",
+    "cName": "亚尔弗列得",
+    "fName": "亞爾弗列得",
+    "eMean": "",
+    "fMean": "睿智的顧問；聰明幫手",
+    "cMean": "睿智的顾问；聪明帮手"
+  },
+  {
+    "eName": "Alger",
+    "cName": "阿尔杰",
+    "fName": "阿爾傑",
+    "eMean": "",
+    "fMean": "光榮高貴護衛",
+    "cMean": "光荣高贵护卫"
+  },
+  {
+    "eName": "Algernon",
+    "cName": "阿尔杰农",
+    "fName": "阿爾傑農",
+    "eMean": "",
+    "fMean": "滿臉照鬍子的人",
+    "cMean": "满脸照鬍子的人"
+  },
+  {
+    "eName": "Allan",
+    "cName": "艾伦",
+    "fName": "艾倫",
+    "eMean": "",
+    "fMean": "和平；和諧融洽",
+    "cMean": "和平；和谐融洽"
+  },
+  {
+    "eName": "Allen",
+    "cName": "艾伦",
+    "fName": "艾倫",
+    "eMean": "",
+    "fMean": "和諧融洽；英俊的；好看的",
+    "cMean": "和谐融洽；英俊的；好看的"
+  },
+  {
+    "eName": "Alonso",
+    "cName": "阿郎索",
+    "fName": "阿郎索",
+    "eMean": "",
+    "fMean": "高貴的",
+    "cMean": "高贵的"
+  },
+  {
+    "eName": "Alston",
+    "cName": "奥斯顿",
+    "fName": "奧斯頓",
+    "eMean": "",
+    "fMean": "出身高貴的人",
+    "cMean": "出身高贵的人"
+  },
+  {
+    "eName": "Alton",
+    "cName": "奥尔顿",
+    "fName": "奧爾頓",
+    "eMean": "",
+    "fMean": "河流起始之城",
+    "cMean": "河流起始之城"
+  },
+  {
+    "eName": "Alva",
+    "cName": "阿尔瓦",
+    "fName": "阿爾瓦",
+    "eMean": "",
+    "fMean": "白種人的；金髮碧眼的",
+    "cMean": "白种人的；金髮碧眼的"
+  },
+  {
+    "eName": "Alvin",
+    "cName": "阿尔文",
+    "fName": "阿爾文",
+    "eMean": "",
+    "fMean": "被大家所喜愛的；每個人的朋友",
+    "cMean": "被大家所喜爱的；每个人的朋友"
+  },
+  {
+    "eName": "Alvis",
+    "cName": "亚尔维斯",
+    "fName": "亞爾維斯",
+    "eMean": "",
+    "fMean": "短小精悍的人",
+    "cMean": "短小精悍的人"
+  },
+  {
+    "eName": "Amadeo",
+    "cName": "阿马德奥",
+    "fName": "阿馬德奥",
+    "eMean": "",
+    "fMean": "愛",
+    "cMean": "爱"
+  },
+  {
+    "eName": "Amos",
+    "cName": "亚摩斯",
+    "fName": "亞摩斯",
+    "eMean": "",
+    "fMean": "任重道遠的人",
+    "cMean": "任重道远的人"
+  },
+  {
+    "eName": "Anders",
+    "cName": "安得斯",
+    "fName": "安得斯",
+    "eMean": "",
+    "fMean": "勇敢的",
+    "cMean": "勇敢的"
+  },
+  {
+    "eName": "Andre",
+    "cName": "安得烈",
+    "fName": "安得烈",
+    "eMean": "",
+    "fMean": "勇敢的，驍勇的",
+    "cMean": "勇敢的，骁勇的"
+  },
+  {
+    "eName": "Andrew",
+    "cName": "安德鲁",
+    "fName": "安德魯",
+    "eMean": "",
+    "fMean": "男性的，勇敢的，驍勇的",
+    "cMean": "男性的，勇敢的，骁勇的"
+  },
+  {
+    "eName": "Andy",
+    "cName": "安迪",
+    "fName": "安迪",
+    "eMean": "",
+    "fMean": "男性的，勇敢的，驍勇的",
+    "cMean": "男性的，勇敢的，骁勇的"
+  },
+  {
+    "eName": "Angelo",
+    "cName": "安其罗",
+    "fName": "安其羅",
+    "eMean": "",
+    "fMean": "使者",
+    "cMean": "使者"
+  },
+  {
+    "eName": "Augus",
+    "cName": "安格斯",
+    "fName": "安格斯",
+    "eMean": "",
+    "fMean": "一個，唯一無二的；愛神",
+    "cMean": "一个，唯一无二的；爱神"
+  },
+  {
+    "eName": "Angus",
+    "cName": "安格斯",
+    "fName": "安格斯",
+    "eMean": "",
+    "fMean": "唯一無二的",
+    "cMean": "唯一无二的"
+  },
+  {
+    "eName": "Ansel",
+    "cName": "安斯艾尔",
+    "fName": "安斯艾爾",
+    "eMean": "",
+    "fMean": "出身或教養均極高貴的人",
+    "cMean": "出身或教养均极高贵的人"
+  },
+  {
+    "eName": "Antony",
+    "cName": "安东尼",
+    "fName": "安東尼",
+    "eMean": "",
+    "fMean": "值得讚美，備受尊崇的",
+    "cMean": "值得讚美，备受尊崇的"
+  },
+  {
+    "eName": "Antonio",
+    "cName": "安东尼奥",
+    "fName": "安東尼奧",
+    "eMean": "",
+    "fMean": "值得讚美，備受尊崇的",
+    "cMean": "值得讚美，备受尊崇的"
+  },
+  {
+    "eName": "Antoine",
+    "cName": "安东莞",
+    "fName": "安東莞",
+    "eMean": "",
+    "fMean": "值得讚美，備受尊崇的",
+    "cMean": "值得讚美，备受尊崇的"
+  },
+  {
+    "eName": "Archer",
+    "cName": "阿奇尔",
+    "fName": "阿奇爾",
+    "eMean": "",
+    "fMean": "拉開千鈞之弓的大力士",
+    "cMean": "拉开千钧之弓的大力士"
+  },
+  {
+    "eName": "Archibald",
+    "cName": "阿奇柏德",
+    "fName": "阿奇柏德",
+    "eMean": "",
+    "fMean": "高貴的，勇敢的",
+    "cMean": "高贵的，勇敢的"
+  },
+  {
+    "eName": "Ari",
+    "cName": "阿里",
+    "fName": "阿里",
+    "eMean": "",
+    "fMean": "獅子",
+    "cMean": "狮子"
+  },
+  {
+    "eName": "Aries",
+    "cName": "亚力士",
+    "fName": "亞力士",
+    "eMean": "",
+    "fMean": "公羊",
+    "cMean": "公羊"
+  },
+  {
+    "eName": "Arkell",
+    "cName": "阿克尔",
+    "fName": "阿克爾",
+    "eMean": "",
+    "fMean": "鷹徽鋼盔",
+    "cMean": "鹰徽钢盔"
+  },
+  {
+    "eName": "Arlen",
+    "cName": "亚尔林",
+    "fName": "亞爾林",
+    "eMean": "",
+    "fMean": "誓約",
+    "cMean": "誓约"
+  },
+  {
+    "eName": "Armand",
+    "cName": "亚尔曼",
+    "fName": "亞爾曼",
+    "eMean": "",
+    "fMean": "軍人",
+    "cMean": "军人"
+  },
+  {
+    "eName": "Armin",
+    "cName": "阿曼",
+    "fName": "阿曼",
+    "eMean": "",
+    "fMean": "強壯的",
+    "cMean": "强壮的"
+  },
+  {
+    "eName": "Armstrong",
+    "cName": "阿姆斯壮",
+    "fName": "阿姆斯壯",
+    "eMean": "",
+    "fMean": "臂力強健的人",
+    "cMean": "臂力强健的人"
+  },
+  {
+    "eName": "Arno",
+    "cName": "阿诺",
+    "fName": "阿諾",
+    "eMean": "",
+    "fMean": "鷹",
+    "cMean": "鹰"
+  },
+  {
+    "eName": "Arnold",
+    "cName": "阿诺德",
+    "fName": "阿諾德",
+    "eMean": "",
+    "fMean": "鷹",
+    "cMean": "鹰"
+  },
+  {
+    "eName": "Arthur",
+    "cName": "亚瑟",
+    "fName": "亞瑟",
+    "eMean": "",
+    "fMean": "高尚的或貴族的",
+    "cMean": "高尚的或贵族的"
+  },
+  {
+    "eName": "Arvin",
+    "cName": "艾文",
+    "fName": "艾文",
+    "eMean": "",
+    "fMean": "以平等之心待人者",
+    "cMean": "以平等之心待人者"
+  },
+  {
+    "eName": "Asa",
+    "cName": "亚撒",
+    "fName": "亞撒",
+    "eMean": "",
+    "fMean": "賜予；治癒者",
+    "cMean": "赐予；治癒者"
+  },
+  {
+    "eName": "Ashbur",
+    "cName": "亚希伯恩",
+    "fName": "亞希伯恩",
+    "eMean": "",
+    "fMean": "入世的賽，傳播喜訊者",
+    "cMean": "入世的赛，传播喜讯者"
+  },
+  {
+    "eName": "Astor",
+    "cName": "阿斯特",
+    "fName": "阿斯特",
+    "eMean": "",
+    "fMean": "雷神",
+    "cMean": "雷神"
+  },
+  {
+    "eName": "Atwood",
+    "cName": "亚特伍德",
+    "fName": "亞特伍德",
+    "eMean": "",
+    "fMean": "住在森林或森林中的人",
+    "cMean": "住在森林或森林中的人"
+  },
+  {
+    "eName": "Aubrey",
+    "cName": "奥布里",
+    "fName": "奧布裏",
+    "eMean": "",
+    "fMean": "有錢有勢的國王；小精靈",
+    "cMean": "有钱有势的国王；小精灵"
+  },
+  {
+    "eName": "August",
+    "cName": "奥格斯格",
+    "fName": "奧格斯格",
+    "eMean": "",
+    "fMean": "神聖的、尊崇的或身份高尚的人；八月",
+    "cMean": "神圣的、尊崇的或身份高尚的人；八月"
+  },
+  {
+    "eName": "Augustine",
+    "cName": "奥古斯汀",
+    "fName": "奧古斯汀",
+    "eMean": "",
+    "fMean": "指八月出生的人",
+    "cMean": "指八月出生的人"
+  },
+  {
+    "eName": "Avery",
+    "cName": "艾富里",
+    "fName": "艾富裏",
+    "eMean": "",
+    "fMean": "爭鬥；淘氣，愛惡作劇的人",
+    "cMean": "争斗；淘气，爱恶作剧的人"
+  },
+  {
+    "eName": "Baird",
+    "cName": "拜尔德",
+    "fName": "拜爾德",
+    "eMean": "",
+    "fMean": "很會唱民謠的人",
+    "cMean": "很会唱民谣的人"
+  },
+  {
+    "eName": "Baldwin",
+    "cName": "柏得温",
+    "fName": "柏得溫",
+    "eMean": "",
+    "fMean": "在戰場很英勇的人",
+    "cMean": "在战场很英勇的人"
+  },
+  {
+    "eName": "Bancroft",
+    "cName": "班克罗福特",
+    "fName": "班克羅福特",
+    "eMean": "",
+    "fMean": "種豆之人",
+    "cMean": "种豆之人"
+  },
+  {
+    "eName": "Bard",
+    "cName": "巴德",
+    "fName": "巴德",
+    "eMean": "",
+    "fMean": "很快樂，且喜歡養家畜的人",
+    "cMean": "很快乐，且喜欢养家畜的人"
+  },
+  {
+    "eName": "Barlow",
+    "cName": "巴罗",
+    "fName": "巴羅",
+    "eMean": "",
+    "fMean": "住山中的人",
+    "cMean": "住山中的人"
+  },
+  {
+    "eName": "Barnett",
+    "cName": "巴奈特",
+    "fName": "巴奈特",
+    "eMean": "",
+    "fMean": "領袖",
+    "cMean": "领袖"
+  },
+  {
+    "eName": "Barney",
+    "cName": "巴尼",
+    "fName": "巴尼",
+    "eMean": "",
+    "fMean": "安慰",
+    "cMean": "安慰"
+  },
+  {
+    "eName": "Baron",
+    "cName": "巴伦",
+    "fName": "巴倫",
+    "eMean": "",
+    "fMean": "勇敢的戰士；高貴；男爵",
+    "cMean": "勇敢的战士；高贵；男爵"
+  },
+  {
+    "eName": "Barry",
+    "cName": "巴里",
+    "fName": "巴里",
+    "eMean": "",
+    "fMean": "優秀的射手；持矛者",
+    "cMean": "优秀的射手；持矛者"
+  },
+  {
+    "eName": "Barret",
+    "cName": "巴里特",
+    "fName": "巴里特",
+    "eMean": "",
+    "fMean": "有大擔當的人；熊",
+    "cMean": "有大担当的人；熊"
+  },
+  {
+    "eName": "Bartholomew",
+    "cName": "巴萨罗穆",
+    "fName": "巴薩羅穆",
+    "eMean": "",
+    "fMean": "是耶穌的十二門徒之一；農田之子",
+    "cMean": "是耶稣的十二门徒之一；农田之子"
+  },
+  {
+    "eName": "Bart",
+    "cName": "巴特",
+    "fName": "巴特",
+    "eMean": "",
+    "fMean": "是耶穌的十二門徒之一",
+    "cMean": "是耶稣的十二门徒之一"
+  },
+  {
+    "eName": "Barton",
+    "cName": "巴顿",
+    "fName": "巴頓",
+    "eMean": "",
+    "fMean": "住在大麥田裏的人",
+    "cMean": "住在大麦田里的人"
+  },
+  {
+    "eName": "Bartley",
+    "cName": "巴特莱",
+    "fName": "巴特萊",
+    "eMean": "",
+    "fMean": "看管牧草地的人",
+    "cMean": "看管牧草地的人"
+  },
+  {
+    "eName": "Basil",
+    "cName": "巴泽尔",
+    "fName": "巴澤爾",
+    "eMean": "",
+    "fMean": "像國王的",
+    "cMean": "像国王的"
+  },
+  {
+    "eName": "Beau",
+    "cName": "宝儿",
+    "fName": "寶兒",
+    "eMean": "",
+    "fMean": "美麗的",
+    "cMean": "美丽的"
+  },
+  {
+    "eName": "Beacher",
+    "cName": "比其尔",
+    "fName": "比其爾",
+    "eMean": "",
+    "fMean": "原意浪濤",
+    "cMean": "原意浪涛"
+  },
+  {
+    "eName": "Beau",
+    "cName": "宝儿",
+    "fName": "寶兒",
+    "eMean": "",
+    "fMean": "好修飾的人，花花公子",
+    "cMean": "好修饰的人，花花公子"
+  },
+  {
+    "eName": "Beck",
+    "cName": "贝克",
+    "fName": "貝克",
+    "eMean": "",
+    "fMean": "溪流",
+    "cMean": "溪流"
+  },
+  {
+    "eName": "Ben",
+    "cName": "班",
+    "fName": "班",
+    "eMean": "",
+    "fMean": "兒子；山峰",
+    "cMean": "儿子；山峰"
+  },
+  {
+    "eName": "Benedict",
+    "cName": "班尼迪克",
+    "fName": "班尼迪克",
+    "eMean": "",
+    "fMean": "受祝福的；能言善道的；神聖的",
+    "cMean": "受祝福的；能言善道的；神圣的"
+  },
+  {
+    "eName": "Benjamin",
+    "cName": "班杰明",
+    "fName": "班傑明",
+    "eMean": "",
+    "fMean": "最喜愛的兒子；幸運的；雅各的小孩",
+    "cMean": "最喜爱的儿子；幸运的；雅各的小孩"
+  },
+  {
+    "eName": "Bennett",
+    "cName": "班奈特",
+    "fName": "班奈特",
+    "eMean": "",
+    "fMean": "受祝福的人",
+    "cMean": "受祝福的人"
+  },
+  {
+    "eName": "Benno",
+    "cName": "班诺",
+    "fName": "班諾",
+    "eMean": "",
+    "fMean": "熊",
+    "cMean": "熊"
+  },
+  {
+    "eName": "Benson",
+    "cName": "班森",
+    "fName": "班森",
+    "eMean": "",
+    "fMean": "具有其父般性格人",
+    "cMean": "具有其父般性格人"
+  },
+  {
+    "eName": "Berg",
+    "cName": "柏格",
+    "fName": "柏格",
+    "eMean": "",
+    "fMean": "冰山",
+    "cMean": "冰山"
+  },
+  {
+    "eName": "Berger",
+    "cName": "格吉尔",
+    "fName": "格吉爾",
+    "eMean": "",
+    "fMean": "犁地的人；牧羊人",
+    "cMean": "犁地的人；牧羊人"
+  },
+  {
+    "eName": "Bernard",
+    "cName": "格纳",
+    "fName": "格納",
+    "eMean": "",
+    "fMean": "像熊一般勇敢",
+    "cMean": "像熊一般勇敢"
+  },
+  {
+    "eName": "Bernd",
+    "cName": "贝恩德",
+    "fName": "貝恩德",
+    "eMean": "",
+    "fMean": "像熊一般勇敢",
+    "cMean": "像熊一般勇敢"
+  },
+  {
+    "eName": "Bernie",
+    "cName": "伯尼",
+    "fName": "伯尼",
+    "eMean": "",
+    "fMean": "像熊一般勇敢",
+    "cMean": "像熊一般勇敢"
+  },
+  {
+    "eName": "Bert",
+    "cName": "伯特",
+    "fName": "伯特",
+    "eMean": "",
+    "fMean": "光輝燦爛；全身散發出榮耀和光輝的人",
+    "cMean": "光辉灿烂；全身散发出荣耀和光辉的人"
+  },
+  {
+    "eName": "Berton",
+    "cName": "伯顿",
+    "fName": "伯頓",
+    "eMean": "",
+    "fMean": "勤儉治產之人",
+    "cMean": "勤俭治产之人"
+  },
+  {
+    "eName": "Bertram",
+    "cName": "柏特莱姆",
+    "fName": "柏特萊姆",
+    "eMean": "",
+    "fMean": "幸運且傑出的人",
+    "cMean": "幸运且杰出的人"
+  },
+  {
+    "eName": "Bevis",
+    "cName": "毕维斯",
+    "fName": "畢維斯",
+    "eMean": "",
+    "fMean": "能明察周遭環境的人",
+    "cMean": "能明察周遭环境的人"
+  },
+  {
+    "eName": "Bill",
+    "cName": "比尔",
+    "fName": "比爾",
+    "eMean": "",
+    "fMean": "強而有力的戰士或保護者",
+    "cMean": "强而有力的战士或保护者"
+  },
+  {
+    "eName": "Bing",
+    "cName": "宾",
+    "fName": "賓",
+    "eMean": "",
+    "fMean": "來自很特殊的村落",
+    "cMean": "来自很特殊的村落"
+  },
+  {
+    "eName": "Bishop",
+    "cName": "毕夏普",
+    "fName": "畢夏普",
+    "eMean": "",
+    "fMean": "監督者",
+    "cMean": "监督者"
+  },
+  {
+    "eName": "Blair",
+    "cName": "佈雷尔",
+    "fName": "佈雷爾",
+    "eMean": "",
+    "fMean": "平原的；多沼澤的戰場",
+    "cMean": "平原的；多沼泽的战场"
+  },
+  {
+    "eName": "Blake",
+    "cName": "布莱克",
+    "fName": "布萊克",
+    "eMean": "",
+    "fMean": "漂白",
+    "cMean": "漂白"
+  },
+  {
+    "eName": "Blithe",
+    "cName": "布莱兹",
+    "fName": "布萊茲",
+    "eMean": "",
+    "fMean": "很快樂的人",
+    "cMean": "很快乐的人"
+  },
+  {
+    "eName": "Bob",
+    "cName": "鲍伯",
+    "fName": "鮑伯",
+    "eMean": "",
+    "fMean": "輝煌的名聲",
+    "cMean": "辉煌的名声"
+  },
+  {
+    "eName": "Bobby",
+    "cName": "巴比",
+    "fName": "巴比",
+    "eMean": "",
+    "fMean": "著名的",
+    "cMean": "著名的"
+  },
+  {
+    "eName": "Booth",
+    "cName": "布兹",
+    "fName": "布茲",
+    "eMean": "",
+    "fMean": "住小茅屋的人",
+    "cMean": "住小茅屋的人"
+  },
+  {
+    "eName": "Borg",
+    "cName": "柏格",
+    "fName": "柏格",
+    "eMean": "",
+    "fMean": "居住在一座世襲古堡之中者",
+    "cMean": "居住在一座世袭古堡之中者"
+  },
+  {
+    "eName": "Boris",
+    "cName": "伯里斯",
+    "fName": "伯裏斯",
+    "eMean": "",
+    "fMean": "戰門；陌生人",
+    "cMean": "战门；陌生人"
+  },
+  {
+    "eName": "Borislav",
+    "cName": "鲍里斯拉夫",
+    "fName": "鲍里斯拉夫",
+    "eMean": "",
+    "fMean": "戰役",
+    "cMean": "战役"
+  },
+  {
+    "eName": "Bowen",
+    "cName": "波文",
+    "fName": "波文",
+    "eMean": "",
+    "fMean": "有教養的貴族",
+    "cMean": "有教养的贵族"
+  },
+  {
+    "eName": "Boyce",
+    "cName": "柏宜斯",
+    "fName": "柏宜斯",
+    "eMean": "",
+    "fMean": "住在森林中，獨立者",
+    "cMean": "住在森林中，独立者"
+  },
+  {
+    "eName": "Boyd",
+    "cName": "布德",
+    "fName": "布德",
+    "eMean": "",
+    "fMean": "金髮的；白種人的",
+    "cMean": "金髮的；白种人的"
+  },
+  {
+    "eName": "Brady",
+    "cName": "布莱迪",
+    "fName": "布萊迪",
+    "eMean": "",
+    "fMean": "生氣蓬勃的；寬廣的島嶼",
+    "cMean": "生气蓬勃的；宽广的岛屿"
+  },
+  {
+    "eName": "Bradley",
+    "cName": "布兰得利",
+    "fName": "布蘭得利",
+    "eMean": "",
+    "fMean": "寬廣的草地",
+    "cMean": "宽广的草地"
+  },
+  {
+    "eName": "Brandon",
+    "cName": "布兰登",
+    "fName": "布蘭登",
+    "eMean": "",
+    "fMean": "發亮的山區",
+    "cMean": "发亮的山区"
+  },
+  {
+    "eName": "Brent",
+    "cName": "布伦特",
+    "fName": "布倫特",
+    "eMean": "",
+    "fMean": "黑雁",
+    "cMean": "黑雁"
+  },
+  {
+    "eName": "Brian",
+    "cName": "布莱恩",
+    "fName": "布萊恩",
+    "eMean": "",
+    "fMean": "有權勢的領袖；出生高貴",
+    "cMean": "有权势的领袖；出生高贵"
+  },
+  {
+    "eName": "Broderick",
+    "cName": "布拉得里克",
+    "fName": "布拉得裏克",
+    "eMean": "",
+    "fMean": "著名的國王",
+    "cMean": "著名的国王"
+  },
+  {
+    "eName": "Brook",
+    "cName": "布鲁克",
+    "fName": "布魯克",
+    "eMean": "",
+    "fMean": "傍溪而居之人",
+    "cMean": "傍溪而居之人"
+  },
+  {
+    "eName": "Bruno",
+    "cName": "布鲁诺",
+    "fName": "布魯諾",
+    "eMean": "",
+    "fMean": "褐色的或黑色的膚色",
+    "cMean": "褐色的或黑色的肤色"
+  },
+  {
+    "eName": "Bruce",
+    "cName": "布鲁斯",
+    "fName": "布魯斯",
+    "eMean": "",
+    "fMean": "一座森林",
+    "cMean": "一座森林"
+  },
+  {
+    "eName": "Buck",
+    "cName": "巴克",
+    "fName": "巴克",
+    "eMean": "",
+    "fMean": "雄鹿",
+    "cMean": "雄鹿"
+  },
+  {
+    "eName": "Burt",
+    "cName": "伯特",
+    "fName": "伯特",
+    "eMean": "",
+    "fMean": "強城",
+    "cMean": "强城"
+  },
+  {
+    "eName": "Burgess",
+    "cName": "伯骑士",
+    "fName": "伯騎士",
+    "eMean": "",
+    "fMean": "自由的人",
+    "cMean": "自由的人"
+  },
+  {
+    "eName": "Burke",
+    "cName": "巴尔克",
+    "fName": "巴爾克",
+    "eMean": "",
+    "fMean": "住在城堡要塞的人",
+    "cMean": "住在城堡要塞的人"
+  },
+  {
+    "eName": "Burton",
+    "cName": "波顿",
+    "fName": "波頓",
+    "eMean": "",
+    "fMean": "山丘上的小鎮",
+    "cMean": "山丘上的小镇"
+  },
+  {
+    "eName": "Byron",
+    "cName": "拜伦",
+    "fName": "拜倫",
+    "eMean": "",
+    "fMean": "鄉下房舍，喜愛大自然景物者",
+    "cMean": "乡下房舍，喜爱大自然景物者"
+  },
+  {
+    "eName": "Cade",
+    "cName": "凯德",
+    "fName": "凱德",
+    "eMean": "",
+    "fMean": "強健的；堅决的",
+    "cMean": "强健的；坚决的"
+  },
+  {
+    "eName": "Caesar",
+    "cName": "凯撒",
+    "fName": "凱撒",
+    "eMean": "",
+    "fMean": "皇帝；毛茸茸的",
+    "cMean": "皇帝；毛茸茸的"
+  },
+  {
+    "eName": "Calvin",
+    "cName": "喀尔文",
+    "fName": "喀爾文",
+    "eMean": "",
+    "fMean": "禿頭的",
+    "cMean": "秃头的"
+  },
+  {
+    "eName": "Caleb",
+    "cName": "迦勒",
+    "fName": "迦勒",
+    "eMean": "",
+    "fMean": "忠實",
+    "cMean": "忠实"
+  },
+  {
+    "eName": "Cameron",
+    "cName": "卡梅伦",
+    "fName": "卡梅倫",
+    "eMean": "",
+    "fMean": "歪掉的鼻子",
+    "cMean": "歪掉的鼻子"
+  },
+  {
+    "eName": "Carey",
+    "cName": "凯里",
+    "fName": "凱裏",
+    "eMean": "",
+    "fMean": "住在古堡裏的人",
+    "cMean": "住在古堡里的人"
+  },
+  {
+    "eName": "Carl",
+    "cName": "卡尔",
+    "fName": "卡爾",
+    "eMean": "",
+    "fMean": "偉大的人；男子漢",
+    "cMean": "伟大的人；男子汉"
+  },
+  {
+    "eName": "Carlton",
+    "cName": "卡尔顿",
+    "fName": "卡爾頓",
+    "eMean": "",
+    "fMean": "定居",
+    "cMean": "定居"
+  },
+  {
+    "eName": "Carr",
+    "cName": "凯尔",
+    "fName": "凱爾",
+    "eMean": "",
+    "fMean": "住在沼澤的人",
+    "cMean": "住在沼泽的人"
+  },
+  {
+    "eName": "Carter",
+    "cName": "卡特",
+    "fName": "卡特",
+    "eMean": "",
+    "fMean": "架馬車的人",
+    "cMean": "架马车的人"
+  },
+  {
+    "eName": "Cash",
+    "cName": "凯希",
+    "fName": "凱希",
+    "eMean": "",
+    "fMean": "愛慕虛榮者，現金",
+    "cMean": "爱慕虚荣者，现金"
+  },
+  {
+    "eName": "Cecil",
+    "cName": "塞西尔",
+    "fName": "塞西爾",
+    "eMean": "",
+    "fMean": "視力朦朧的",
+    "cMean": "视力朦胧的"
+  },
+  {
+    "eName": "Cedric",
+    "cName": "赛得里克",
+    "fName": "賽得裏克",
+    "eMean": "",
+    "fMean": "戰爭統帥；慷慨的",
+    "cMean": "战争统帅；慷慨的"
+  },
+  {
+    "eName": "Chad",
+    "cName": "查德",
+    "fName": "查德",
+    "eMean": "",
+    "fMean": "有經驗的戰士",
+    "cMean": "有经验的战士"
+  },
+  {
+    "eName": "Chance",
+    "cName": "查恩斯",
+    "fName": "查恩斯",
+    "eMean": "",
+    "fMean": "機會",
+    "cMean": "机会"
+  },
+  {
+    "eName": "Channing",
+    "cName": "强尼",
+    "fName": "強尼",
+    "eMean": "",
+    "fMean": "牧師",
+    "cMean": "牧师"
+  },
+  {
+    "eName": "Chapman",
+    "cName": "契布曼",
+    "fName": "契布曼",
+    "eMean": "",
+    "fMean": "商人；小販",
+    "cMean": "商人；小贩"
+  },
+  {
+    "eName": "Charles",
+    "cName": "查理斯",
+    "fName": "查理斯",
+    "eMean": "",
+    "fMean": "強壯的，男性的，高貴心靈，強健的",
+    "cMean": "强壮的，男性的，高贵心灵，强健的"
+  },
+  {
+    "eName": "Charlie",
+    "cName": "查理",
+    "fName": "查理",
+    "eMean": "",
+    "fMean": "強壯的",
+    "cMean": "强壮的"
+  },
+  {
+    "eName": "Chasel",
+    "cName": "夏佐",
+    "fName": "夏佐",
+    "eMean": "",
+    "fMean": "獵人",
+    "cMean": "猎人"
+  },
+  {
+    "eName": "Chase",
+    "cName": "却斯",
+    "fName": "卻斯",
+    "eMean": "",
+    "fMean": "追獵",
+    "cMean": "追猎"
+  },
+  {
+    "eName": "Chester",
+    "cName": "贾斯特",
+    "fName": "賈斯特",
+    "eMean": "",
+    "fMean": "小鎮",
+    "cMean": "小镇"
+  },
+  {
+    "eName": "Christ",
+    "cName": "克莱斯特",
+    "fName": "克萊斯特",
+    "eMean": "",
+    "fMean": "基督",
+    "cMean": "基督"
+  },
+  {
+    "eName": "Christian",
+    "cName": "克里斯汀",
+    "fName": "克裏斯汀",
+    "eMean": "",
+    "fMean": "基督的追隨者，信徒",
+    "cMean": "基督的追随者，信徒"
+  },
+  {
+    "eName": "Christopher",
+    "cName": "克里斯多夫",
+    "fName": "克裏斯多夫",
+    "eMean": "",
+    "fMean": "基督的信差或僕人，表基督徒之意",
+    "cMean": "基督的信差或僕人，表基督徒之意"
+  },
+  {
+    "eName": "Clare",
+    "cName": "克雷尔",
+    "fName": "克雷爾",
+    "eMean": "",
+    "fMean": "頭腦清楚的",
+    "cMean": "头脑清楚的"
+  },
+  {
+    "eName": "Clarence",
+    "cName": "克拉伦斯",
+    "fName": "克拉倫斯",
+    "eMean": "",
+    "fMean": "頭腦清楚的；聰明的；著名的",
+    "cMean": "头脑清楚的；聪明的；著名的"
+  },
+  {
+    "eName": "Clark",
+    "cName": "克拉克",
+    "fName": "克拉克",
+    "eMean": "",
+    "fMean": "一位學者",
+    "cMean": "一位学者"
+  },
+  {
+    "eName": "Clay",
+    "cName": "克莱",
+    "fName": "克萊",
+    "eMean": "",
+    "fMean": "泥土",
+    "cMean": "泥土"
+  },
+  {
+    "eName": "Claude",
+    "cName": "克劳德",
+    "fName": "克勞德",
+    "eMean": "",
+    "fMean": "跛腳者",
+    "cMean": "跛脚者"
+  },
+  {
+    "eName": "Clement",
+    "cName": "克雷孟特",
+    "fName": "克雷孟特",
+    "eMean": "",
+    "fMean": "和善和，仁慈的人",
+    "cMean": "和善和，仁慈的人"
+  },
+  {
+    "eName": "Cleveland",
+    "cName": "克利夫兰",
+    "fName": "克利夫蘭",
+    "eMean": "",
+    "fMean": "來自岩區的人",
+    "cMean": "来自岩区的人"
+  },
+  {
+    "eName": "Cliff",
+    "cName": "柯利福",
+    "fName": "柯利福",
+    "eMean": "",
+    "fMean": "來自陡峭的山區之人",
+    "cMean": "来自陡峭的山区之人"
+  },
+  {
+    "eName": "Clifford",
+    "cName": "柯利弗德",
+    "fName": "柯利弗德",
+    "eMean": "",
+    "fMean": "臨近懸崖的道岔口，堡壘",
+    "cMean": "临近悬崖的道岔口，堡垒"
+  },
+  {
+    "eName": "Clyde",
+    "cName": "克莱得",
+    "fName": "克萊得",
+    "eMean": "",
+    "fMean": "在很遠的地方就聽得到",
+    "cMean": "在很远的地方就听得到"
+  },
+  {
+    "eName": "Colbert",
+    "cName": "考伯特",
+    "fName": "考伯特",
+    "eMean": "",
+    "fMean": "船員",
+    "cMean": "船员"
+  },
+  {
+    "eName": "Colby",
+    "cName": "考尔比",
+    "fName": "考爾比",
+    "eMean": "",
+    "fMean": "來自黑暗地區的人",
+    "cMean": "来自黑暗地区的人"
+  },
+  {
+    "eName": "Colin",
+    "cName": "科林",
+    "fName": "科林",
+    "eMean": "",
+    "fMean": "小孩或嬰兒",
+    "cMean": "小孩或婴儿"
+  },
+  {
+    "eName": "Colton",
+    "cName": "柯尔顿",
+    "fName": "柯爾頓",
+    "eMean": "",
+    "fMean": "煤城",
+    "cMean": "煤城"
+  },
+  {
+    "eName": "Conrad",
+    "cName": "康拉德",
+    "fName": "康拉德",
+    "eMean": "",
+    "fMean": "援助者，智能；指導的人",
+    "cMean": "援助者，智能；指导的人"
+  },
+  {
+    "eName": "Corey",
+    "cName": "寇里",
+    "fName": "寇裏",
+    "eMean": "",
+    "fMean": "居住在湖邊的人",
+    "cMean": "居住在湖边的人"
+  },
+  {
+    "eName": "Corin",
+    "cName": "科林",
+    "fName": "科林",
+    "eMean": "",
+    "fMean": "矛",
+    "cMean": "矛"
+  },
+  {
+    "eName": "Cornelius",
+    "cName": "康那理惟士",
+    "fName": "康那理惟士",
+    "eMean": "",
+    "fMean": "太陽之角；王權",
+    "cMean": "太阳之角；王权"
+  },
+  {
+    "eName": "Cornell",
+    "cName": "康奈尔",
+    "fName": "康奈爾",
+    "eMean": "",
+    "fMean": "金黃色頭髮的人",
+    "cMean": "金黄色头髮的人"
+  },
+  {
+    "eName": "Craig",
+    "cName": "克莱凸",
+    "fName": "克萊凸",
+    "eMean": "",
+    "fMean": "居住峭壁的人",
+    "cMean": "居住峭壁的人"
+  },
+  {
+    "eName": "Curitis",
+    "cName": "柯帝士",
+    "fName": "柯帝士",
+    "eMean": "",
+    "fMean": "有禮貌的",
+    "cMean": "有礼貌的"
+  },
+  {
+    "eName": "Cyrus",
+    "cName": "西瑞斯",
+    "fName": "西瑞斯",
+    "eMean": "",
+    "fMean": "統治者",
+    "cMean": "统治者"
+  },
+  {
+    "eName": "Cyril",
+    "cName": "西瑞尔",
+    "fName": "西瑞爾",
+    "eMean": "",
+    "fMean": "貴族的",
+    "cMean": "贵族的"
+  },
+  {
+    "eName": "Damian",
+    "cName": "达米安",
+    "fName": "達米安",
+    "eMean": "",
+    "fMean": "馴服的",
+    "cMean": "驯服的"
+  },
+  {
+    "eName": "Dan",
+    "cName": "丹",
+    "fName": "丹",
+    "eMean": "",
+    "fMean": "審判官",
+    "cMean": "审判官"
+  },
+  {
+    "eName": "Dana",
+    "cName": "戴纳",
+    "fName": "戴納",
+    "eMean": "",
+    "fMean": "如陽光般純潔、光耀",
+    "cMean": "如阳光般纯洁、光耀"
+  },
+  {
+    "eName": "Daniel",
+    "cName": "丹尼尔",
+    "fName": "丹尼爾",
+    "eMean": "",
+    "fMean": "我的仲判人",
+    "cMean": "我的仲判人"
+  },
+  {
+    "eName": "Dante",
+    "cName": "但丁",
+    "fName": "但丁",
+    "eMean": "",
+    "fMean": "持久的",
+    "cMean": "持久的"
+  },
+  {
+    "eName": "Darcy",
+    "cName": "达尔西",
+    "fName": "達爾西",
+    "eMean": "",
+    "fMean": "指來自大城堡的人，黑人",
+    "cMean": "指来自大城堡的人，黑人"
+  },
+  {
+    "eName": "Darnell",
+    "cName": "达尼尔",
+    "fName": "達尼爾",
+    "eMean": "",
+    "fMean": "我的仲判人",
+    "cMean": "我的仲判人"
+  },
+  {
+    "eName": "Darren",
+    "cName": "达伦",
+    "fName": "達倫",
+    "eMean": "",
+    "fMean": "有成大事業的潛力之人",
+    "cMean": "有成大事业的潜力之人"
+  },
+  {
+    "eName": "Dave",
+    "cName": "迪夫",
+    "fName": "迪夫",
+    "eMean": "",
+    "fMean": "所愛的人",
+    "cMean": "所爱的人"
+  },
+  {
+    "eName": "David",
+    "cName": "大卫",
+    "fName": "大衛",
+    "eMean": "",
+    "fMean": "所愛的人",
+    "cMean": "所爱的人"
+  },
+  {
+    "eName": "Davis",
+    "cName": "戴维斯",
+    "fName": "戴維斯",
+    "eMean": "",
+    "fMean": "朋友",
+    "cMean": "朋友"
+  },
+  {
+    "eName": "Dean",
+    "cName": "迪恩",
+    "fName": "迪恩",
+    "eMean": "",
+    "fMean": "山谷；學校的領導者；教堂的領導者",
+    "cMean": "山谷；学校的领导者；教堂的领导者"
+  },
+  {
+    "eName": "Delbert",
+    "cName": "戴尔伯特",
+    "fName": "戴爾伯特",
+    "eMean": "",
+    "fMean": "聰明的",
+    "cMean": "聪明的"
+  },
+  {
+    "eName": "Dempsey",
+    "cName": "邓普斯",
+    "fName": "鄧普斯",
+    "eMean": "",
+    "fMean": "驕傲而有力的人",
+    "cMean": "骄傲而有力的人"
+  },
+  {
+    "eName": "Denis",
+    "cName": "丹尼斯",
+    "fName": "丹尼斯",
+    "eMean": "",
+    "fMean": "希臘的酒神",
+    "cMean": "希腊的酒神"
+  },
+  {
+    "eName": "Dennis",
+    "cName": "邓尼斯",
+    "fName": "鄧尼斯",
+    "eMean": "",
+    "fMean": "希臘的酒神",
+    "cMean": "希腊的酒神"
+  },
+  {
+    "eName": "Derek",
+    "cName": "德瑞克",
+    "fName": "德瑞克",
+    "eMean": "",
+    "fMean": "民族的統治者",
+    "cMean": "民族的统治者"
+  },
+  {
+    "eName": "Derrick",
+    "cName": "戴里克",
+    "fName": "戴裏克",
+    "eMean": "",
+    "fMean": "民族的統治者",
+    "cMean": "民族的统治者"
+  },
+  {
+    "eName": "Devin",
+    "cName": "得文",
+    "fName": "得文",
+    "eMean": "",
+    "fMean": "指詩人或學者",
+    "cMean": "指诗人或学者"
+  },
+  {
+    "eName": "Deven",
+    "cName": "戴文",
+    "fName": "戴文",
+    "eMean": "",
+    "fMean": "藤",
+    "cMean": "藤"
+  },
+  {
+    "eName": "Dick",
+    "cName": "狄克",
+    "fName": "狄克",
+    "eMean": "",
+    "fMean": "勇猛的，大膽的",
+    "cMean": "勇猛的，大胆的"
+  },
+  {
+    "eName": "Dominic",
+    "cName": "多明尼克",
+    "fName": "多明尼克",
+    "eMean": "",
+    "fMean": "屬於的",
+    "cMean": "属于的"
+  },
+  {
+    "eName": "Don",
+    "cName": "唐",
+    "fName": "唐",
+    "eMean": "",
+    "fMean": "世界領袖",
+    "cMean": "世界领袖"
+  },
+  {
+    "eName": "Donald",
+    "cName": "唐纳",
+    "fName": "唐納",
+    "eMean": "",
+    "fMean": "驕傲的統治者",
+    "cMean": "骄傲的统治者"
+  },
+  {
+    "eName": "Donald",
+    "cName": "唐纳德",
+    "fName": "唐納德",
+    "eMean": "",
+    "fMean": "世界領袖；酋長",
+    "cMean": "世界领袖；酋长"
+  },
+  {
+    "eName": "Donahue",
+    "cName": "唐纳修",
+    "fName": "唐納修",
+    "eMean": "",
+    "fMean": "紅褐色的戰士",
+    "cMean": "红褐色的战士"
+  },
+  {
+    "eName": "Douglas",
+    "cName": "道格拉斯",
+    "fName": "道格拉斯",
+    "eMean": "",
+    "fMean": "來自黑海的人；深灰色",
+    "cMean": "来自黑海的人；深灰色"
+  },
+  {
+    "eName": "Drew",
+    "cName": "杜鲁",
+    "fName": "杜魯",
+    "eMean": "",
+    "fMean": "聰慧與誠實的人",
+    "cMean": "聪慧与诚实的人"
+  },
+  {
+    "eName": "Driscoll",
+    "cName": "德里斯科尔",
+    "fName": "德里斯科爾",
+    "eMean": "",
+    "fMean": "使者",
+    "cMean": "使者"
+  },
+  {
+    "eName": "Duke",
+    "cName": "杜克",
+    "fName": "杜克",
+    "eMean": "",
+    "fMean": "公爵；領導者",
+    "cMean": "公爵；领导者"
+  },
+  {
+    "eName": "Dunn",
+    "cName": "唐恩",
+    "fName": "唐恩",
+    "eMean": "",
+    "fMean": "指黑色皮膚的人",
+    "cMean": "指黑色皮肤的人"
+  },
+  {
+    "eName": "Duncan",
+    "cName": "邓肯",
+    "fName": "鄧肯",
+    "eMean": "",
+    "fMean": "褐色的戰士；曬得黑黑的戰士",
+    "cMean": "褐色的战士；晒得黑黑的战士"
+  },
+  {
+    "eName": "Dwight",
+    "cName": "德维特",
+    "fName": "德維特",
+    "eMean": "",
+    "fMean": "白種人或金髮碧眼的人",
+    "cMean": "白种人或金髮碧眼的人"
+  },
+  {
+    "eName": "Dylan",
+    "cName": "狄伦",
+    "fName": "狄倫",
+    "eMean": "",
+    "fMean": "海洋；波浪之神",
+    "cMean": "海洋；波浪之神"
+  },
+  {
+    "eName": "Eamonn",
+    "cName": "埃蒙",
+    "fName": "埃蒙",
+    "eMean": "",
+    "fMean": "保護者",
+    "cMean": "保护者"
+  },
+  {
+    "eName": "Earl",
+    "cName": "额尔",
+    "fName": "額爾",
+    "eMean": "",
+    "fMean": "有敏銳智能的高貴領導者",
+    "cMean": "有敏锐智能的高贵领导者"
+  },
+  {
+    "eName": "Earnest",
+    "cName": "欧内斯特",
+    "fName": "歐内斯特",
+    "eMean": "",
+    "fMean": "熱心的",
+    "cMean": "热心的"
+  },
+  {
+    "eName": "Ed",
+    "cName": "艾德",
+    "fName": "艾德",
+    "eMean": "",
+    "fMean": "一位有錢的監護人",
+    "cMean": "一位有钱的监护人"
+  },
+  {
+    "eName": "Eden",
+    "cName": "伊登",
+    "fName": "伊登",
+    "eMean": "",
+    "fMean": "伊甸園，光芒與快樂",
+    "cMean": "伊甸园，光芒与快乐"
+  },
+  {
+    "eName": "Edison",
+    "cName": "爱迪生",
+    "fName": "愛迪生",
+    "eMean": "",
+    "fMean": "以照顧他人而豐富自己的人",
+    "cMean": "以照顾他人而丰富自己的人"
+  },
+  {
+    "eName": "Edmund",
+    "cName": "艾德蒙",
+    "fName": "艾德蒙",
+    "eMean": "",
+    "fMean": "有錢的保護者",
+    "cMean": "有钱的保护者"
+  },
+  {
+    "eName": "Edric",
+    "cName": "埃德里克",
+    "fName": "埃德里克",
+    "eMean": "",
+    "fMean": "受祝福的",
+    "cMean": "受祝福的"
+  },
+  {
+    "eName": "Edward",
+    "cName": "爱德华",
+    "fName": "愛德華",
+    "eMean": "",
+    "fMean": "一位很有錢的財產監護人",
+    "cMean": "一位很有钱的财产监护人"
+  },
+  {
+    "eName": "Edwiin",
+    "cName": "爱德温",
+    "fName": "愛德溫",
+    "eMean": "",
+    "fMean": "有錢的朋友；財產的獲得者",
+    "cMean": "有钱的朋友；财产的获得者"
+  },
+  {
+    "eName": "Edgar",
+    "cName": "爱德格",
+    "fName": "愛德格",
+    "eMean": "",
+    "fMean": "快樂的戰士",
+    "cMean": "快乐的战士"
+  },
+  {
+    "eName": "Egbert",
+    "cName": "爱格伯特",
+    "fName": "愛格伯特",
+    "eMean": "",
+    "fMean": "非常有才能的，顯赫的",
+    "cMean": "非常有才能的，显赫的"
+  },
+  {
+    "eName": "Eldred",
+    "cName": "埃尔德雷德",
+    "fName": "埃爾德雷德",
+    "eMean": "",
+    "fMean": "高尚的商議",
+    "cMean": "高尚的商议"
+  },
+  {
+    "eName": "Eli",
+    "cName": "伊莱",
+    "fName": "伊萊",
+    "eMean": "",
+    "fMean": "偉大，傑出",
+    "cMean": "伟大，杰出"
+  },
+  {
+    "eName": "Elijah",
+    "cName": "易莱哲",
+    "fName": "易萊哲",
+    "eMean": "",
+    "fMean": "耶和華",
+    "cMean": "耶和华"
+  },
+  {
+    "eName": "Elliot",
+    "cName": "伊里亚德",
+    "fName": "伊裏亞德",
+    "eMean": "",
+    "fMean": "虔誠信仰的人",
+    "cMean": "虔诚信仰的人"
+  },
+  {
+    "eName": "Ellis",
+    "cName": "艾理斯",
+    "fName": "艾理斯",
+    "eMean": "",
+    "fMean": "救世主",
+    "cMean": "救世主"
+  },
+  {
+    "eName": "Elmo",
+    "cName": "爱尔默",
+    "fName": "愛爾默",
+    "eMean": "",
+    "fMean": "鋼盔",
+    "cMean": "钢盔"
+  },
+  {
+    "eName": "Elmer",
+    "cName": "爱尔玛",
+    "fName": "愛爾瑪",
+    "eMean": "",
+    "fMean": "高貴的或有名的",
+    "cMean": "高贵的或有名的"
+  },
+  {
+    "eName": "Elroy",
+    "cName": "爱罗伊",
+    "fName": "愛羅伊",
+    "eMean": "",
+    "fMean": "王室的，國王",
+    "cMean": "王室的，国王"
+  },
+  {
+    "eName": "Elton",
+    "cName": "爱尔顿",
+    "fName": "愛爾頓",
+    "eMean": "",
+    "fMean": "老農場的",
+    "cMean": "老农场的"
+  },
+  {
+    "eName": "Elvis",
+    "cName": "艾维斯",
+    "fName": "艾維斯",
+    "eMean": "",
+    "fMean": "高貴的；朋友",
+    "cMean": "高贵的；朋友"
+  },
+  {
+    "eName": "Elwin",
+    "cName": "埃尔文",
+    "fName": "埃爾文",
+    "eMean": "",
+    "fMean": "高尚的朋友",
+    "cMean": "高尚的朋友"
+  },
+  {
+    "eName": "Emmanuel",
+    "cName": "爱曼纽",
+    "fName": "愛曼紐",
+    "eMean": "",
+    "fMean": "與我們同在",
+    "cMean": "与我们同在"
+  },
+  {
+    "eName": "Enoch",
+    "cName": "伊诺克",
+    "fName": "伊諾克",
+    "eMean": "",
+    "fMean": "追隨者；虔誠的",
+    "cMean": "追随者；虔诚的"
+  },
+  {
+    "eName": "Eric",
+    "cName": "艾利克",
+    "fName": "艾利克",
+    "eMean": "",
+    "fMean": "領導者",
+    "cMean": "领导者"
+  },
+  {
+    "eName": "Ernest",
+    "cName": "欧尼斯特",
+    "fName": "歐尼斯特",
+    "eMean": "",
+    "fMean": "熱心、真實或誠摯的人",
+    "cMean": "热心、真实或诚挚的人"
+  },
+  {
+    "eName": "Eugene",
+    "cName": "尤金",
+    "fName": "尤金",
+    "eMean": "",
+    "fMean": "有高貴血統的",
+    "cMean": "有高贵血统的"
+  },
+  {
+    "eName": "Evan",
+    "cName": "尔文",
+    "fName": "爾文",
+    "eMean": "",
+    "fMean": "出身名門的人",
+    "cMean": "出身名门的人"
+  },
+  {
+    "eName": "Everley",
+    "cName": "伊夫力",
+    "fName": "伊夫力",
+    "eMean": "",
+    "fMean": "指野豬打鬥的場地",
+    "cMean": "指野猪打斗的场地"
+  },
+  {
+    "eName": "Fabian",
+    "cName": "富宾恩",
+    "fName": "富賓恩",
+    "eMean": "",
+    "fMean": "種豆之人",
+    "cMean": "种豆之人"
+  },
+  {
+    "eName": "Felix",
+    "cName": "菲力克斯",
+    "fName": "菲力克斯",
+    "eMean": "",
+    "fMean": "幸福的或幸運的",
+    "cMean": "幸福的或幸运的"
+  },
+  {
+    "eName": "Ferdinand",
+    "cName": "斐迪南",
+    "fName": "斐迪南",
+    "eMean": "",
+    "fMean": "旅行，愛冒險的；謀和",
+    "cMean": "旅行，爱冒险的；谋和"
+  },
+  {
+    "eName": "Fidel",
+    "cName": "斐代尔",
+    "fName": "斐代爾",
+    "eMean": "",
+    "fMean": "守信的",
+    "cMean": "守信的"
+  },
+  {
+    "eName": "Fido",
+    "cName": "菲多",
+    "fName": "菲多",
+    "eMean": "",
+    "fMean": "守信的",
+    "cMean": "守信的"
+  },
+  {
+    "eName": "Fion",
+    "cName": "费昂",
+    "fName": "費昂",
+    "eMean": "",
+    "fMean": "公平的",
+    "cMean": "公平的"
+  },
+  {
+    "eName": "Fitch",
+    "cName": "费奇",
+    "fName": "費奇",
+    "eMean": "",
+    "fMean": "金髮之人",
+    "cMean": "金髮之人"
+  },
+  {
+    "eName": "Fitzgerald",
+    "cName": "费兹捷勒",
+    "fName": "費茲捷勒",
+    "eMean": "",
+    "fMean": "技術高明的造箭家",
+    "cMean": "技术高明的造箭家"
+  },
+  {
+    "eName": "Ford",
+    "cName": "福特",
+    "fName": "福特",
+    "eMean": "",
+    "fMean": "河的渡口",
+    "cMean": "河的渡口"
+  },
+  {
+    "eName": "Francis",
+    "cName": "法兰西斯",
+    "fName": "法蘭西斯",
+    "eMean": "",
+    "fMean": "自由之人，無拘無束的人",
+    "cMean": "自由之人，无拘无束的人"
+  },
+  {
+    "eName": "Frank",
+    "cName": "法兰克",
+    "fName": "法蘭克",
+    "eMean": "",
+    "fMean": "自由之人",
+    "cMean": "自由之人"
+  },
+  {
+    "eName": "Franklin",
+    "cName": "法兰克林",
+    "fName": "法蘭克林",
+    "eMean": "",
+    "fMean": "自由之人",
+    "cMean": "自由之人"
+  },
+  {
+    "eName": "Gabriel",
+    "cName": "加布力尔",
+    "fName": "加布力爾",
+    "eMean": "",
+    "fMean": "",
+    "cMean": "男僕"
+  },
+  {
+    "eName": "Gale",
+    "cName": "加尔",
+    "fName": "加爾",
+    "eMean": "",
+    "fMean": "唱歌；陌生人",
+    "cMean": "唱歌；陌生人"
+  },
+  {
+    "eName": "Galen",
+    "cName": "盖伦",
+    "fName": "蓋倫",
+    "eMean": "",
+    "fMean": "寧靜",
+    "cMean": "宁静"
+  },
+  {
+    "eName": "Garth",
+    "cName": "葛斯",
+    "fName": "葛斯",
+    "eMean": "",
+    "fMean": "居住在庭園的人",
+    "cMean": "居住在庭园的人"
+  },
+  {
+    "eName": "Gary",
+    "cName": "盖理",
+    "fName": "蓋理",
+    "eMean": "",
+    "fMean": "帶槍矛的人；獵犬",
+    "cMean": "带枪矛的人；猎犬"
+  },
+  {
+    "eName": "Gavin",
+    "cName": "盖文",
+    "fName": "蓋文",
+    "eMean": "",
+    "fMean": "戰爭之鷹，勝利之鷹",
+    "cMean": "战争之鹰，胜利之鹰"
+  },
+  {
+    "eName": "Gene",
+    "cName": "吉恩",
+    "fName": "吉恩",
+    "eMean": "",
+    "fMean": "有高貴血統的",
+    "cMean": "有高贵血统的"
+  },
+  {
+    "eName": "Geoffrey",
+    "cName": "杰佛理",
+    "fName": "傑佛理",
+    "eMean": "",
+    "fMean": "神聖的和平",
+    "cMean": "神圣的和平"
+  },
+  {
+    "eName": "Geoff",
+    "cName": "杰夫",
+    "fName": "傑夫",
+    "eMean": "",
+    "fMean": "神聖的和平",
+    "cMean": "神圣的和平"
+  },
+  {
+    "eName": "George",
+    "cName": "乔治",
+    "fName": "喬治",
+    "eMean": "",
+    "fMean": "農夫",
+    "cMean": "农夫"
+  },
+  {
+    "eName": "Gerald",
+    "cName": "吉罗德",
+    "fName": "吉羅德",
+    "eMean": "",
+    "fMean": "勇敢的戰士",
+    "cMean": "勇敢的战士"
+  },
+  {
+    "eName": "Gerben",
+    "cName": "赫尔本",
+    "fName": "赫爾本",
+    "eMean": "",
+    "fMean": "矛",
+    "cMean": "矛"
+  },
+  {
+    "eName": "Gilbert",
+    "cName": "吉伯特",
+    "fName": "吉伯特",
+    "eMean": "",
+    "fMean": "閃耀的誓言；人質",
+    "cMean": "闪耀的誓言；人质"
+  },
+  {
+    "eName": "Giles",
+    "cName": "贾艾斯",
+    "fName": "賈艾斯",
+    "eMean": "",
+    "fMean": "持盾之人",
+    "cMean": "持盾之人"
+  },
+  {
+    "eName": "Glenn",
+    "cName": "葛兰",
+    "fName": "葛蘭",
+    "eMean": "",
+    "fMean": "狹窄山谷的",
+    "cMean": "狭窄山谷的"
+  },
+  {
+    "eName": "Godfery",
+    "cName": "高德佛里",
+    "fName": "高德佛裏",
+    "eMean": "",
+    "fMean": "和平之神",
+    "cMean": "和平之神"
+  },
+  {
+    "eName": "Goddard",
+    "cName": "哥达",
+    "fName": "哥達",
+    "eMean": "",
+    "fMean": "穩固，不可動搖的定律",
+    "cMean": "稳固，不可动摇的定律"
+  },
+  {
+    "eName": "Gordon",
+    "cName": "戈登",
+    "fName": "戈登",
+    "eMean": "",
+    "fMean": "三角峰的山區；英雄；強壯的人",
+    "cMean": "三角峰的山区；英雄；强壮的人"
+  },
+  {
+    "eName": "Greg",
+    "cName": "葛列格",
+    "fName": "葛列格",
+    "eMean": "",
+    "fMean": "警覺之人",
+    "cMean": "警觉之人"
+  },
+  {
+    "eName": "Gregary",
+    "cName": "葛列格里",
+    "fName": "葛列格裏",
+    "eMean": "",
+    "fMean": "警覺之人",
+    "cMean": "警觉之人"
+  },
+  {
+    "eName": "Griffith",
+    "cName": "葛里菲兹",
+    "fName": "葛裏菲茲",
+    "eMean": "",
+    "fMean": "保護家園有力之人；紅潤的",
+    "cMean": "保护家园有力之人；红润的"
+  },
+  {
+    "eName": "Gordon",
+    "cName": "戈登",
+    "fName": "戈登",
+    "eMean": "",
+    "fMean": "大的山丘",
+    "cMean": "大的山丘"
+  },
+  {
+    "eName": "Grover",
+    "cName": "格罗佛",
+    "fName": "格羅佛",
+    "eMean": "",
+    "fMean": "住在小樹林中的人",
+    "cMean": "住在小树林中的人"
+  },
+  {
+    "eName": "Gustave",
+    "cName": "古斯塔夫",
+    "fName": "古斯塔夫",
+    "eMean": "",
+    "fMean": "戰爭",
+    "cMean": "战争"
+  },
+  {
+    "eName": "Guy",
+    "cName": "盖",
+    "fName": "蓋",
+    "eMean": "",
+    "fMean": "引導者；明智的；木頭；年老的戰士",
+    "cMean": "引导者；明智的；木头；年老的战士"
+  },
+  {
+    "eName": "Hale",
+    "cName": "霍尔",
+    "fName": "霍爾",
+    "eMean": "",
+    "fMean": "英雄般的榮耀",
+    "cMean": "英雄般的荣耀"
+  },
+  {
+    "eName": "Haley",
+    "cName": "哈利",
+    "fName": "哈利",
+    "eMean": "",
+    "fMean": "科學的；有發明天份的",
+    "cMean": "科学的；有发明天份的"
+  },
+  {
+    "eName": "Hamiltion",
+    "cName": "汉米敦",
+    "fName": "漢米敦",
+    "eMean": "",
+    "fMean": "山上的小村；光禿的山丘",
+    "cMean": "山上的小村；光秃的山丘"
+  },
+  {
+    "eName": "Hardy",
+    "cName": "哈帝",
+    "fName": "哈帝",
+    "eMean": "",
+    "fMean": "勇敢，人格高尚之人",
+    "cMean": "勇敢，人格高尚之人"
+  },
+  {
+    "eName": "Harlan",
+    "cName": "哈伦",
+    "fName": "哈倫",
+    "eMean": "",
+    "fMean": "來自寒冷的國度",
+    "cMean": "来自寒冷的国度"
+  },
+  {
+    "eName": "Harley",
+    "cName": "哈利",
+    "fName": "哈利",
+    "eMean": "",
+    "fMean": "到處是野兔的草原或小樹林",
+    "cMean": "到处是野兔的草原或小树林"
+  },
+  {
+    "eName": "Harold",
+    "cName": "哈乐德",
+    "fName": "哈樂德",
+    "eMean": "",
+    "fMean": "領導者；作戰勇猛",
+    "cMean": "领导者；作战勇猛"
+  },
+  {
+    "eName": "Harriet",
+    "cName": "哈里特",
+    "fName": "哈裏特",
+    "eMean": "",
+    "fMean": "戰爭，軍人",
+    "cMean": "战争，军人"
+  },
+  {
+    "eName": "Harry",
+    "cName": "哈利",
+    "fName": "哈利",
+    "eMean": "",
+    "fMean": "戰爭，軍人",
+    "cMean": "战争，军人"
+  },
+  {
+    "eName": "Harvey",
+    "cName": "哈威",
+    "fName": "哈威",
+    "eMean": "",
+    "fMean": "有苦味的；進步的或興隆繁茂的",
+    "cMean": "有苦味的；进步的或兴隆繁茂的"
+  },
+  {
+    "eName": "Harvie",
+    "cName": "哈维",
+    "fName": "哈維",
+    "eMean": "",
+    "fMean": "傑出人物",
+    "cMean": "杰出人物"
+  },
+  {
+    "eName": "Hayden",
+    "cName": "海顿",
+    "fName": "海頓",
+    "eMean": "",
+    "fMean": "來自圍以樹籬的小鎮",
+    "cMean": "来自围以树篱的小镇"
+  },
+  {
+    "eName": "Heather",
+    "cName": "海拾兹",
+    "fName": "海拾茲",
+    "eMean": "",
+    "fMean": "開花的石南",
+    "cMean": "开花的石南"
+  },
+  {
+    "eName": "Henry",
+    "cName": "享利",
+    "fName": "享利",
+    "eMean": "",
+    "fMean": "管理家庭的人；家族統治者",
+    "cMean": "管理家庭的人；家族统治者"
+  },
+  {
+    "eName": "Herbert",
+    "cName": "赫伯特",
+    "fName": "赫伯特",
+    "eMean": "",
+    "fMean": "著名或輝煌的戰士",
+    "cMean": "著名或辉煌的战士"
+  },
+  {
+    "eName": "Herman",
+    "cName": "赫尔曼",
+    "fName": "赫爾曼",
+    "eMean": "",
+    "fMean": "軍人；男子漢",
+    "cMean": "军人；男子汉"
+  },
+  {
+    "eName": "Hilary",
+    "cName": "希拉蕊",
+    "fName": "希拉蕊",
+    "eMean": "",
+    "fMean": "快樂的",
+    "cMean": "快乐的"
+  },
+  {
+    "eName": "Hiram",
+    "cName": "海勒",
+    "fName": "海勒",
+    "eMean": "",
+    "fMean": "身份地位高尚的；尊貴的",
+    "cMean": "身份地位高尚的；尊贵的"
+  },
+  {
+    "eName": "Hobart",
+    "cName": "霍伯特",
+    "fName": "霍伯特",
+    "eMean": "",
+    "fMean": "心中的光亭",
+    "cMean": "心中的光亭"
+  },
+  {
+    "eName": "Hilbert",
+    "cName": "希尔伯特",
+    "fName": "希爾伯特",
+    "eMean": "",
+    "fMean": "聰明的",
+    "cMean": "聪明的"
+  },
+  {
+    "eName": "Homer",
+    "cName": "荷马",
+    "fName": "荷馬",
+    "eMean": "",
+    "fMean": "保證",
+    "cMean": "保证"
+  },
+  {
+    "eName": "Hogan",
+    "cName": "霍根",
+    "fName": "霍根",
+    "eMean": "",
+    "fMean": "永遠年輕的",
+    "cMean": "永远年轻的"
+  },
+  {
+    "eName": "Horace",
+    "cName": "哈瑞斯",
+    "fName": "哈瑞斯",
+    "eMean": "",
+    "fMean": "老師",
+    "cMean": "老师"
+  },
+  {
+    "eName": "Howar",
+    "cName": "好尔德",
+    "fName": "好爾德",
+    "eMean": "",
+    "fMean": "看守者",
+    "cMean": "看守者"
+  },
+  {
+    "eName": "Hubery",
+    "cName": "休伯特",
+    "fName": "休伯特",
+    "eMean": "",
+    "fMean": "人格光明；思想燦爛的",
+    "cMean": "人格光明；思想灿烂的"
+  },
+  {
+    "eName": "Hugh",
+    "cName": "修",
+    "fName": "修",
+    "eMean": "",
+    "fMean": "理性；智力；靈魂",
+    "cMean": "理性；智力；灵魂"
+  },
+  {
+    "eName": "Hugo",
+    "cName": "雨果",
+    "fName": "雨果",
+    "eMean": "",
+    "fMean": "理性；智力；靈魂",
+    "cMean": "理性；智力；灵魂"
+  },
+  {
+    "eName": "Humbert",
+    "cName": "亨伯特",
+    "fName": "亨伯特",
+    "eMean": "",
+    "fMean": "著名的戰士",
+    "cMean": "著名的战士"
+  },
+  {
+    "eName": "Humphrey",
+    "cName": "韩弗理",
+    "fName": "韓弗理",
+    "eMean": "",
+    "fMean": "和平支持者",
+    "cMean": "和平支持者"
+  },
+  {
+    "eName": "Hunter",
+    "cName": "汉特",
+    "fName": "漢特",
+    "eMean": "",
+    "fMean": "以打獵為榮的人",
+    "cMean": "以打猎为荣的人"
+  },
+  {
+    "eName": "Ian",
+    "cName": "伊恩",
+    "fName": "伊恩",
+    "eMean": "",
+    "fMean": "反映榮耀之人",
+    "cMean": "反映荣耀之人"
+  },
+  {
+    "eName": "Ingemar",
+    "cName": "英格马",
+    "fName": "英格馬",
+    "eMean": "",
+    "fMean": "名門的後代",
+    "cMean": "名门的后代"
+  },
+  {
+    "eName": "Ingram",
+    "cName": "英格兰姆",
+    "fName": "英格蘭姆",
+    "eMean": "",
+    "fMean": "指大鳥之子，智能的象徵",
+    "cMean": "指大鸟之子，智能的象徵"
+  },
+  {
+    "eName": "Ignatius",
+    "cName": "伊格内修斯",
+    "fName": "伊格内修斯",
+    "eMean": "",
+    "fMean": "火",
+    "cMean": "火"
+  },
+  {
+    "eName": "Ira",
+    "cName": "艾勒",
+    "fName": "艾勒",
+    "eMean": "",
+    "fMean": "警覺性高的人；未閹割的馬",
+    "cMean": "警觉性高的人；未阉割的马"
+  },
+  {
+    "eName": "Isaac",
+    "cName": "以撒",
+    "fName": "以撒",
+    "eMean": "",
+    "fMean": "笑聲",
+    "cMean": "笑声"
+  },
+  {
+    "eName": "Isidore",
+    "cName": "伊西多",
+    "fName": "伊西多",
+    "eMean": "",
+    "fMean": "女神愛色斯的禮物",
+    "cMean": "女神爱色斯的礼物"
+  },
+  {
+    "eName": "Ivan",
+    "cName": "艾凡",
+    "fName": "艾凡",
+    "eMean": "",
+    "fMean": "仁慈的贈禮",
+    "cMean": "仁慈的赠礼"
+  },
+  {
+    "eName": "Ives",
+    "cName": "艾维斯",
+    "fName": "艾維斯",
+    "eMean": "",
+    "fMean": "指劍術家",
+    "cMean": "指剑术家"
+  },
+  {
+    "eName": "Jack",
+    "cName": "杰克",
+    "fName": "傑克",
+    "eMean": "",
+    "fMean": "仁慈的贈禮",
+    "cMean": "仁慈的赠礼"
+  },
+  {
+    "eName": "Jacob",
+    "cName": "雅各",
+    "fName": "雅各",
+    "eMean": "",
+    "fMean": "取而代之者；跟隨者",
+    "cMean": "取而代之者；跟随者"
+  },
+  {
+    "eName": "James",
+    "cName": "詹姆士",
+    "fName": "詹姆士",
+    "eMean": "",
+    "fMean": "取而代之者",
+    "cMean": "取而代之者"
+  },
+  {
+    "eName": "Jarek",
+    "cName": "雅雷克",
+    "fName": "雅雷克",
+    "eMean": "",
+    "fMean": "堅強的",
+    "cMean": "坚强的"
+  },
+  {
+    "eName": "Jared",
+    "cName": "杰瑞德",
+    "fName": "傑瑞德",
+    "eMean": "",
+    "fMean": "家世，血統，出身",
+    "cMean": "家世，血统，出身"
+  },
+  {
+    "eName": "Jason",
+    "cName": "杰森",
+    "fName": "傑森",
+    "eMean": "",
+    "fMean": "治癒傷口的人；具備豐富知識的人",
+    "cMean": "治癒伤口的人；具备丰富知识的人"
+  },
+  {
+    "eName": "Jay",
+    "cName": "杰",
+    "fName": "傑",
+    "eMean": "",
+    "fMean": "藍鳥的美麗",
+    "cMean": "蓝鸟的美丽"
+  },
+  {
+    "eName": "Jafar",
+    "cName": "加法尔",
+    "fName": "加法爾",
+    "eMean": "",
+    "fMean": "水流",
+    "cMean": "水流"
+  },
+  {
+    "eName": "Jeff",
+    "cName": "杰夫",
+    "fName": "傑夫",
+    "eMean": "",
+    "fMean": "神聖的和平",
+    "cMean": "神圣的和平"
+  },
+  {
+    "eName": "Jeffrey",
+    "cName": "杰佛瑞",
+    "fName": "傑佛瑞",
+    "eMean": "",
+    "fMean": "神聖的和平",
+    "cMean": "神圣的和平"
+  },
+  {
+    "eName": "Jeremy",
+    "cName": "杰勒米",
+    "fName": "傑勒米",
+    "eMean": "",
+    "fMean": "崇高",
+    "cMean": "崇高"
+  },
+  {
+    "eName": "Jerome",
+    "cName": "哲罗姆",
+    "fName": "哲羅姆",
+    "eMean": "",
+    "fMean": "神聖的名字",
+    "cMean": "神圣的名字"
+  },
+  {
+    "eName": "Jerry",
+    "cName": "杰理",
+    "fName": "傑理",
+    "eMean": "",
+    "fMean": "神聖的名字",
+    "cMean": "神圣的名字"
+  },
+  {
+    "eName": "Jesse",
+    "cName": "杰西",
+    "fName": "傑西",
+    "eMean": "",
+    "fMean": "恩賜；安在",
+    "cMean": "恩赐；安在"
+  },
+  {
+    "eName": "Jim",
+    "cName": "吉姆",
+    "fName": "吉姆",
+    "eMean": "",
+    "fMean": "取而代之者",
+    "cMean": "取而代之者"
+  },
+  {
+    "eName": "Jo",
+    "cName": "乔",
+    "fName": "喬",
+    "eMean": "",
+    "fMean": "賜予",
+    "cMean": "赐予"
+  },
+  {
+    "eName": "Joannes",
+    "cName": "琼安",
+    "fName": "瓊安",
+    "eMean": "",
+    "fMean": "幸運之神",
+    "cMean": "幸运之神"
+  },
+  {
+    "eName": "Johan",
+    "cName": "乔安",
+    "fName": "喬安",
+    "eMean": "",
+    "fMean": "幸運之神",
+    "cMean": "幸运之神"
+  },
+  {
+    "eName": "John",
+    "cName": "约翰",
+    "fName": "約翰",
+    "eMean": "",
+    "fMean": "仁慈的賜恩",
+    "cMean": "仁慈的赐恩"
+  },
+  {
+    "eName": "Jonas",
+    "cName": "琼纳斯",
+    "fName": "瓊納斯",
+    "eMean": "",
+    "fMean": "和平鴿",
+    "cMean": "和平鸽"
+  },
+  {
+    "eName": "Jonathan",
+    "cName": "强纳生",
+    "fName": "強納生",
+    "eMean": "",
+    "fMean": "賜予",
+    "cMean": "赐予"
+  },
+  {
+    "eName": "Jordan",
+    "cName": "乔丹",
+    "fName": "喬丹",
+    "eMean": "",
+    "fMean": "下降",
+    "cMean": "下降"
+  },
+  {
+    "eName": "Joseph",
+    "cName": "约瑟夫",
+    "fName": "約瑟夫",
+    "eMean": "",
+    "fMean": "再賜予",
+    "cMean": "再赐予"
+  },
+  {
+    "eName": "Joshua",
+    "cName": "乔休尔",
+    "fName": "喬休爾",
+    "eMean": "",
+    "fMean": "援救",
+    "cMean": "援救"
+  },
+  {
+    "eName": "Joyce",
+    "cName": "乔伊丝",
+    "fName": "喬伊絲",
+    "eMean": "",
+    "fMean": "歡喜的",
+    "cMean": "欢喜的"
+  },
+  {
+    "eName": "Julius",
+    "cName": "朱利尔斯",
+    "fName": "朱利爾斯",
+    "eMean": "",
+    "fMean": "頭髮柔軟的，毛茸茸的",
+    "cMean": "头髮柔软的，毛茸茸的"
+  },
+  {
+    "eName": "Julian",
+    "cName": "朱利安",
+    "fName": "朱利安",
+    "eMean": "",
+    "fMean": "頭髮柔軟的，也代表年青人",
+    "cMean": "头髮柔软的，也代表年青人"
+  },
+  {
+    "eName": "Justin",
+    "cName": "贾斯丁",
+    "fName": "賈斯丁",
+    "eMean": "",
+    "fMean": "誠實的",
+    "cMean": "诚实的"
+  },
+  {
+    "eName": "Kane",
+    "cName": "凯恩",
+    "fName": "凱恩",
+    "eMean": "",
+    "fMean": "戰士",
+    "cMean": "战士"
+  },
+  {
+    "eName": "Keith",
+    "cName": "基斯",
+    "fName": "基斯",
+    "eMean": "",
+    "fMean": "風；樹林",
+    "cMean": "风；树林"
+  },
+  {
+    "eName": "Kelly",
+    "cName": "凯利",
+    "fName": "凱利",
+    "eMean": "",
+    "fMean": "戰士",
+    "cMean": "战士"
+  },
+  {
+    "eName": "Kelsey",
+    "cName": "凯尔赛",
+    "fName": "凱爾賽",
+    "eMean": "",
+    "fMean": "船島",
+    "cMean": "船岛"
+  },
+  {
+    "eName": "Ken",
+    "cName": "肯恩",
+    "fName": "肯恩",
+    "eMean": "",
+    "fMean": "一位英俊的領導者",
+    "cMean": "一位英俊的领导者"
+  },
+  {
+    "eName": "Kennedy",
+    "cName": "甘乃迪",
+    "fName": "甘乃迪",
+    "eMean": "",
+    "fMean": "武士之首，指領導者",
+    "cMean": "武士之首，指领导者"
+  },
+  {
+    "eName": "Kenneth",
+    "cName": "肯尼士",
+    "fName": "肯尼士",
+    "eMean": "",
+    "fMean": "一位英俊的領導者",
+    "cMean": "一位英俊的领导者"
+  },
+  {
+    "eName": "Kent",
+    "cName": "肯特",
+    "fName": "肯特",
+    "eMean": "",
+    "fMean": "英俊的領袖；遼闊的國土",
+    "cMean": "英俊的领袖；辽阔的国土"
+  },
+  {
+    "eName": "Kenya",
+    "cName": "肯尼亚",
+    "fName": "肯尼亞",
+    "eMean": "",
+    "fMean": "清白的",
+    "cMean": "清白的"
+  },
+  {
+    "eName": "Kerr",
+    "cName": "科尔",
+    "fName": "科爾",
+    "eMean": "",
+    "fMean": "指持矛的黑人",
+    "cMean": "指持矛的黑人"
+  },
+  {
+    "eName": "Kerwin",
+    "cName": "科尔温",
+    "fName": "科爾溫",
+    "eMean": "",
+    "fMean": "有一隻柔和的眼睛的人；朋友",
+    "cMean": "有一隻柔和的眼睛的人；朋友"
+  },
+  {
+    "eName": "Kevin",
+    "cName": "凯文",
+    "fName": "凱文",
+    "eMean": "",
+    "fMean": "聖人；很男性化的；出身很好的",
+    "cMean": "圣人；很男性化的；出身很好的"
+  },
+  {
+    "eName": "Killian",
+    "cName": "吉利安",
+    "fName": "吉利安",
+    "eMean": "",
+    "fMean": "戰爭",
+    "cMean": "战争"
+  },
+  {
+    "eName": "Kim",
+    "cName": "金姆",
+    "fName": "金姆",
+    "eMean": "",
+    "fMean": "出生皇家堡壘草地上的人",
+    "cMean": "出生皇家堡垒草地上的人"
+  },
+  {
+    "eName": "King",
+    "cName": "金",
+    "fName": "金",
+    "eMean": "",
+    "fMean": "統治者",
+    "cMean": "统治者"
+  },
+  {
+    "eName": "Kirk",
+    "cName": "科克",
+    "fName": "科克",
+    "eMean": "",
+    "fMean": "住在教堂旁邊的人",
+    "cMean": "住在教堂旁边的人"
+  },
+  {
+    "eName": "Kyle",
+    "cName": "凯尔",
+    "fName": "凱爾",
+    "eMean": "",
+    "fMean": "一狹窄的海峽；英俊瀟灑的",
+    "cMean": "一狭窄的海峡；英俊潇洒的"
+  },
+  {
+    "eName": "Lambert",
+    "cName": "蓝伯特",
+    "fName": "藍伯特",
+    "eMean": "",
+    "fMean": "聰明的治產者；光明",
+    "cMean": "聪明的治产者；光明"
+  },
+  {
+    "eName": "Lance",
+    "cName": "蓝斯",
+    "fName": "藍斯",
+    "eMean": "",
+    "fMean": "土地；等待他人的人",
+    "cMean": "土地；等待他人的人"
+  },
+  {
+    "eName": "Larry",
+    "cName": "劳瑞",
+    "fName": "勞瑞",
+    "eMean": "",
+    "fMean": "月桂樹",
+    "cMean": "月桂树"
+  },
+  {
+    "eName": "Lars",
+    "cName": "拉斯",
+    "fName": "拉斯",
+    "eMean": "",
+    "fMean": "榮譽",
+    "cMean": "荣誉"
+  },
+  {
+    "eName": "Lawrence",
+    "cName": "劳伦斯",
+    "fName": "勞倫斯",
+    "eMean": "",
+    "fMean": "月桂樹",
+    "cMean": "月桂树"
+  },
+  {
+    "eName": "Leif",
+    "cName": "列夫",
+    "fName": "列夫",
+    "eMean": "",
+    "fMean": "大眾情人",
+    "cMean": "大众情人"
+  },
+  {
+    "eName": "Lemoine",
+    "cName": "勒穆瓦斯",
+    "fName": "勒穆瓦斯",
+    "eMean": "",
+    "fMean": "修道士",
+    "cMean": "修道士"
+  },
+  {
+    "eName": "Len",
+    "cName": "伦恩",
+    "fName": "倫恩",
+    "eMean": "",
+    "fMean": "強壯的獅",
+    "cMean": "强壮的狮"
+  },
+  {
+    "eName": "Lennon",
+    "cName": "蓝侬",
+    "fName": "藍儂",
+    "eMean": "",
+    "fMean": "戴帽子穿鬥蓬很瘦的人",
+    "cMean": "戴帽子穿斗蓬很瘦的人"
+  },
+  {
+    "eName": "Leo",
+    "cName": "利奥",
+    "fName": "利奧",
+    "eMean": "",
+    "fMean": "獅；勇士",
+    "cMean": "狮；勇士"
+  },
+  {
+    "eName": "Leonard",
+    "cName": "伦纳德",
+    "fName": "倫納德",
+    "eMean": "",
+    "fMean": "強壯如獅",
+    "cMean": "强壮如狮"
+  },
+  {
+    "eName": "Leopold",
+    "cName": "利奥波德",
+    "fName": "利奧波德",
+    "eMean": "",
+    "fMean": "有愛國心的",
+    "cMean": "有爱国心的"
+  },
+  {
+    "eName": "Leroy",
+    "cName": "勒罗伊",
+    "fName": "勒羅伊",
+    "eMean": "",
+    "fMean": "國王",
+    "cMean": "国王"
+  },
+  {
+    "eName": "Les",
+    "cName": "勒斯",
+    "fName": "勒斯",
+    "eMean": "",
+    "fMean": "來自古老的堡壘",
+    "cMean": "来自古老的堡垒"
+  },
+  {
+    "eName": "Lester",
+    "cName": "里斯特",
+    "fName": "裏斯特",
+    "eMean": "",
+    "fMean": "營地；顯赫之人",
+    "cMean": "营地；显赫之人"
+  },
+  {
+    "eName": "Levi",
+    "cName": "李维",
+    "fName": "李維",
+    "eMean": "",
+    "fMean": "正聯合在一起",
+    "cMean": "正联合在一起"
+  },
+  {
+    "eName": "Lewis",
+    "cName": "路易士",
+    "fName": "路易士",
+    "eMean": "",
+    "fMean": "在戰場上很有名氣",
+    "cMean": "在战场上很有名气"
+  },
+  {
+    "eName": "Liam",
+    "cName": "连恩",
+    "fName": "連恩",
+    "eMean": "",
+    "fMean": "鋼盔",
+    "cMean": "钢盔"
+  },
+  {
+    "eName": "Lionel",
+    "cName": "赖昂内尔",
+    "fName": "賴昂內爾",
+    "eMean": "",
+    "fMean": "像獅子般的",
+    "cMean": "像狮子般的"
+  },
+  {
+    "eName": "Llywelyn",
+    "cName": "卢埃林",
+    "fName": "盧埃林",
+    "eMean": "",
+    "fMean": "聰明的",
+    "cMean": "聪明的"
+  },
+  {
+    "eName": "Lou",
+    "cName": "路",
+    "fName": "路",
+    "eMean": "",
+    "fMean": "在戰場上很有名氣",
+    "cMean": "在战场上很有名气"
+  },
+  {
+    "eName": "Louis",
+    "cName": "路易士",
+    "fName": "路易士",
+    "eMean": "",
+    "fMean": "在戰場上很有名氣",
+    "cMean": "在战场上很有名气"
+  },
+  {
+    "eName": "Lucien",
+    "cName": "陆斯恩",
+    "fName": "陸斯恩",
+    "eMean": "",
+    "fMean": "光亮，真理",
+    "cMean": "光亮，真理"
+  },
+  {
+    "eName": "Luther",
+    "cName": "路德",
+    "fName": "路德",
+    "eMean": "",
+    "fMean": "傑出的戰士",
+    "cMean": "杰出的战士"
+  },
+  {
+    "eName": "Lyle",
+    "cName": "赖尔",
+    "fName": "賴爾",
+    "eMean": "",
+    "fMean": "島上之民",
+    "cMean": "岛上之民"
+  },
+  {
+    "eName": "Lyndon",
+    "cName": "林顿",
+    "fName": "林頓",
+    "eMean": "",
+    "fMean": "住在有菩提樹的地方",
+    "cMean": "住在有菩提树的地方"
+  },
+  {
+    "eName": "Lynn",
+    "cName": "林恩",
+    "fName": "林恩",
+    "eMean": "",
+    "fMean": "傍湖而居者",
+    "cMean": "傍湖而居者"
+  },
+  {
+    "eName": "Magee",
+    "cName": "麦基",
+    "fName": "麥基",
+    "eMean": "",
+    "fMean": "易發怒的人",
+    "cMean": "易发怒的人"
+  },
+  {
+    "eName": "Malcolm",
+    "cName": "麦尔肯",
+    "fName": "麥爾肯",
+    "eMean": "",
+    "fMean": "指傳道者",
+    "cMean": "指传道者"
+  },
+  {
+    "eName": "Mandel",
+    "cName": "曼德尔",
+    "fName": "曼德爾",
+    "eMean": "",
+    "fMean": "指有杏仁眼的人",
+    "cMean": "指有杏仁眼的人"
+  },
+  {
+    "eName": "Manfred",
+    "cName": "曼夫瑞德",
+    "fName": "曼夫瑞德",
+    "eMean": "",
+    "fMean": "和平",
+    "cMean": "和平"
+  },
+  {
+    "eName": "Marcus",
+    "cName": "马卡斯",
+    "fName": "馬卡斯",
+    "eMean": "",
+    "fMean": "指有侵略性的人",
+    "cMean": "指有侵略性的人"
+  },
+  {
+    "eName": "Marico",
+    "cName": "马里奥",
+    "fName": "馬里奧",
+    "eMean": "",
+    "fMean": "好戰的人；苦戰",
+    "cMean": "好战的人；苦战"
+  },
+  {
+    "eName": "Marius",
+    "cName": "盖乌斯",
+    "fName": "蓋烏斯",
+    "eMean": "",
+    "fMean": "戰神",
+    "cMean": "战神"
+  },
+  {
+    "eName": "Mark",
+    "cName": "马克",
+    "fName": "馬克",
+    "eMean": "",
+    "fMean": "指有侵略性的人",
+    "cMean": "指有侵略性的人"
+  },
+  {
+    "eName": "Marlon",
+    "cName": "马伦",
+    "fName": "馬倫",
+    "eMean": "",
+    "fMean": "指像小鷹或獵鷹的人",
+    "cMean": "指像小鹰或猎鹰的人"
+  },
+  {
+    "eName": "Marsh",
+    "cName": "玛希",
+    "fName": "瑪希",
+    "eMean": "",
+    "fMean": "來自草木叢生的地區",
+    "cMean": "来自草木丛生的地区"
+  },
+  {
+    "eName": "Marshall",
+    "cName": "马歇尔",
+    "fName": "馬歇爾",
+    "eMean": "",
+    "fMean": "看守馬的人，君王的跟隨者",
+    "cMean": "看守马的人，君王的跟随者"
+  },
+  {
+    "eName": "Martin",
+    "cName": "马丁",
+    "fName": "馬丁",
+    "eMean": "",
+    "fMean": "好戰的，尚武的",
+    "cMean": "好战的，尚武的"
+  },
+  {
+    "eName": "Marvin",
+    "cName": "马文",
+    "fName": "馬文",
+    "eMean": "",
+    "fMean": "朋友",
+    "cMean": "朋友"
+  },
+  {
+    "eName": "Matt",
+    "cName": "马特",
+    "fName": "馬特",
+    "eMean": "",
+    "fMean": "贈禮",
+    "cMean": "赠礼"
+  },
+  {
+    "eName": "Matthew",
+    "cName": "马休",
+    "fName": "馬休",
+    "eMean": "",
+    "fMean": "贈禮",
+    "cMean": "赠礼"
+  },
+  {
+    "eName": "Maurice",
+    "cName": "摩里斯",
+    "fName": "摩裏斯",
+    "eMean": "",
+    "fMean": "黑皮膚的；摩爾人的",
+    "cMean": "黑皮肤的；摩尔人的"
+  },
+  {
+    "eName": "Mauro",
+    "cName": "莫罗",
+    "fName": "莫羅",
+    "eMean": "",
+    "fMean": "走過黑暗",
+    "cMean": "走过黑暗"
+  },
+  {
+    "eName": "Max",
+    "cName": "马克斯",
+    "fName": "馬克斯",
+    "eMean": "",
+    "fMean": "最偉大的",
+    "cMean": "最伟大的"
+  },
+  {
+    "eName": "Maxwell",
+    "cName": "麦斯威尔",
+    "fName": "麥斯威爾",
+    "eMean": "",
+    "fMean": "深具影響力又很值得尊敬之人",
+    "cMean": "深具影响力又很值得尊敬之人"
+  },
+  {
+    "eName": "Maximilian",
+    "cName": "马克西米兰",
+    "fName": "馬克西米蘭",
+    "eMean": "",
+    "fMean": "最偉大的",
+    "cMean": "最伟大的"
+  },
+  {
+    "eName": "Meredith",
+    "cName": "马勒第兹",
+    "fName": "馬勒第茲",
+    "eMean": "",
+    "fMean": "大海的保護者",
+    "cMean": "大海的保护者"
+  },
+  {
+    "eName": "Merle",
+    "cName": "莫尔",
+    "fName": "莫爾",
+    "eMean": "",
+    "fMean": "一隻畫眉鳥；法國人用這個名字去稱呼那些愛唱歌或愛吹哨的人",
+    "cMean": "一隻画眉鸟；法国人用这个名字去称呼那些爱唱歌或爱吹哨的人"
+  },
+  {
+    "eName": "Merlin",
+    "cName": "莫林",
+    "fName": "莫林",
+    "eMean": "",
+    "fMean": "海邊的堡壘或海邊的小山丘",
+    "cMean": "海边的堡垒或海边的小山丘"
+  },
+  {
+    "eName": "Michael",
+    "cName": "麦克",
+    "fName": "麥克",
+    "eMean": "",
+    "fMean": "伟大",
+    "cMean": "伟大"
+  },
+  {
+    "eName": "Michell",
+    "cName": "米契尔",
+    "fName": "米契爾",
+    "eMean": "",
+    "fMean": "猶如勞耀和高貴",
+    "cMean": "犹如劳耀和高贵"
+  },
+  {
+    "eName": "Mick",
+    "cName": "密克",
+    "fName": "密克",
+    "eMean": "",
+    "fMean": "伟大",
+    "cMean": "伟大"
+  },
+  {
+    "eName": "Mike",
+    "cName": "麦克",
+    "fName": "麥克",
+    "eMean": "",
+    "fMean": "伟大",
+    "cMean": "伟大"
+  },
+  {
+    "eName": "Miles",
+    "cName": "麦尔斯",
+    "fName": "麥爾斯",
+    "eMean": "",
+    "fMean": "戰士；磨石；仁慈的",
+    "cMean": "战士；磨石；仁慈的"
+  },
+  {
+    "eName": "Milan",
+    "cName": "米兰",
+    "fName": "米蘭",
+    "eMean": "",
+    "fMean": "親切的",
+    "cMean": "亲切的"
+  },
+  {
+    "eName": "Milo",
+    "cName": "米路",
+    "fName": "米路",
+    "eMean": "",
+    "fMean": "撫養鎮民的人；戰士",
+    "cMean": "抚养镇民的人；战士"
+  },
+  {
+    "eName": "Monroe",
+    "cName": "门罗",
+    "fName": "門羅",
+    "eMean": "",
+    "fMean": "紅沼澤",
+    "cMean": "红沼泽"
+  },
+  {
+    "eName": "Montague",
+    "cName": "曼特裘",
+    "fName": "曼特裘",
+    "eMean": "",
+    "fMean": "峭急之山脈的",
+    "cMean": "峭急之山脉的"
+  },
+  {
+    "eName": "Monty",
+    "cName": "蒙提",
+    "fName": "蒙提",
+    "eMean": "",
+    "fMean": "尖的山",
+    "cMean": "尖的山"
+  },
+  {
+    "eName": "Moore",
+    "cName": "莫尔",
+    "fName": "莫爾",
+    "eMean": "",
+    "fMean": "黝黑英俊的外表",
+    "cMean": "黝黑英俊的外表"
+  },
+  {
+    "eName": "Morgan",
+    "cName": "摩尔根",
+    "fName": "摩爾根",
+    "eMean": "",
+    "fMean": "指住在海邊的人",
+    "cMean": "指住在海边的人"
+  },
+  {
+    "eName": "Morton",
+    "cName": "摩顿",
+    "fName": "摩頓",
+    "eMean": "",
+    "fMean": "來自曠野之村落",
+    "cMean": "来自旷野之村落"
+  },
+  {
+    "eName": "Mortimer",
+    "cName": "摩帝马",
+    "fName": "摩帝馬",
+    "eMean": "",
+    "fMean": "傍著靜寂的湖泊居住的人",
+    "cMean": "傍著静寂的湖泊居住的人"
+  },
+  {
+    "eName": "Morton",
+    "cName": "摩顿",
+    "fName": "摩頓",
+    "eMean": "",
+    "fMean": "來自曠野之村落",
+    "cMean": "来自旷野之村落"
+  },
+  {
+    "eName": "Moses",
+    "cName": "摩西",
+    "fName": "摩西",
+    "eMean": "",
+    "fMean": "從海中救人的人；小孩",
+    "cMean": "从海中救人的人；小孩"
+  },
+  {
+    "eName": "Murray",
+    "cName": "莫雷",
+    "fName": "莫雷",
+    "eMean": "",
+    "fMean": "水手",
+    "cMean": "水手"
+  },
+  {
+    "eName": "Murphy",
+    "cName": "摩菲",
+    "fName": "摩菲",
+    "eMean": "",
+    "fMean": "指捍衛海強的人",
+    "cMean": "指捍卫海强的人"
+  },
+  {
+    "eName": "Myron",
+    "cName": "麦伦",
+    "fName": "麥倫",
+    "eMean": "",
+    "fMean": "芳香的；甜的，芳香的",
+    "cMean": "芳香的；甜的，芳香的"
+  },
+  {
+    "eName": "NAT",
+    "cName": "纳特",
+    "fName": "納特",
+    "eMean": "",
+    "fMean": "禮物",
+    "cMean": "礼物"
+  },
+  {
+    "eName": "Nathan",
+    "cName": "奈登",
+    "fName": "奈登",
+    "eMean": "",
+    "fMean": "贈予者",
+    "cMean": "赠予者"
+  },
+  {
+    "eName": "Nathaniel",
+    "cName": "奈宝尼尔",
+    "fName": "奈寶尼爾",
+    "eMean": "",
+    "fMean": "贈禮",
+    "cMean": "赠礼"
+  },
+  {
+    "eName": "Neil",
+    "cName": "尼尔",
+    "fName": "尼爾",
+    "eMean": "",
+    "fMean": "勇敢的人；領袖；奪得錦標者，冠軍",
+    "cMean": "勇敢的人；领袖；夺得锦标者，冠军"
+  },
+  {
+    "eName": "Nelson",
+    "cName": "尼尔森",
+    "fName": "尼爾森",
+    "eMean": "",
+    "fMean": "兒子",
+    "cMean": "儿子"
+  },
+  {
+    "eName": "Nestor",
+    "cName": "奈斯特",
+    "fName": "奈斯特",
+    "eMean": "",
+    "fMean": "歸國",
+    "cMean": "归国"
+  },
+  {
+    "eName": "Newman",
+    "cName": "纽曼",
+    "fName": "紐曼",
+    "eMean": "",
+    "fMean": "受歡迎的異鄉人",
+    "cMean": "受欢迎的异乡人"
+  },
+  {
+    "eName": "Nicholas",
+    "cName": "尼克勒斯",
+    "fName": "尼克勒斯",
+    "eMean": "",
+    "fMean": "勝利者",
+    "cMean": "胜利者"
+  },
+  {
+    "eName": "Nick",
+    "cName": "尼克",
+    "fName": "尼克",
+    "eMean": "",
+    "fMean": "勝利者",
+    "cMean": "胜利者"
+  },
+  {
+    "eName": "Nicky",
+    "cName": "尼基",
+    "fName": "尼基",
+    "eMean": "",
+    "fMean": "勝利者",
+    "cMean": "胜利者"
+  },
+  {
+    "eName": "Nigel",
+    "cName": "奈哲尔",
+    "fName": "奈哲爾",
+    "eMean": "",
+    "fMean": "黑頭發的人",
+    "cMean": "黑头发的人"
+  },
+  {
+    "eName": "Noah",
+    "cName": "诺亚",
+    "fName": "諾亞",
+    "eMean": "",
+    "fMean": "鎮靜的，靜止的，或平安的",
+    "cMean": "镇静的，静止的，或平安的"
+  },
+  {
+    "eName": "Noel",
+    "cName": "诺尔",
+    "fName": "諾爾",
+    "eMean": "",
+    "fMean": "生日；耶誕節",
+    "cMean": "生日；耶诞节"
+  },
+  {
+    "eName": "Norman",
+    "cName": "诺曼",
+    "fName": "諾曼",
+    "eMean": "",
+    "fMean": "北歐人，斯堪的那維亞人",
+    "cMean": "北欧人，斯堪的那维亚人"
+  },
+  {
+    "eName": "Norton",
+    "cName": "诺顿",
+    "fName": "諾頓",
+    "eMean": "",
+    "fMean": "來自南方村落的人",
+    "cMean": "来自南方村落的人"
+  },
+  {
+    "eName": "Odgen",
+    "cName": "欧格登",
+    "fName": "歐格登",
+    "eMean": "",
+    "fMean": "來自像樹流域",
+    "cMean": "来自像树流域"
+  },
+  {
+    "eName": "Oliver",
+    "cName": "奥利佛",
+    "fName": "奧利佛",
+    "eMean": "",
+    "fMean": "平安的人",
+    "cMean": "平安的人"
+  },
+  {
+    "eName": "Ollie",
+    "cName": "欧里",
+    "fName": "歐里",
+    "eMean": "",
+    "fMean": "橄欖樹",
+    "cMean": "橄榄树"
+  },
+  {
+    "eName": "Omar",
+    "cName": "奥玛",
+    "fName": "奧瑪",
+    "eMean": "",
+    "fMean": "長子，受到先知的教誨",
+    "cMean": "长子，受到先知的教诲"
+  },
+  {
+    "eName": "Oren",
+    "cName": "奥伦",
+    "fName": "奧倫",
+    "eMean": "",
+    "fMean": "樹",
+    "cMean": "树"
+  },
+  {
+    "eName": "Orville",
+    "cName": "奥利尔",
+    "fName": "奧利爾",
+    "eMean": "",
+    "fMean": "來自黃金城",
+    "cMean": "来自黄金城"
+  },
+  {
+    "eName": "Osborn",
+    "cName": "奥斯本",
+    "fName": "奧斯本",
+    "eMean": "",
+    "fMean": "神聖的戰士，受天賜福的人",
+    "cMean": "神圣的战士，受天赐福的人"
+  },
+  {
+    "eName": "Oscar",
+    "cName": "奥斯卡",
+    "fName": "奧斯卡",
+    "eMean": "",
+    "fMean": "神聖之矛",
+    "cMean": "神圣之矛"
+  },
+  {
+    "eName": "Osmond",
+    "cName": "奥斯蒙",
+    "fName": "奧斯蒙",
+    "eMean": "",
+    "fMean": "受到神聖的祝福，保護",
+    "cMean": "受到神圣的祝福，保护"
+  },
+  {
+    "eName": "Oswald",
+    "cName": "奥斯维得",
+    "fName": "奧斯維得",
+    "eMean": "",
+    "fMean": "神聖而有力的",
+    "cMean": "神圣而有力的"
+  },
+  {
+    "eName": "Oswin",
+    "cName": "奥斯维",
+    "fName": "奧斯維",
+    "eMean": "",
+    "fMean": "朋友",
+    "cMean": "朋友"
+  },
+  {
+    "eName": "Otis",
+    "cName": "奥狄斯",
+    "fName": "奧狄斯",
+    "eMean": "",
+    "fMean": "聽覺敏銳",
+    "cMean": "听觉敏锐"
+  },
+  {
+    "eName": "Otto",
+    "cName": "奥特",
+    "fName": "奧特",
+    "eMean": "",
+    "fMean": "富有的",
+    "cMean": "富有的"
+  },
+  {
+    "eName": "Owen",
+    "cName": "欧恩",
+    "fName": "歐恩",
+    "eMean": "",
+    "fMean": "出身高貴，年輕的戰士",
+    "cMean": "出身高贵，年轻的战士"
+  },
+  {
+    "eName": "Page",
+    "cName": "裴吉",
+    "fName": "裴吉",
+    "eMean": "",
+    "fMean": "孩子",
+    "cMean": "孩子"
+  },
+  {
+    "eName": "Parker",
+    "cName": "派克",
+    "fName": "派克",
+    "eMean": "",
+    "fMean": "看守公園的人",
+    "cMean": "看守公园的人"
+  },
+  {
+    "eName": "Paddy",
+    "cName": "培迪",
+    "fName": "培迪",
+    "eMean": "",
+    "fMean": "出身高貴的；貴族",
+    "cMean": "出身高贵的；贵族"
+  },
+  {
+    "eName": "Patrick",
+    "cName": "派翠克",
+    "fName": "派翠克",
+    "eMean": "",
+    "fMean": "出身高貴的；貴族",
+    "cMean": "出身高贵的；贵族"
+  },
+  {
+    "eName": "Patsy",
+    "cName": "派特西",
+    "fName": "派特西",
+    "eMean": "",
+    "fMean": "貴族",
+    "cMean": "贵族"
+  },
+  {
+    "eName": "Paul",
+    "cName": "保罗",
+    "fName": "保羅",
+    "eMean": "",
+    "fMean": "謙遜的",
+    "cMean": "谦逊的"
+  },
+  {
+    "eName": "Payne",
+    "cName": "派恩",
+    "fName": "派恩",
+    "eMean": "",
+    "fMean": "來自鄉村的人",
+    "cMean": "来自乡村的人"
+  },
+  {
+    "eName": "Percival",
+    "cName": "珀西瓦尔",
+    "fName": "珀西瓦爾",
+    "eMean": "",
+    "fMean": "穿過山谷，",
+    "cMean": "穿过山谷，"
+  },
+  {
+    "eName": "Perry",
+    "cName": "斐瑞",
+    "fName": "斐瑞",
+    "eMean": "",
+    "fMean": "梨樹",
+    "cMean": "梨树"
+  },
+  {
+    "eName": "Pete",
+    "cName": "皮特",
+    "fName": "皮特",
+    "eMean": "",
+    "fMean": "岩石，石頭",
+    "cMean": "岩石，石头"
+  },
+  {
+    "eName": "Peter",
+    "cName": "彼得",
+    "fName": "彼得",
+    "eMean": "",
+    "fMean": "岩石，石頭",
+    "cMean": "岩石，石头"
+  },
+  {
+    "eName": "Phil",
+    "cName": "菲尔",
+    "fName": "菲爾",
+    "eMean": "",
+    "fMean": "愛馬者",
+    "cMean": "爱马者"
+  },
+  {
+    "eName": "Philip",
+    "cName": "菲力浦",
+    "fName": "菲力浦",
+    "eMean": "",
+    "fMean": "戰士；好戰的或尚武的；愛馬者",
+    "cMean": "战士；好战的或尚武的；爱马者"
+  },
+  {
+    "eName": "Plato",
+    "cName": "柏拉图",
+    "fName": "柏拉圖",
+    "eMean": "",
+    "fMean": "寬廣的",
+    "cMean": "宽广的"
+  },
+  {
+    "eName": "Porter",
+    "cName": "波特",
+    "fName": "波特",
+    "eMean": "",
+    "fMean": "看門人或挑夫",
+    "cMean": "看门人或挑夫"
+  },
+  {
+    "eName": "Prescott",
+    "cName": "普莱斯考特",
+    "fName": "普萊斯考特",
+    "eMean": "",
+    "fMean": "牧師的小屋",
+    "cMean": "牧师的小屋"
+  },
+  {
+    "eName": "Primo",
+    "cName": "普利莫",
+    "fName": "普利莫",
+    "eMean": "",
+    "fMean": "長子",
+    "cMean": "长子"
+  },
+  {
+    "eName": "Quentin",
+    "cName": "昆特",
+    "fName": "昆特",
+    "eMean": "",
+    "fMean": "第五，第五天",
+    "cMean": "第五，第五天"
+  },
+  {
+    "eName": "Quennel",
+    "cName": "昆尼尔",
+    "fName": "昆尼爾",
+    "eMean": "",
+    "fMean": "獨立的橡樹區",
+    "cMean": "独立的橡树区"
+  },
+  {
+    "eName": "Quincy",
+    "cName": "昆西",
+    "fName": "昆西",
+    "eMean": "",
+    "fMean": "第五",
+    "cMean": "第五"
+  },
+  {
+    "eName": "Quinn",
+    "cName": "昆",
+    "fName": "昆",
+    "eMean": "",
+    "fMean": "第五",
+    "cMean": "第五"
+  },
+  {
+    "eName": "Quintion",
+    "cName": "昆顿",
+    "fName": "昆頓",
+    "eMean": "",
+    "fMean": "第五個，第五個子孫",
+    "cMean": "第五个，第五个子孙"
+  },
+  {
+    "eName": "Rachel",
+    "cName": "雷契尔",
+    "fName": "雷契爾",
+    "eMean": "",
+    "fMean": "母羊",
+    "cMean": "母羊"
+  },
+  {
+    "eName": "Radomil",
+    "cName": "拉多米尔",
+    "fName": "拉多米爾",
+    "eMean": "",
+    "fMean": "仁慈的",
+    "cMean": "仁慈的"
+  },
+  {
+    "eName": "Ralap",
+    "cName": "雷尔夫",
+    "fName": "雷爾夫",
+    "eMean": "",
+    "fMean": "狼的忠告或狼的智慧，顧問",
+    "cMean": "狼的忠告或狼的智慧，顾问"
+  },
+  {
+    "eName": "Randolph",
+    "cName": "蓝道夫",
+    "fName": "藍道夫",
+    "eMean": "",
+    "fMean": "狼的忠告或狼的智能",
+    "cMean": "狼的忠告或狼的智能"
+  },
+  {
+    "eName": "Ray",
+    "cName": "雷伊",
+    "fName": "雷伊",
+    "eMean": "",
+    "fMean": "明智的",
+    "cMean": "明智的"
+  },
+  {
+    "eName": "Raymond",
+    "cName": "雷蒙德",
+    "fName": "雷蒙德",
+    "eMean": "",
+    "fMean": "強而有力的保護者或顧問，保護者",
+    "cMean": "强而有力的保护者或顾问，保护者"
+  },
+  {
+    "eName": "Rein",
+    "cName": "雷因",
+    "fName": "雷因",
+    "eMean": "",
+    "fMean": "勸告",
+    "cMean": "劝告"
+  },
+  {
+    "eName": "Reg",
+    "cName": "雷哲",
+    "fName": "雷哲",
+    "eMean": "",
+    "fMean": "帝王的；國王",
+    "cMean": "帝王的；国王"
+  },
+  {
+    "eName": "Regan",
+    "cName": "雷根",
+    "fName": "雷根",
+    "eMean": "",
+    "fMean": "帝王的；國王",
+    "cMean": "帝王的；国王"
+  },
+  {
+    "eName": "Reginald",
+    "cName": "雷吉诺德",
+    "fName": "雷吉諾德",
+    "eMean": "",
+    "fMean": "強而有力的領導者",
+    "cMean": "强而有力的领导者"
+  },
+  {
+    "eName": "Reuben",
+    "cName": "鲁宾",
+    "fName": "魯賓",
+    "eMean": "",
+    "fMean": "一個兒子！新生者",
+    "cMean": "一个儿子！新生者"
+  },
+  {
+    "eName": "Reynold",
+    "cName": "雷诺兹",
+    "fName": "雷諾茲",
+    "eMean": "",
+    "fMean": "力量",
+    "cMean": "力量"
+  },
+  {
+    "eName": "Rex",
+    "cName": "雷克斯",
+    "fName": "雷克斯",
+    "eMean": "",
+    "fMean": "國王",
+    "cMean": "国王"
+  },
+  {
+    "eName": "Richard",
+    "cName": "理查",
+    "fName": "理查",
+    "eMean": "",
+    "fMean": "勇猛的，大膽的",
+    "cMean": "勇猛的，大胆的"
+  },
+  {
+    "eName": "Robert",
+    "cName": "罗伯特",
+    "fName": "羅伯特",
+    "eMean": "",
+    "fMean": "輝煌的名聲",
+    "cMean": "辉煌的名声"
+  },
+  {
+    "eName": "Robin",
+    "cName": "罗宾",
+    "fName": "羅賓",
+    "eMean": "",
+    "fMean": "輝煌的名聲，知更鳥",
+    "cMean": "辉煌的名声，知更鸟"
+  },
+  {
+    "eName": "Rock",
+    "cName": "洛克",
+    "fName": "洛克",
+    "eMean": "",
+    "fMean": "岩石，非常強壯之人",
+    "cMean": "岩石，非常强壮之人"
+  },
+  {
+    "eName": "Rod",
+    "cName": "罗德",
+    "fName": "羅德",
+    "eMean": "",
+    "fMean": "公路服務者；有名氣的",
+    "cMean": "公路服务者；有名气的"
+  },
+  {
+    "eName": "Roderick",
+    "cName": "罗得里克",
+    "fName": "羅得裏克",
+    "eMean": "",
+    "fMean": "很有名氣；很出名的領導者",
+    "cMean": "很有名气；很出名的领导者"
+  },
+  {
+    "eName": "Rodney",
+    "cName": "罗德尼",
+    "fName": "羅德尼",
+    "eMean": "",
+    "fMean": "公路服務者；有名氣的，僕人",
+    "cMean": "公路服务者；有名气的，僕人"
+  },
+  {
+    "eName": "Ron",
+    "cName": "罗恩",
+    "fName": "羅恩",
+    "eMean": "",
+    "fMean": "強而有權勢的領導者",
+    "cMean": "强而有权势的领导者"
+  },
+  {
+    "eName": "Ronald",
+    "cName": "罗奈尔得",
+    "fName": "羅奈爾得",
+    "eMean": "",
+    "fMean": "強而有權勢的領導者",
+    "cMean": "强而有权势的领导者"
+  },
+  {
+    "eName": "Rory",
+    "cName": "罗里",
+    "fName": "羅裏",
+    "eMean": "",
+    "fMean": "紅潤，健康的人",
+    "cMean": "红润，健康的人"
+  },
+  {
+    "eName": "Roy",
+    "cName": "罗伊",
+    "fName": "羅伊",
+    "eMean": "",
+    "fMean": "國王",
+    "cMean": "国王"
+  },
+  {
+    "eName": "Royal",
+    "cName": "罗尤",
+    "fName": "羅尤",
+    "eMean": "",
+    "fMean": "皇室",
+    "cMean": "皇室"
+  },
+  {
+    "eName": "Rudolf",
+    "cName": "鲁道夫",
+    "fName": "魯道夫",
+    "eMean": "",
+    "fMean": "狼",
+    "cMean": "狼"
+  },
+  {
+    "eName": "Rupert",
+    "cName": "鲁伯特",
+    "fName": "魯伯特",
+    "eMean": "",
+    "fMean": "輝煌的名聲",
+    "cMean": "辉煌的名声"
+  },
+  {
+    "eName": "Ryan",
+    "cName": "莱安",
+    "fName": "萊安",
+    "eMean": "",
+    "fMean": "很有潛力的國王",
+    "cMean": "很有潜力的国王"
+  },
+  {
+    "eName": "Sam",
+    "cName": "山姆",
+    "fName": "山姆",
+    "eMean": "",
+    "fMean": "以父之名",
+    "cMean": "以父之名"
+  },
+  {
+    "eName": "Samuel",
+    "cName": "撒姆尔",
+    "fName": "撒姆爾",
+    "eMean": "",
+    "fMean": "以父之名",
+    "cMean": "以父之名"
+  },
+  {
+    "eName": "Sampson",
+    "cName": "辛普森",
+    "fName": "辛普森",
+    "eMean": "",
+    "fMean": "高的智能和力量，太陽的",
+    "cMean": "高的智能和力量，太阳的"
+  },
+  {
+    "eName": "Sandy",
+    "cName": "山迪",
+    "fName": "山迪",
+    "eMean": "",
+    "fMean": "人類的防衛者",
+    "cMean": "人类的防卫者"
+  },
+  {
+    "eName": "Santiago",
+    "cName": "圣地牙哥",
+    "fName": "聖地牙哥",
+    "eMean": "",
+    "fMean": "聖徒",
+    "cMean": "圣徒"
+  },
+  {
+    "eName": "Saxon",
+    "cName": "撒克逊",
+    "fName": "撒克遜",
+    "eMean": "",
+    "fMean": "征服他人的持劍者",
+    "cMean": "征服他人的持剑者"
+  },
+  {
+    "eName": "Scott",
+    "cName": "史考特",
+    "fName": "史考特",
+    "eMean": "",
+    "fMean": "蘇格蘭人，愛爾蘭人",
+    "cMean": "苏格兰人，爱尔兰人"
+  },
+  {
+    "eName": "Sean",
+    "cName": "肖恩",
+    "fName": "肖恩",
+    "eMean": "",
+    "fMean": "仁慈的贈禮",
+    "cMean": "仁慈的赠礼"
+  },
+  {
+    "eName": "Sebastian",
+    "cName": "夕巴斯汀",
+    "fName": "夕巴斯汀",
+    "eMean": "",
+    "fMean": "受尊敬的，莊嚴的",
+    "cMean": "受尊敬的，庄严的"
+  },
+  {
+    "eName": "Sid",
+    "cName": "锡德",
+    "fName": "錫德",
+    "eMean": "",
+    "fMean": "來自菲尼基Sidon城",
+    "cMean": "来自菲尼基Sidon城"
+  },
+  {
+    "eName": "Sidney",
+    "cName": "锡得尼",
+    "fName": "錫得尼",
+    "eMean": "",
+    "fMean": "來自菲尼基Sidon城",
+    "cMean": "来自菲尼基Sidon城"
+  },
+  {
+    "eName": "Simon",
+    "cName": "赛门",
+    "fName": "賽門",
+    "eMean": "",
+    "fMean": "聆德，扁鼻子的",
+    "cMean": "聆德，扁鼻子的"
+  },
+  {
+    "eName": "Silvester",
+    "cName": "席尔维斯特",
+    "fName": "席爾維斯特",
+    "eMean": "",
+    "fMean": "來自森林",
+    "cMean": "来自森林"
+  },
+  {
+    "eName": "Solomon",
+    "cName": "所罗门",
+    "fName": "所羅門",
+    "eMean": "",
+    "fMean": "和平，平安",
+    "cMean": "和平，平安"
+  },
+  {
+    "eName": "Spencer",
+    "cName": "史宾杜",
+    "fName": "史賓杜",
+    "eMean": "",
+    "fMean": "店主；治理者，行政官",
+    "cMean": "店主；治理者，行政官"
+  },
+  {
+    "eName": "Stan",
+    "cName": "史丹",
+    "fName": "史丹",
+    "eMean": "",
+    "fMean": "草原，牧場",
+    "cMean": "草原，牧场"
+  },
+  {
+    "eName": "Stanley",
+    "cName": "史丹尼",
+    "fName": "史丹尼",
+    "eMean": "",
+    "fMean": "草原，牧場",
+    "cMean": "草原，牧场"
+  },
+  {
+    "eName": "Stanford",
+    "cName": "史丹佛",
+    "fName": "史丹佛",
+    "eMean": "",
+    "fMean": "來自多岩的津泊",
+    "cMean": "来自多岩的津泊"
+  },
+  {
+    "eName": "Stephen",
+    "cName": "史蒂芬.",
+    "fName": "史蒂芬.",
+    "eMean": "",
+    "fMean": "王冠",
+    "cMean": "王冠"
+  },
+  {
+    "eName": "Steven",
+    "cName": "史帝文",
+    "fName": "史帝文",
+    "eMean": "",
+    "fMean": "王冠，花冠",
+    "cMean": "王冠，花冠"
+  },
+  {
+    "eName": "Stev",
+    "cName": "史帝夫",
+    "fName": "史帝夫",
+    "eMean": "",
+    "fMean": "王冠，花冠",
+    "cMean": "王冠，花冠"
+  },
+  {
+    "eName": "Steward",
+    "cName": "史都华德",
+    "fName": "史都華德",
+    "eMean": "",
+    "fMean": "看守者或管理者",
+    "cMean": "看守者或管理者"
+  },
+  {
+    "eName": "Tab",
+    "cName": "塔伯",
+    "fName": "塔伯",
+    "eMean": "",
+    "fMean": "卓越，睿智",
+    "cMean": "卓越，睿智"
+  },
+  {
+    "eName": "Taylor",
+    "cName": "泰勒",
+    "fName": "泰勒",
+    "eMean": "",
+    "fMean": "做裁縫的人",
+    "cMean": "做裁缝的人"
+  },
+  {
+    "eName": "Ted",
+    "cName": "泰德",
+    "fName": "泰德",
+    "eMean": "",
+    "fMean": "有錢的監護人",
+    "cMean": "有钱的监护人"
+  },
+  {
+    "eName": "Ternence",
+    "cName": "泰伦斯",
+    "fName": "泰倫斯",
+    "eMean": "",
+    "fMean": "溫和穩重或溫柔的人；高塔",
+    "cMean": "温和稳重或温柔的人；高塔"
+  },
+  {
+    "eName": "Teman",
+    "cName": "蒂曼",
+    "fName": "蒂曼",
+    "eMean": "",
+    "fMean": "右手",
+    "cMean": "右手"
+  },
+  {
+    "eName": "Theobald",
+    "cName": "希尔保特",
+    "fName": "希爾保特",
+    "eMean": "",
+    "fMean": "勇敢的神",
+    "cMean": "勇敢的神"
+  },
+  {
+    "eName": "Theodore",
+    "cName": "希欧多尔",
+    "fName": "希歐多爾",
+    "eMean": "",
+    "fMean": "神的贈禮或贈禮",
+    "cMean": "神的赠礼或赠礼"
+  },
+  {
+    "eName": "Thomas",
+    "cName": "托玛士",
+    "fName": "托瑪士",
+    "eMean": "",
+    "fMean": "太陽之神；一對孿生子",
+    "cMean": "太阳之神；一对孪生子"
+  },
+  {
+    "eName": "Tiffany",
+    "cName": "帝福尼",
+    "fName": "帝福尼",
+    "eMean": "",
+    "fMean": "顯示神聖形象",
+    "cMean": "显示神圣形象"
+  },
+  {
+    "eName": "Tim",
+    "cName": "堤姆",
+    "fName": "堤姆",
+    "eMean": "",
+    "fMean": "敬神或畏神",
+    "cMean": "敬神或畏神"
+  },
+  {
+    "eName": "Timothy",
+    "cName": "帝摩斯",
+    "fName": "帝摩斯",
+    "eMean": "",
+    "fMean": "敬神或畏神",
+    "cMean": "敬神或畏神"
+  },
+  {
+    "eName": "Tobias",
+    "cName": "托拜西",
+    "fName": "托拜西",
+    "eMean": "",
+    "fMean": "我信仰的神",
+    "cMean": "我信仰的神"
+  },
+  {
+    "eName": "Toby",
+    "cName": "托比",
+    "fName": "托比",
+    "eMean": "",
+    "fMean": "我信仰的神",
+    "cMean": "我信仰的神"
+  },
+  {
+    "eName": "Todd",
+    "cName": "陶德",
+    "fName": "陶德",
+    "eMean": "",
+    "fMean": "狐狸；指聰明狡猾的人",
+    "cMean": "狐狸；指聪明狡猾的人"
+  },
+  {
+    "eName": "Tom",
+    "cName": "汤姆",
+    "fName": "湯姆",
+    "eMean": "",
+    "fMean": "一對孿生子太陽之神",
+    "cMean": "一对孪生子太阳之神"
+  },
+  {
+    "eName": "Tony",
+    "cName": "汤尼",
+    "fName": "湯尼",
+    "eMean": "",
+    "fMean": "值得讚美的，很受尊重的",
+    "cMean": "值得讚美的，很受尊重的"
+  },
+  {
+    "eName": "Tor",
+    "cName": "托尔",
+    "fName": "托爾",
+    "eMean": "",
+    "fMean": "雷神",
+    "cMean": "雷神"
+  },
+  {
+    "eName": "Tracy",
+    "cName": "特瑞西",
+    "fName": "特瑞西",
+    "eMean": "",
+    "fMean": "市場小徑，收穫",
+    "cMean": "市场小径，收穫"
+  },
+  {
+    "eName": "Troy",
+    "cName": "特洛伊",
+    "fName": "特洛伊",
+    "eMean": "",
+    "fMean": "居住于捲髮人群裏的人",
+    "cMean": "居住于捲髮人群里的人"
+  },
+  {
+    "eName": "Truman",
+    "cName": "杜鲁门",
+    "fName": "杜魯門",
+    "eMean": "",
+    "fMean": "信仰很忠誠的人",
+    "cMean": "信仰很忠诚的人"
+  },
+  {
+    "eName": "Tyler",
+    "cName": "泰勒",
+    "fName": "泰勒",
+    "eMean": "",
+    "fMean": "建蓋屋頂的人，制磚瓦的人",
+    "cMean": "建盖屋顶的人，制砖瓦的人"
+  },
+  {
+    "eName": "Tyrone",
+    "cName": "泰伦",
+    "fName": "泰倫",
+    "eMean": "",
+    "fMean": "領主或統治者",
+    "cMean": "领主或统治者"
+  },
+  {
+    "eName": "Ulysses",
+    "cName": "尤里西斯",
+    "fName": "尤裏西斯",
+    "eMean": "",
+    "fMean": "智勇雙主，懷恨者",
+    "cMean": "智勇双主，怀恨者"
+  },
+  {
+    "eName": "Upton",
+    "cName": "阿普顿",
+    "fName": "阿普頓",
+    "eMean": "",
+    "fMean": "來自鎮上前端的人",
+    "cMean": "来自镇上前端的人"
+  },
+  {
+    "eName": "Uriah",
+    "cName": "尤莱亚",
+    "fName": "尤萊亞",
+    "eMean": "",
+    "fMean": "耶穌是光之所在",
+    "cMean": "耶稣是光之所在"
+  },
+  {
+    "eName": "Valentine",
+    "cName": "范伦铁恩",
+    "fName": "範倫鐵恩",
+    "eMean": "",
+    "fMean": "健康的人或強壯的人",
+    "cMean": "健康的人或强壮的人"
+  },
+  {
+    "eName": "Verne",
+    "cName": "佛能",
+    "fName": "佛能",
+    "eMean": "",
+    "fMean": "茂盛",
+    "cMean": "茂盛"
+  },
+  {
+    "eName": "Vic",
+    "cName": "维克",
+    "fName": "維克",
+    "eMean": "",
+    "fMean": "勝利者，征服者",
+    "cMean": "胜利者，征服者"
+  },
+  {
+    "eName": "Victor",
+    "cName": "维克多",
+    "fName": "維克多",
+    "eMean": "",
+    "fMean": "勝利者，征服者",
+    "cMean": "胜利者，征服者"
+  },
+  {
+    "eName": "Vincent",
+    "cName": "文森",
+    "fName": "文森",
+    "eMean": "",
+    "fMean": "征服",
+    "cMean": "征服"
+  },
+  {
+    "eName": "Vladimir",
+    "cName": "弗拉迪米尔",
+    "fName": "弗拉迪米爾",
+    "eMean": "",
+    "fMean": "和平",
+    "cMean": "和平"
+  },
+  {
+    "eName": "Virgil",
+    "cName": "维吉尔",
+    "fName": "維吉爾",
+    "eMean": "",
+    "fMean": "春天，生物欣欣向榮之狀",
+    "cMean": "春天，生物欣欣向荣之状"
+  },
+  {
+    "eName": "Vito",
+    "cName": "维托",
+    "fName": "維托",
+    "eMean": "",
+    "fMean": "很活耀，氣力旺盛的人",
+    "cMean": "很活耀，气力旺盛的人"
+  },
+  {
+    "eName": "Vivian",
+    "cName": "卫威恩",
+    "fName": "衛威恩",
+    "eMean": "",
+    "fMean": "活躍的",
+    "cMean": "活跃的"
+  },
+  {
+    "eName": "Volker",
+    "cName": "佛乐克",
+    "fName": "佛樂克",
+    "eMean": "",
+    "fMean": "軍隊",
+    "cMean": "军队"
+  },
+  {
+    "eName": "Wade",
+    "cName": "维德",
+    "fName": "維德",
+    "eMean": "",
+    "fMean": "流浪者",
+    "cMean": "流浪者"
+  },
+  {
+    "eName": "Waldo",
+    "cName": "沃尔多",
+    "fName": "沃爾多",
+    "eMean": "",
+    "fMean": "統治",
+    "cMean": "统治"
+  },
+  {
+    "eName": "Walker",
+    "cName": "瓦尔克",
+    "fName": "瓦爾克",
+    "eMean": "",
+    "fMean": "在樹林中散步的人",
+    "cMean": "在树林中散步的人"
+  },
+  {
+    "eName": "Walter",
+    "cName": "瓦尔特",
+    "fName": "瓦爾特",
+    "eMean": "",
+    "fMean": "指率領軍隊的人，或有權勢的戰士",
+    "cMean": "指率领军队的人，或有权势的战士"
+  },
+  {
+    "eName": "Ward",
+    "cName": "华德",
+    "fName": "華德",
+    "eMean": "",
+    "fMean": "保衛，護衛者",
+    "cMean": "保卫，护卫者"
+  },
+  {
+    "eName": "Wardell",
+    "cName": "沃尔德",
+    "fName": "沃爾德",
+    "eMean": "",
+    "fMean": "守護山",
+    "cMean": "守护山"
+  },
+  {
+    "eName": "Warner",
+    "cName": "华纳",
+    "fName": "華納",
+    "eMean": "",
+    "fMean": "抵抗侵略的人",
+    "cMean": "抵抗侵略的人"
+  },
+  {
+    "eName": "Wayne",
+    "cName": "韦恩",
+    "fName": "韋恩",
+    "eMean": "",
+    "fMean": "建造馬車的人，四輪馬車",
+    "cMean": "建造马车的人，四轮马车"
+  },
+  {
+    "eName": "Webb",
+    "cName": "韦勃",
+    "fName": "韋勃",
+    "eMean": "",
+    "fMean": "編織者",
+    "cMean": "编织者"
+  },
+  {
+    "eName": "Webster",
+    "cName": "韦伯斯特",
+    "fName": "韋伯斯特",
+    "eMean": "",
+    "fMean": "編織者",
+    "cMean": "编织者"
+  },
+  {
+    "eName": "Wendell",
+    "cName": "温德尔",
+    "fName": "溫德爾",
+    "eMean": "",
+    "fMean": "流浪者",
+    "cMean": "流浪者"
+  },
+  {
+    "eName": "Werner",
+    "cName": "韦纳尔",
+    "fName": "韋納爾",
+    "eMean": "",
+    "fMean": "衛國衛邦，禦侵略之人",
+    "cMean": "卫国卫邦，御侵略之人"
+  },
+  {
+    "eName": "Will",
+    "cName": "威尔",
+    "fName": "威爾",
+    "eMean": "",
+    "fMean": "一位強而有力的戰士或保護者",
+    "cMean": "一位强而有力的战士或保护者"
+  },
+  {
+    "eName": "Wilbur",
+    "cName": "韦尔伯",
+    "fName": "韋爾伯",
+    "eMean": "",
+    "fMean": "種很多柳樹的城市，輝煌的",
+    "cMean": "种很多柳树的城市，辉煌的"
+  },
+  {
+    "eName": "Wilbert",
+    "cName": "威尔伯特",
+    "fName": "威爾伯特",
+    "eMean": "",
+    "fMean": "聰明的",
+    "cMean": "聪明的"
+  },
+  {
+    "eName": "Willard",
+    "cName": "威拉德",
+    "fName": "威拉德",
+    "eMean": "",
+    "fMean": "勇敢的",
+    "cMean": "勇敢的"
+  },
+  {
+    "eName": "William",
+    "cName": "威廉",
+    "fName": "威廉",
+    "eMean": "",
+    "fMean": "強而有力的戰士或保衛者",
+    "cMean": "强而有力的战士或保卫者"
+  },
+  {
+    "eName": "Willie",
+    "cName": "威利",
+    "fName": "威利",
+    "eMean": "",
+    "fMean": "強而有力的戰士或保衛者",
+    "cMean": "强而有力的战士或保卫者"
+  },
+  {
+    "eName": "Winfred",
+    "cName": "威弗列德",
+    "fName": "威弗列德",
+    "eMean": "",
+    "fMean": "白色的波浪；愛好和平的朋友",
+    "cMean": "白色的波浪；爱好和平的朋友"
+  },
+  {
+    "eName": "Winston",
+    "cName": "温士顿",
+    "fName": "溫士頓",
+    "eMean": "",
+    "fMean": "來自朋友的市鎮或居處，石頭",
+    "cMean": "来自朋友的市镇或居处，石头"
+  },
+  {
+    "eName": "Woodrow",
+    "cName": "伍德洛",
+    "fName": "伍德洛",
+    "eMean": "",
+    "fMean": "居住林間小屋的人",
+    "cMean": "居住林间小屋的人"
+  },
+  {
+    "eName": "Wordsworth",
+    "cName": "渥兹华斯",
+    "fName": "渥茲華斯",
+    "eMean": "",
+    "fMean": "在樹林中散步的人",
+    "cMean": "在树林中散步的人"
+  },
+  {
+    "eName": "Wright",
+    "cName": "莱特",
+    "fName": "萊特",
+    "eMean": "",
+    "fMean": "伐木工人",
+    "cMean": "伐木工人"
+  },
+  {
+    "eName": "Wyatt",
+    "cName": "怀特",
+    "fName": "懷特",
+    "eMean": "",
+    "fMean": "勇敢的",
+    "cMean": "勇敢的"
+  },
+  {
+    "eName": "Wythe",
+    "cName": "伟兹",
+    "fName": "偉茲",
+    "eMean": "",
+    "fMean": "小戰士",
+    "cMean": "小战士"
+  },
+  {
+    "eName": "Xavier",
+    "cName": "赛维尔",
+    "fName": "賽維爾",
+    "eMean": "",
+    "fMean": "新房子的主人，光輝燦爛",
+    "cMean": "新房子的主人，光辉灿烂"
+  },
+  {
+    "eName": "Yale",
+    "cName": "耶鲁",
+    "fName": "耶魯",
+    "eMean": "",
+    "fMean": "來自邊陲地帶",
+    "cMean": "来自边陲地带"
+  },
+  {
+    "eName": "Yasir",
+    "cName": "亚希",
+    "fName": "亞希",
+    "eMean": "",
+    "fMean": "會富的",
+    "cMean": "会富的"
+  },
+  {
+    "eName": "Yehudi",
+    "cName": "耶呼弟",
+    "fName": "耶呼弟",
+    "eMean": "",
+    "fMean": "膜拜",
+    "cMean": "膜拜"
+  },
+  {
+    "eName": "York",
+    "cName": "约克",
+    "fName": "約克",
+    "eMean": "",
+    "fMean": "養野豬的人",
+    "cMean": "养野猪的人"
+  },
+  {
+    "eName": "Yves",
+    "cName": "依夫",
+    "fName": "依夫",
+    "eMean": "",
+    "fMean": "法律的守護神",
+    "cMean": "法律的守护神"
+  },
+  {
+    "eName": "Zachary",
+    "cName": "扎克利",
+    "fName": "紮克利",
+    "eMean": "",
+    "fMean": "為所心儀的人",
+    "cMean": "为所心仪的人"
+  },
+  {
+    "eName": "Zavier",
+    "cName": "扎威尔",
+    "fName": "扎威爾",
+    "eMean": "",
+    "fMean": "聰明的",
+    "cMean": "聪明的"
+  },
+  {
+    "eName": "Zebulon",
+    "cName": "纪伯伦",
+    "fName": "紀伯倫",
+    "eMean": "",
+    "fMean": "居處，住宅",
+    "cMean": "居处，住宅"
+  },
+  {
+    "eName": "Ziv",
+    "cName": "日杰夫",
+    "fName": "日傑夫",
+    "eMean": "",
+    "fMean": "到處充滿活力及快樂",
+    "cMean": "到处充满活力及快乐"
+  }
+]
