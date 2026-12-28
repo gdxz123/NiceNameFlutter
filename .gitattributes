@@ -1,5 +1,7 @@
-# 把 html 从语言统计剔除
 *.html linguist-detectable=false
-# 如果是构建输出目录（build、web 等）直接标记为生成文件
+
+*.dart linguist-language=Dart
+*.dart linguist-detectable=true
+
 build/** linguist-generated
 web/** linguist-generated
