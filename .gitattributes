@@ -3,5 +3,7 @@
 *.dart linguist-language=Dart
 *.dart linguist-detectable=true
 
-build/** linguist-generated
-web/** linguist-generated
+*.html linguist-language=HTML
+*.js linguist-language=JavaScript
+*.json linguist-language=JSON
+*.yaml linguist-language=YAML
